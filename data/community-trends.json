@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-11-28T15:09:16.629Z",
+  "generatedAt": "2026-11-28T17:30:40.982Z",
   "weekStart": "2026-11-27",
   "weekEnd": "2026-11-29",
   "windowStart": "2026-11-27",
@@ -163,12 +163,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-11-30&movieCd=030162&playSDT=2026-11-30&screenId=01&showSeq=6",
-      "score": 78.7,
+      "score": 103.7,
       "signal": 5.8,
       "positiveSignal": 5.8,
-      "mentionCount": 5.5,
+      "mentionCount": 8,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 7.5,
+      "rawMentionCount": 10,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube"
@@ -259,8 +259,8 @@
           "dayWeight": 0.72
         },
         {
-          "title": "광야시대 최고작임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885987&page=1",
+          "title": "혹시 오늘 광야시대때 휠체어 노인네 없었음?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886013&page=1",
           "date": "2026-11-29",
           "positive": 0,
           "rawPositive": 0,
@@ -269,7 +269,7 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
-          "commentCount": 1,
+          "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
@@ -279,6 +279,95 @@
     },
     {
       "rank": 3,
+      "title": "폭설(한글자막 CC)",
+      "posterUrl": "/assets/recommendation-posters/88d3f66c724a72be.webp",
+      "localPosterUrl": "/assets/recommendation-posters/88d3f66c724a72be.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
+      "score": 59.5,
+      "signal": 9.2,
+      "positiveSignal": 9.2,
+      "mentionCount": 2.2,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 2.5,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "kofa"
+      ],
+      "venueNames": [
+        "시네마테크KOFA"
+      ],
+      "nextDate": "2026-12-08",
+      "nextTime": "15:00",
+      "evidence": [
+        {
+          "title": "폭설 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885872&page=2",
+          "date": "2026-11-28",
+          "positive": 10,
+          "rawPositive": 10,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "수작",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "추천",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "폭설 이유가 뭘까",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885998&page=1",
+          "date": "2026-11-29",
+          "positive": 2,
+          "rawPositive": 2,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "나쁘지 않",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/9wGsCLpEplo8mh1YDklI5znT1mE.jpg"
+    },
+    {
+      "rank": 4,
       "title": "아사코",
       "posterUrl": "/assets/recommendation-posters/c836824c15c365f9.webp",
       "localPosterUrl": "/assets/recommendation-posters/c836824c15c365f9.webp",
@@ -354,101 +443,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261010_e8e2e91d.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "마른 잎",
-      "posterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
-      "localPosterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-11-29&movieCd=030149&playSDT=2026-11-29&screenId=02&showSeq=4",
-      "score": 42.2,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 3.9,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 6.5,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube",
-        "filmforum",
-        "sac"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문",
-        "필름포럼",
-        "서울아트시네마"
-      ],
-      "nextDate": "2026-11-29",
-      "nextTime": "16:10",
-      "evidence": [
-        {
-          "title": "마른잎 고전 게임같지 않냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885574&page=3",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "호프를 cg안좋다고 까는애들은 마른잎같은 영화는",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885552&page=4",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 9,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "ㅅㅂ 마른잎보다가 꿀잠잤다…",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885906&page=1",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "마른잎 가족영화네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885858&page=2",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261118_e38d07ee.jpg"
     }
   ],
   "festivalPicks": [],
@@ -457,11 +451,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 5,
+    "fetchedPostCount": 38,
     "listedPostCount": 292,
-    "detailedPostCount": 2,
-    "commentFetchCount": 2,
-    "commentCount": 2,
+    "detailedPostCount": 6,
+    "commentFetchCount": 6,
+    "commentCount": 7,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
