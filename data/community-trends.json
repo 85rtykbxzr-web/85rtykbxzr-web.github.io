@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-11-29T12:18:58.764Z",
-  "weekStart": "2026-11-27",
-  "weekEnd": "2026-11-29",
-  "windowStart": "2026-11-27",
-  "windowEnd": "2026-11-29",
+  "generatedAt": "2026-11-29T15:24:02.197Z",
+  "weekStart": "2026-11-28",
+  "weekEnd": "2026-11-30",
+  "windowStart": "2026-11-28",
+  "windowEnd": "2026-11-30",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -13,18 +13,140 @@
   "items": [
     {
       "rank": 1,
+      "title": "광야시대",
+      "posterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
+      "localPosterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-11-30&movieCd=030162&playSDT=2026-11-30&screenId=01&showSeq=6",
+      "score": 99.1,
+      "signal": 4.1,
+      "positiveSignal": 4.1,
+      "mentionCount": 8.2,
+      "rawPositiveSignal": 8,
+      "rawMentionCount": 12.66096404744368,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "cinecube"
+      ],
+      "venueNames": [
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-11-30",
+      "nextTime": "19:30",
+      "evidence": [
+        {
+          "title": "오늘 광야시대 부산 이후 첫상영이구나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885915&page=1",
+          "date": "2026-11-28",
+          "positive": 8,
+          "rawPositive": 8,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "걸작",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            },
+            {
+              "term": "좋았음",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "님들 광야시대 필관임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885776&page=3",
+          "date": "2026-11-28",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "찬실이 GV+사인회가기 vs 광야시대 프리미어 보기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885766&page=4",
+          "date": "2026-11-28",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "홀리모터스 광야시대 결이 비슷함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886077&page=3",
+          "date": "2026-11-29",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "광야시대 호들갑 일색이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886047&page=4",
+          "date": "2026-11-29",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 9,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        }
+      ],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261115_3464a012.jpg"
+    },
+    {
+      "rank": 2,
       "title": "파더랜드",
       "posterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
       "localPosterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-03&movieCd=030154&playSDT=2026-12-03&screenId=01&showSeq=6",
-      "score": 157.3,
-      "signal": 21.6,
-      "positiveSignal": 21.6,
-      "mentionCount": 7,
+      "score": 97.3,
+      "signal": 15.5,
+      "positiveSignal": 15.5,
+      "mentionCount": 3.5,
       "rawPositiveSignal": 30,
-      "rawMentionCount": 10.988639961749957,
+      "rawMentionCount": 6.69615871138938,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube"
@@ -35,54 +157,6 @@
       "nextDate": "2026-12-03",
       "nextTime": "19:40",
       "evidence": [
-        {
-          "title": "파더랜드 토마스만 얘기였구나",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885595&page=3",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "지금 낼 파더랜드 리저렉션 취소한다.",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885586&page=3",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 개봉 언제할까",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885562&page=3",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "파더랜드는 말그대로 심리적 회화를 그려나가는",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885877&page=2",
@@ -119,7 +193,7 @@
           "commentCount": 6,
           "commentPositive": 12,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "파더랜드는 걸작입니다",
@@ -150,132 +224,26 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261115_ae89b569.jpg"
-    },
-    {
-      "rank": 2,
-      "title": "광야시대",
-      "posterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
-      "localPosterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-11-30&movieCd=030162&playSDT=2026-11-30&screenId=01&showSeq=6",
-      "score": 145.3,
-      "signal": 5.8,
-      "positiveSignal": 5.8,
-      "mentionCount": 12.2,
-      "rawPositiveSignal": 8,
-      "rawMentionCount": 14.16096404744368,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-11-30",
-      "nextTime": "19:30",
-      "evidence": [
+          "dayWeight": 0.518
+        },
         {
-          "title": "태주vs광야시대",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885524&page=4",
-          "date": "2026-11-27",
+          "title": "파더랜드 명당 취소",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885789&page=3",
+          "date": "2026-11-28",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
           "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "오늘 광야시대 부산 이후 첫상영이구나",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885915&page=1",
-          "date": "2026-11-28",
-          "positive": 8,
-          "rawPositive": 8,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "걸작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "좋았음",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "님들 광야시대 필관임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885776&page=3",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "찬실이 GV+사인회가기 vs 광야시대 프리미어 보기",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885766&page=4",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "홀리모터스 광야시대 결이 비슷함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886077&page=3",
-          "date": "2026-11-29",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.518
         }
       ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261115_3464a012.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261115_ae89b569.jpg"
     },
     {
       "rank": 3,
@@ -285,10 +253,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
-      "score": 122.5,
-      "signal": 11.2,
-      "positiveSignal": 11.2,
-      "mentionCount": 7.7,
+      "score": 88.3,
+      "signal": 8.1,
+      "positiveSignal": 8.1,
+      "mentionCount": 5.6,
       "rawPositiveSignal": 14,
       "rawMentionCount": 8,
       "scheduleBackfill": false,
@@ -337,7 +305,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "폭설 봤다",
@@ -361,7 +329,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "올만에 극장에서 한영 보려는데 폭설vs슬픈열대?",
@@ -377,7 +345,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "슬픈열대, 폭설 볼만함?",
@@ -393,7 +361,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/9wGsCLpEplo8mh1YDklI5znT1mE.jpg"
@@ -406,12 +374,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-01&movieCd=030149&playSDT=2026-12-01&screenId=02&showSeq=5",
-      "score": 79.1,
+      "score": 42.8,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 7.7,
+      "mentionCount": 4,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 10.292481250360577,
+      "rawMentionCount": 6.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -424,38 +392,6 @@
       "nextDate": "2026-12-01",
       "nextTime": "16:25",
       "evidence": [
-        {
-          "title": "마른잎 고전 게임같지 않냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885574&page=3",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "호프를 cg안좋다고 까는애들은 마른잎같은 영화는",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885552&page=4",
-          "date": "2026-11-27",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 9,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "ㅅㅂ 마른잎보다가 꿀잠잤다…",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885906&page=1",
@@ -470,7 +406,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "마른잎 가족영화네",
@@ -486,7 +422,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "근데 마른 잎 3시간 러닝타임 이해는 됨?",
@@ -502,7 +438,23 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
+        },
+        {
+          "title": "마른 잎 봤습니다, ㄷㄹㄹ 했습니다(ㄴㅅㅍ)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886164&page=2",
+          "date": "2026-11-29",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261118_e38d07ee.jpg"
@@ -514,24 +466,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 200,
+    "fetchedPostCount": 7,
     "listedPostCount": 292,
-    "detailedPostCount": 19,
-    "commentFetchCount": 19,
-    "commentCount": 35,
+    "detailedPostCount": 0,
+    "commentFetchCount": 0,
+    "commentCount": 0,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-11-28",
-    "newestScannedDate": "2026-11-29",
+    "newestScannedDate": "2026-11-30",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-11-29",
-    "candidateWindowEnd": "2026-12-13",
+    "candidateWindowStart": "2026-11-30",
+    "candidateWindowEnd": "2026-12-14",
     "candidateCount": 103,
     "seedLookbackDays": 3,
-    "seedStart": "2026-11-27",
+    "seedStart": "2026-11-28",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-11-29",
+    "listWindowStart": "2026-11-30",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -539,7 +491,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-11-29"
+      "2026-11-30"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [
