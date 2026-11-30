@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-11-30T12:18:32.656Z",
-  "weekStart": "2026-11-28",
-  "weekEnd": "2026-11-30",
-  "windowStart": "2026-11-28",
-  "windowEnd": "2026-11-30",
+  "generatedAt": "2026-11-30T15:24:15.443Z",
+  "weekStart": "2026-11-29",
+  "weekEnd": "2026-12-01",
+  "windowStart": "2026-11-29",
+  "windowEnd": "2026-12-01",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -13,162 +13,18 @@
   "items": [
     {
       "rank": 1,
-      "title": "파더랜드",
-      "posterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
-      "localPosterUrl": "/assets/recommendation-posters/f96f43564fd3225b.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-03&movieCd=030154&playSDT=2026-12-03&screenId=01&showSeq=6",
-      "score": 149.3,
-      "signal": 15.5,
-      "positiveSignal": 15.5,
-      "mentionCount": 8.7,
-      "rawPositiveSignal": 30,
-      "rawMentionCount": 11.89231742277876,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-03",
-      "nextTime": "19:40",
-      "evidence": [
-        {
-          "title": "파더랜드는 말그대로 심리적 회화를 그려나가는",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885877&page=2",
-          "date": "2026-11-28",
-          "positive": 18,
-          "rawPositive": 18,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "걸작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "압도",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "최고",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 6,
-          "commentPositive": 12,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드는 걸작입니다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885873&page=2",
-          "date": "2026-11-28",
-          "positive": 12,
-          "rawPositive": 12,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "걸작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "최고",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 명당 취소",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885789&page=3",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "올해는 유캔씨랑 파더랜드만 보면 되는건가",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886374&page=2",
-          "date": "2026-11-30",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "파더랜드 이거 토마스만 책 좀 일고 봐야함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886321&page=3",
-          "date": "2026-11-30",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 5,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261115_ae89b569.jpg"
-    },
-    {
-      "rank": 2,
       "title": "마른 잎",
       "posterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
       "localPosterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-01&movieCd=030149&playSDT=2026-12-01&screenId=02&showSeq=5",
-      "score": 145.3,
-      "signal": 8,
-      "positiveSignal": 8,
-      "mentionCount": 11,
+      "score": 96.1,
+      "signal": 5.8,
+      "positiveSignal": 5.8,
+      "mentionCount": 7,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 13.292481250360577,
+      "rawMentionCount": 10.792481250360577,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -181,38 +37,6 @@
       "nextDate": "2026-12-01",
       "nextTime": "16:25",
       "evidence": [
-        {
-          "title": "ㅅㅂ 마른잎보다가 꿀잠잤다…",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885906&page=1",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "마른잎 가족영화네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885858&page=2",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "근데 마른 잎 3시간 러닝타임 이해는 됨?",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886186&page=1",
@@ -227,7 +51,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "마른 잎 봤습니다, ㄷㄹㄹ 했습니다(ㄴㅅㅍ)",
@@ -243,7 +67,7 @@
           "commentCount": 2,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "마른잎 같은 영화를 보면 드는 생각은",
@@ -259,10 +83,162 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
+        },
+        {
+          "title": "마른잎 -> 예술병 허세 판독기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886320&page=3",
+          "date": "2026-11-30",
+          "positive": 8,
+          "rawPositive": 8,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "볼 가치",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "봐라",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 36,
+          "commentPositive": 8,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "이동진 한줄평보니 마른잎 보다 ㄷㄹㄹ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886313&page=3",
+          "date": "2026-11-30",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261118_e38d07ee.jpg"
+    },
+    {
+      "rank": 2,
+      "title": "와일드 호스 나인",
+      "posterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "localPosterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-01&movieCd=029805&playSDT=2026-12-01&screenId=01&showSeq=3",
+      "score": 50.5,
+      "signal": 0,
+      "positiveSignal": 0,
+      "mentionCount": 4.6,
+      "rawPositiveSignal": 0,
+      "rawMentionCount": 7.377443751081734,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "cinecube"
+      ],
+      "venueNames": [
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-12-01",
+      "nextTime": "13:15",
+      "evidence": [
+        {
+          "title": "와일드호스나인 4천만 달러 뭐냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886209&page=1",
+          "date": "2026-11-29",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "와일드 호스나인 걸작임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886046&page=4",
+          "date": "2026-11-29",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "와호나 <~ 제작비 50억이던데 한국에서 이런 떼깔 못함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886428&page=1",
+          "date": "2026-11-30",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "와일드 호스 나인 필관작임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886388&page=2",
+          "date": "2026-11-30",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 5,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
     },
     {
       "rank": 3,
@@ -272,12 +248,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
-      "score": 88.3,
-      "signal": 8.1,
-      "positiveSignal": 8.1,
-      "mentionCount": 5.6,
-      "rawPositiveSignal": 14,
-      "rawMentionCount": 8,
+      "score": 45,
+      "signal": 2.1,
+      "positiveSignal": 2.1,
+      "mentionCount": 3.6,
+      "rawPositiveSignal": 4,
+      "rawMentionCount": 7,
       "scheduleBackfill": false,
       "venueIds": [
         "kofa"
@@ -288,44 +264,6 @@
       "nextDate": "2026-12-08",
       "nextTime": "15:00",
       "evidence": [
-        {
-          "title": "폭설 후기",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885872&page=2",
-          "date": "2026-11-28",
-          "positive": 10,
-          "rawPositive": 10,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "수작",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "추천",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "볼만",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "폭설 봤다",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886208&page=1",
@@ -348,7 +286,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "올만에 극장에서 한영 보려는데 폭설vs슬픈열대?",
@@ -364,7 +302,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "슬픈열대, 폭설 볼만함?",
@@ -380,25 +318,25 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/9wGsCLpEplo8mh1YDklI5znT1mE.jpg"
     },
     {
       "rank": 4,
-      "title": "와일드 호스 나인",
-      "posterUrl": "/assets/recommendation-posters/6a6cf9e1e8dbb352.webp",
-      "localPosterUrl": "/assets/recommendation-posters/6a6cf9e1e8dbb352.webp",
+      "title": "유레카",
+      "posterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
+      "localPosterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-01&movieCd=029805&playSDT=2026-12-01&screenId=01&showSeq=3",
-      "score": 76.3,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-02&movieCd=028013&playSDT=2026-12-02&screenId=02&showSeq=7",
+      "score": 44.8,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 7.2,
+      "mentionCount": 4.2,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 8.877443751081735,
+      "rawMentionCount": 6.5,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube"
@@ -406,28 +344,12 @@
       "venueNames": [
         "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-01",
-      "nextTime": "13:15",
+      "nextDate": "2026-12-02",
+      "nextTime": "19:50",
       "evidence": [
         {
-          "title": "와호나 엄마아빠랑 보러가도댐?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885784&page=3",
-          "date": "2026-11-28",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "와일드호스나인 4천만 달러 뭐냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886209&page=1",
+          "title": "유레카 2부까진 흥미진진하게 보다가",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886039&page=4",
           "date": "2026-11-29",
           "positive": 0,
           "rawPositive": 0,
@@ -436,30 +358,46 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 2,
+          "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
-          "title": "와일드 호스나인 걸작임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886046&page=4",
+          "title": "오리 cgv 유레카 잘못 등록했네ㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885988&page=5",
           "date": "2026-11-29",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
           "positiveHits": [],
           "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "오리cgv 유레카 찐빠난거 맞았구나 ㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886413&page=2",
+          "date": "2026-11-30",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 0.72
         },
         {
-          "title": "와호나 <~ 제작비 50억이던데 한국에서 이런 떼깔 못함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886428&page=1",
+          "title": "일본 유레카 재개봉 확정인거지?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886350&page=3",
           "date": "2026-11-30",
           "positive": 0,
           "rawPositive": 0,
@@ -468,29 +406,13 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
-          "commentCount": 2,
+          "commentCount": 7,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "와일드 호스 나인 필관작임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886388&page=2",
-          "date": "2026-11-30",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 5,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/bh4wFW0B7fVtUOT9xfeugJJYKWw.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261123_ea64838c.jpg"
     }
   ],
   "festivalPicks": [],
@@ -499,24 +421,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 162,
+    "fetchedPostCount": 2,
     "listedPostCount": 292,
-    "detailedPostCount": 14,
-    "commentFetchCount": 14,
-    "commentCount": 70,
+    "detailedPostCount": 0,
+    "commentFetchCount": 0,
+    "commentCount": 0,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-11-05",
-    "newestScannedDate": "2026-11-30",
+    "newestScannedDate": "2026-12-01",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-11-30",
-    "candidateWindowEnd": "2026-12-14",
-    "candidateCount": 98,
+    "candidateWindowStart": "2026-12-01",
+    "candidateWindowEnd": "2026-12-15",
+    "candidateCount": 100,
     "seedLookbackDays": 3,
-    "seedStart": "2026-11-28",
+    "seedStart": "2026-11-29",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-11-30",
+    "listWindowStart": "2026-12-01",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -524,7 +446,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-11-30"
+      "2026-12-01"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [
