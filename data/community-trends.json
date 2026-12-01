@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-01T00:11:42.093Z",
+  "generatedAt": "2026-12-01T03:18:05.638Z",
   "weekStart": "2026-11-29",
   "weekEnd": "2026-12-01",
   "windowStart": "2026-11-29",
@@ -19,7 +19,7 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-01&movieCd=030149&playSDT=2026-12-01&screenId=02&showSeq=5",
-      "score": 96.1,
+      "score": 96.6,
       "signal": 5.8,
       "positiveSignal": 5.8,
       "mentionCount": 7,
@@ -28,11 +28,13 @@
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
-        "sac"
+        "sac",
+        "filmforum"
       ],
       "venueNames": [
         "씨네큐브 광화문",
-        "서울아트시네마"
+        "서울아트시네마",
+        "필름포럼"
       ],
       "nextDate": "2026-12-01",
       "nextTime": "16:25",
@@ -239,7 +241,7 @@
         },
         {
           "title": "유캔씨에브리띵 - 유레카 연달아 보는거 추천?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886519&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886519&page=2",
           "date": "2026-12-01",
           "positive": 0,
           "rawPositive": 0,
@@ -272,10 +274,12 @@
       "rawMentionCount": 7.377443751081734,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube"
+        "cinecube",
+        "filmforum"
       ],
       "venueNames": [
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "필름포럼"
       ],
       "nextDate": "2026-12-01",
       "nextTime": "13:15",
@@ -437,10 +441,10 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 21,
+    "fetchedPostCount": 49,
     "listedPostCount": 292,
-    "detailedPostCount": 2,
-    "commentFetchCount": 2,
+    "detailedPostCount": 3,
+    "commentFetchCount": 3,
     "commentCount": 2,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
@@ -450,7 +454,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-01",
     "candidateWindowEnd": "2026-12-15",
-    "candidateCount": 100,
+    "candidateCount": 105,
     "seedLookbackDays": 3,
     "seedStart": "2026-11-29",
     "listLookbackDays": 1,
