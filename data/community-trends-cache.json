@@ -2,331 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-11-29",
-  "windowEnd": "2026-12-01",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-02",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-01",
-    "lastWindowEnd": "2026-12-01",
+    "lastWindowStart": "2026-12-02",
+    "lastWindowEnd": "2026-12-02",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-01T12:20:48.532Z",
+  "updatedAt": "2026-12-01T15:11:18.827Z",
   "days": {
-    "2026-11-29": {
-      "와일드호스나인": {
-        "title": "와일드 호스 나인",
-        "positiveSignal": 0,
-        "mentionCount": 3.292481250360578,
-        "evidence": [
-          {
-            "title": "와일드호스나인 4천만 달러 뭐냐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886209&page=1",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "와일드 호스나인 걸작임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886046&page=4",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "폭설": {
-        "title": "폭설(한글자막 CC)",
-        "positiveSignal": 4,
-        "mentionCount": 7,
-        "evidence": [
-          {
-            "title": "폭설 봤다",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886208&page=1",
-            "date": "2026-11-29",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "좋았음",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "올만에 극장에서 한영 보려는데 폭설vs슬픈열대?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886094&page=3",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "슬픈열대, 폭설 볼만함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886087&page=3",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "마른잎": {
-        "title": "마른 잎",
-        "positiveSignal": 0,
-        "mentionCount": 3.792481250360578,
-        "evidence": [
-          {
-            "title": "근데 마른 잎 3시간 러닝타임 이해는 됨?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886186&page=1",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "마른 잎 봤습니다, ㄷㄹㄹ 했습니다(ㄴㅅㅍ)",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886164&page=2",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "로즈": {
-        "title": "로즈",
-        "positiveSignal": 6,
-        "mentionCount": 1.5,
-        "evidence": [
-          {
-            "title": "로즈 재밌냐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886084&page=3",
-            "date": "2026-11-29",
-            "positive": 6,
-            "rawPositive": 6,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "볼 가치",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 1,
-            "commentPositive": 6,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "마우스": {
-        "title": "마우스",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "씨네큐브 마우스도 정식 개봉하는가요",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886079&page=3",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "광야시대": {
-        "title": "광야시대",
-        "positiveSignal": 0,
-        "mentionCount": 8.16096404744368,
-        "evidence": [
-          {
-            "title": "홀리모터스 광야시대 결이 비슷함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886077&page=3",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "광야시대 호들갑 일색이네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886047&page=4",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 9,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "혹시 오늘 광야시대때 휠체어 노인네 없었음?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886013&page=4",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유레카": {
-        "title": "유레카",
-        "positiveSignal": 0,
-        "mentionCount": 2.5,
-        "evidence": [
-          {
-            "title": "유레카 2부까진 흥미진진하게 보다가",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886039&page=4",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "오리 cgv 유레카 잘못 등록했네ㅋㅋ",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1885988&page=5",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "라라랜드": {
-        "title": "라라랜드(2D)",
-        "positiveSignal": 0,
-        "mentionCount": 2.160964047443681,
-        "evidence": [
-          {
-            "title": "여자친구랑 라라랜드 봤는데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886008&page=4",
-            "date": "2026-11-29",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-11-30": {
       "목소리들": {
         "title": "목소리들",
@@ -751,7 +445,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-02": {}
   },
   "festivals": {}
 }
