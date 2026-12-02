@@ -2,308 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-02",
+  "windowStart": "2026-12-01",
+  "windowEnd": "2026-12-03",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-02",
-    "lastWindowEnd": "2026-12-02",
+    "lastWindowStart": "2026-12-03",
+    "lastWindowEnd": "2026-12-03",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-02T12:11:29.944Z",
+  "updatedAt": "2026-12-02T15:05:38.880Z",
   "days": {
-    "2026-11-30": {
-      "목소리들": {
-        "title": "목소리들",
-        "positiveSignal": 0,
-        "mentionCount": 1,
-        "evidence": [
-          {
-            "title": "한국영화 목소리들도 필름다빈 배급이던데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886442&page=1",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "와일드호스나인": {
-        "title": "와일드 호스 나인",
-        "positiveSignal": 0,
-        "mentionCount": 4.084962500721156,
-        "evidence": [
-          {
-            "title": "와호나 <~ 제작비 50억이던데 한국에서 이런 떼깔 못함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886428&page=1",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "와일드 호스 나인 필관작임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886388&page=2",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 5,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "마른잎": {
-        "title": "마른 잎",
-        "positiveSignal": 8,
-        "mentionCount": 7,
-        "evidence": [
-          {
-            "title": "마른잎 같은 영화를 보면 드는 생각은",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886420&page=1",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "마른잎 -> 예술병 허세 판독기",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886320&page=3",
-            "date": "2026-11-30",
-            "positive": 8,
-            "rawPositive": 8,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "볼 가치",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              },
-              {
-                "term": "볼만",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              },
-              {
-                "term": "볼만",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              },
-              {
-                "term": "봐라",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 36,
-            "commentPositive": 8,
-            "commentNegative": 0
-          },
-          {
-            "title": "이동진 한줄평보니 마른잎 보다 ㄷㄹㄹ",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886313&page=3",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유레카": {
-        "title": "유레카",
-        "positiveSignal": 0,
-        "mentionCount": 4,
-        "evidence": [
-          {
-            "title": "오리cgv 유레카 찐빠난거 맞았구나 ㅋㅋ",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886413&page=2",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "일본 유레카 재개봉 확정인거지?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886350&page=3",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 7,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "레이건": {
-        "title": "레이 건(2D)",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "레이건 극장가서 볼지 ㅈㄴ 고민되네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886398&page=2",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "파더랜드": {
-        "title": "파더랜드",
-        "positiveSignal": 0,
-        "mentionCount": 5.19615871138938,
-        "evidence": [
-          {
-            "title": "올해는 유캔씨랑 파더랜드만 보면 되는건가",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886374&page=2",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 이거 토마스만 책 좀 일고 봐야함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886321&page=3",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 5,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 12/23",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886317&page=3",
-            "date": "2026-11-30",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "더랍스터": {
-        "title": "더 랍스터(2D)",
-        "positiveSignal": 4,
-        "mentionCount": 2.403677461028802,
-        "evidence": [
-          {
-            "title": "더 랍스터 보고 왔는데 재밌네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886282&page=4",
-            "date": "2026-11-30",
-            "positive": 4,
-            "rawPositive": 4,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 6,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-01": {
       "내일의민재": {
         "title": "내일의 민재",
@@ -828,7 +545,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-03": {}
   },
   "festivals": {}
 }
