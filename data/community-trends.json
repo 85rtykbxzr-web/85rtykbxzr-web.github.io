@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-03T06:19:02.994Z",
+  "generatedAt": "2026-12-03T09:10:33.045Z",
   "weekStart": "2026-12-01",
   "weekEnd": "2026-12-03",
   "windowStart": "2026-12-01",
@@ -18,7 +18,7 @@
       "localPosterUrl": "/assets/recommendation-posters/f3b3b469ce74fd51.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122077&playDt=20261203&tsId=TS0057&pno=4",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122077&playDt=20261204&tsId=TS0044&pno=1",
       "score": 108.3,
       "signal": 8.6,
       "positiveSignal": 8.6,
@@ -27,19 +27,19 @@
       "rawMentionCount": 9.35712275883306,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum",
         "sangsangmadang",
+        "filmforum",
         "cinecube",
         "kucine"
       ],
       "venueNames": [
-        "필름포럼",
         "KT&G 상상마당 시네마",
+        "필름포럼",
         "씨네큐브 광화문",
         "KU시네마테크"
       ],
-      "nextDate": "2026-12-03",
-      "nextTime": "17:20",
+      "nextDate": "2026-12-04",
+      "nextTime": "10:30",
       "evidence": [
         {
           "title": "코엔은 장르영화만 봤는데 인사이드 르윈 이거 특별함?",
@@ -155,18 +155,20 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-06&movieCd=030292&playSDT=2026-12-06&screenId=01&showSeq=4",
-      "score": 101.2,
+      "score": 107.4,
       "signal": 4.3,
       "positiveSignal": 4.3,
-      "mentionCount": 8.2,
+      "mentionCount": 8.6,
       "rawPositiveSignal": 6,
-      "rawMentionCount": 10.745926548164835,
+      "rawMentionCount": 11.114409345247939,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube"
+        "cinecube",
+        "filmforum"
       ],
       "venueNames": [
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "필름포럼"
       ],
       "nextDate": "2026-12-06",
       "nextTime": "16:00",
@@ -238,7 +240,7 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 2,
+          "commentCount": 4,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
@@ -351,61 +353,106 @@
     },
     {
       "rank": 4,
-      "title": "토니 에드만",
-      "posterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
-      "localPosterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
+      "title": "마른 잎",
+      "posterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
+      "localPosterUrl": "/assets/recommendation-posters/0282008ac7f1e742.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122095&playDt=20261204&tsId=TS0056&pno=2",
-      "score": 51.1,
-      "signal": 8.6,
-      "positiveSignal": 8.6,
-      "mentionCount": 1.6,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 2.160964047443681,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-03&movieCd=030149&playSDT=2026-12-03&screenId=02&showSeq=6",
+      "score": 57.7,
+      "signal": 1.4,
+      "positiveSignal": 1.4,
+      "mentionCount": 4.9,
+      "rawPositiveSignal": 2,
+      "rawMentionCount": 5.5,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum"
+        "cinecube",
+        "filmforum",
+        "sac"
       ],
       "venueNames": [
-        "필름포럼"
+        "씨네큐브 광화문",
+        "필름포럼",
+        "서울아트시네마"
       ],
-      "nextDate": "2026-12-04",
-      "nextTime": "12:40",
+      "nextDate": "2026-12-03",
+      "nextTime": "19:15",
       "evidence": [
         {
-          "title": "토니 에드만 볼만함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886853&page=3",
+          "title": "마른잎도 판독기임",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886883&page=2",
           "date": "2026-12-02",
-          "positive": 12,
-          "rawPositive": 12,
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "마른잎 정말 좋지 않았나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886860&page=3",
+          "date": "2026-12-02",
+          "positive": 2,
+          "rawPositive": 2,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "걸작",
+              "term": "좋았음",
               "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "걸작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
             }
           ],
           "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 4,
-          "commentPositive": 12,
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 0.72
+        },
+        {
+          "title": "마른잎 근데 vod나올거같음?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887173&page=1",
+          "date": "2026-12-03",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "그래서 마른 잎 이거 이기냐?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887069&page=3",
+          "date": "2026-12-03",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 10,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/3RBg5SiDPFUbyBi7SONLAGnfTcY.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261118_e38d07ee.jpg"
     }
   ],
   "festivalPicks": [],
@@ -414,11 +461,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 110,
+    "fetchedPostCount": 144,
     "listedPostCount": 292,
-    "detailedPostCount": 9,
-    "commentFetchCount": 9,
-    "commentCount": 31,
+    "detailedPostCount": 10,
+    "commentFetchCount": 10,
+    "commentCount": 33,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -427,7 +474,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-03",
     "candidateWindowEnd": "2026-12-17",
-    "candidateCount": 97,
+    "candidateCount": 96,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-01",
     "listLookbackDays": 1,
