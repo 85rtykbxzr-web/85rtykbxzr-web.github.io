@@ -2,167 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-01",
-  "windowEnd": "2026-12-03",
+  "windowStart": "2026-12-02",
+  "windowEnd": "2026-12-04",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-03",
-    "lastWindowEnd": "2026-12-03",
+    "lastWindowStart": "2026-12-04",
+    "lastWindowEnd": "2026-12-04",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-03T12:17:10.876Z",
+  "updatedAt": "2026-12-03T15:23:15.750Z",
   "days": {
-    "2026-12-01": {
-      "내일의민재": {
-        "title": "내일의 민재",
-        "positiveSignal": 6,
-        "mentionCount": 2.403677461028802,
-        "evidence": [
-          {
-            "title": "세계의 주인 내일의 민재 그날의 태주",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886614&page=1",
-            "date": "2026-12-01",
-            "positive": 6,
-            "rawPositive": 6,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "올해의",
-                "count": 1,
-                "weight": 6,
-                "score": 6,
-                "label": "strong"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 6,
-            "commentPositive": 6,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "베를린천사의시": {
-        "title": "베를린 천사의 시(프리미어)",
-        "positiveSignal": 0,
-        "mentionCount": 2.160964047443681,
-        "evidence": [
-          {
-            "title": "다음주에 베천시 보려는데 많이 누함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886610&page=1",
-            "date": "2026-12-01",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "인사이드르윈": {
-        "title": "인사이드 르윈",
-        "positiveSignal": 0,
-        "mentionCount": 2.292481250360578,
-        "evidence": [
-          {
-            "title": "코엔은 장르영화만 봤는데 인사이드 르윈 이거 특별함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886593&page=2",
-            "date": "2026-12-01",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 5,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "완벽한초대": {
-        "title": "완벽한 초대",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "고섬 작품상 : 완벽한 초대",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886568&page=2",
-            "date": "2026-12-01",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "눈둘데가없네": {
-        "title": "눈 둘 데가 없네",
-        "positiveSignal": 0,
-        "mentionCount": 1,
-        "evidence": [
-          {
-            "title": "스포) <눈 둘 데가 없네> 후기",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886528&page=3",
-            "date": "2026-12-01",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유레카": {
-        "title": "유레카",
-        "positiveSignal": 0,
-        "mentionCount": 1.792481250360578,
-        "evidence": [
-          {
-            "title": "유캔씨에브리띵 - 유레카 연달아 보는거 추천?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1886519&page=3",
-            "date": "2026-12-01",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-02": {
       "유캔씨에브리씽": {
         "title": "유 캔 씨 에브리씽",
@@ -784,7 +642,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-04": {}
   },
   "festivals": {}
 }
