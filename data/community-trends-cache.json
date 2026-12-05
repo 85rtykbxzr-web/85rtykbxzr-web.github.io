@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-05",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-05T00:18:24.138Z",
+  "updatedAt": "2026-12-05T02:54:08.812Z",
   "days": {
     "2026-12-03": {
       "선택": {
@@ -649,14 +649,37 @@
       }
     },
     "2026-12-05": {
-      "완벽한초대": {
-        "title": "완벽한 초대(2D)",
-        "positiveSignal": 0,
-        "mentionCount": 1,
+      "유레카": {
+        "title": "유레카",
+        "positiveSignal": 2,
+        "mentionCount": 2.5,
         "evidence": [
           {
-            "title": "완벽한초대는 왤케 하잎받냐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887631&page=1",
+            "title": "유레카 너무 좋네",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887683&page=1",
+            "date": "2026-12-05",
+            "positive": 2,
+            "rawPositive": 2,
+            "negative": 0,
+            "positiveHits": [
+              {
+                "term": "좋네",
+                "count": 1,
+                "weight": 2,
+                "score": 2,
+                "label": "soft"
+              }
+            ],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          },
+          {
+            "title": "유레카 유운성 gv 몇시간할려나",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=2",
             "date": "2026-12-05",
             "positive": 0,
             "rawPositive": 0,
@@ -665,20 +688,42 @@
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
+            "commentCount": 1,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "유캔씨에브리씽": {
+        "title": "유 캔 씨 에브리씽",
+        "positiveSignal": 0,
+        "mentionCount": 1,
+        "evidence": [
+          {
+            "title": "유캔씨 옵세션 << 현지 반응 뭐가 더 핫했냐?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887672&page=1",
+            "date": "2026-12-05",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": false,
             "commentCount": 0,
             "commentPositive": 0,
             "commentNegative": 0
           }
         ]
       },
-      "유레카": {
-        "title": "유레카",
+      "완벽한초대": {
+        "title": "완벽한 초대(2D)",
         "positiveSignal": 0,
         "mentionCount": 1.5,
         "evidence": [
           {
-            "title": "유레카 유운성 gv 몇시간할려나",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=2",
+            "title": "완벽한초대는 왤케 하잎받냐",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887631&page=2",
             "date": "2026-12-05",
             "positive": 0,
             "rawPositive": 0,
