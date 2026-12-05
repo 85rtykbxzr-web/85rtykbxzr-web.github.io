@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-05",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-05T02:54:08.812Z",
+  "updatedAt": "2026-12-05T03:24:11.919Z",
   "days": {
     "2026-12-03": {
       "선택": {
@@ -651,17 +651,24 @@
     "2026-12-05": {
       "유레카": {
         "title": "유레카",
-        "positiveSignal": 2,
-        "mentionCount": 2.5,
+        "positiveSignal": 8,
+        "mentionCount": 3,
         "evidence": [
           {
             "title": "유레카 너무 좋네",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887683&page=1",
             "date": "2026-12-05",
-            "positive": 2,
-            "rawPositive": 2,
+            "positive": 8,
+            "rawPositive": 8,
             "negative": 0,
             "positiveHits": [
+              {
+                "term": "최고",
+                "count": 1,
+                "weight": 6,
+                "score": 6,
+                "label": "strong"
+              },
               {
                 "term": "좋네",
                 "count": 1,
@@ -673,13 +680,13 @@
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
+            "commentCount": 1,
+            "commentPositive": 6,
             "commentNegative": 0
           },
           {
             "title": "유레카 유운성 gv 몇시간할려나",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=2",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=3",
             "date": "2026-12-05",
             "positive": 0,
             "rawPositive": 0,
@@ -717,7 +724,7 @@
         ]
       },
       "완벽한초대": {
-        "title": "완벽한 초대(2D)",
+        "title": "완벽한 초대",
         "positiveSignal": 0,
         "mentionCount": 1.5,
         "evidence": [

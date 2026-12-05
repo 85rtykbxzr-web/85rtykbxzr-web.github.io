@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-05T02:54:11.335Z",
+  "generatedAt": "2026-12-05T03:24:14.732Z",
   "weekStart": "2026-12-03",
   "weekEnd": "2026-12-05",
   "windowStart": "2026-12-03",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-05&movieCd=028013&playSDT=2026-12-05&screenId=01&showSeq=5",
-      "score": 124.7,
-      "signal": 2,
-      "positiveSignal": 2,
-      "mentionCount": 11.4,
-      "rawPositiveSignal": 2,
-      "rawMentionCount": 14.821928094887362,
+      "score": 153.7,
+      "signal": 8,
+      "positiveSignal": 8,
+      "mentionCount": 11.9,
+      "rawPositiveSignal": 8,
+      "rawMentionCount": 15.321928094887362,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube"
@@ -87,10 +87,17 @@
           "title": "유레카 너무 좋네",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887683&page=1",
           "date": "2026-12-05",
-          "positive": 2,
-          "rawPositive": 2,
+          "positive": 8,
+          "rawPositive": 8,
           "negative": 0,
           "positiveHits": [
+            {
+              "term": "최고",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            },
             {
               "term": "좋네",
               "count": 1,
@@ -102,14 +109,14 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
+          "commentCount": 1,
+          "commentPositive": 6,
           "commentNegative": 0,
           "dayWeight": 1
         },
         {
           "title": "유레카 유운성 gv 몇시간할려나",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=2",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887578&page=3",
           "date": "2026-12-05",
           "positive": 0,
           "rawPositive": 0,
@@ -133,7 +140,7 @@
       "localPosterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122081&playDt=20261205&tsId=TS0039&pno=2",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-05&movieCd=030018&playSDT=2026-12-05&screenId=01&showSeq=3",
       "score": 70.5,
       "signal": 2.5,
       "positiveSignal": 2.5,
@@ -142,15 +149,15 @@
       "rawMentionCount": 8.16096404744368,
       "scheduleBackfill": false,
       "venueIds": [
-        "kucine",
-        "cinecube"
+        "cinecube",
+        "kucine"
       ],
       "venueNames": [
-        "KU시네마테크",
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "KU시네마테크"
       ],
       "nextDate": "2026-12-05",
-      "nextTime": "12:00",
+      "nextTime": "13:55",
       "evidence": [
         {
           "title": "완벽한 초대 그럭저럭 괜찮게 보긴 했는데",
@@ -480,11 +487,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 87,
+    "fetchedPostCount": 96,
     "listedPostCount": 292,
     "detailedPostCount": 4,
     "commentFetchCount": 4,
-    "commentCount": 2,
+    "commentCount": 3,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
