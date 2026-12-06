@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-06T06:13:59.621Z",
+  "generatedAt": "2026-12-06T09:19:41.702Z",
   "weekStart": "2026-12-04",
   "weekEnd": "2026-12-06",
   "windowStart": "2026-12-04",
@@ -18,13 +18,13 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-06&movieCd=030292&playSDT=2026-12-06&screenId=01&showSeq=4",
-      "score": 214.6,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-09&movieCd=030292&playSDT=2026-12-09&screenId=01&showSeq=3",
+      "score": 216.2,
       "signal": 10.1,
       "positiveSignal": 10.1,
-      "mentionCount": 17,
+      "mentionCount": 17.2,
       "rawPositiveSignal": 14,
-      "rawMentionCount": 24.149604009193638,
+      "rawMentionCount": 24.31056805663732,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -34,8 +34,8 @@
         "씨네큐브 광화문",
         "필름포럼"
       ],
-      "nextDate": "2026-12-06",
-      "nextTime": "16:00",
+      "nextDate": "2026-12-09",
+      "nextTime": "14:15",
       "evidence": [
         {
           "title": "유캔씨인지 뭔지 취소표 나올만하냐? 개좆밥임?",
@@ -249,6 +249,110 @@
     },
     {
       "rank": 3,
+      "title": "와일드 호스 나인",
+      "posterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "localPosterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-07&movieCd=029805&playSDT=2026-12-07&screenId=01&showSeq=6",
+      "score": 120,
+      "signal": 18,
+      "positiveSignal": 18,
+      "mentionCount": 4.5,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 4.5,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "cinecube",
+        "filmforum"
+      ],
+      "venueNames": [
+        "씨네큐브 광화문",
+        "필름포럼"
+      ],
+      "nextDate": "2026-12-07",
+      "nextTime": "20:40",
+      "evidence": [
+        {
+          "title": "와일드 호스 나인같은 느낌의 영화 장르를 뭐라고 함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888095&page=2",
+          "date": "2026-12-06",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "와일드호스나인 재밌나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888070&page=2",
+          "date": "2026-12-06",
+          "positive": 18,
+          "rawPositive": 18,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재미있",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "재밋",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼 가치",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋음",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 9,
+          "commentPositive": 18,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
+    },
+    {
+      "rank": 4,
       "title": "유레카",
       "posterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
       "localPosterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
@@ -368,82 +472,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261123_ea64838c.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
-      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
-      "score": 91,
-      "signal": 12,
-      "positiveSignal": 12,
-      "mentionCount": 4.2,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 4.792481250360578,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "filmforum",
-        "cinecube"
-      ],
-      "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-18",
-      "nextTime": "12:10",
-      "evidence": [
-        {
-          "title": "드마카 또 보고 싶어서 보려는데 김민경 gv로 보는거 추천하니?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887758&page=3",
-          "date": "2026-12-05",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 5,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "드마카 레박 평점 언제 저렇게 떨어졌냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888052&page=1",
-          "date": "2026-12-06",
-          "positive": 12,
-          "rawPositive": 12,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "걸작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "최고",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 12,
-          "commentPositive": 12,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
     }
   ],
   "festivalPicks": [],
@@ -452,11 +480,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 116,
+    "fetchedPostCount": 155,
     "listedPostCount": 292,
-    "detailedPostCount": 17,
-    "commentFetchCount": 17,
-    "commentCount": 46,
+    "detailedPostCount": 20,
+    "commentFetchCount": 20,
+    "commentCount": 57,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -465,7 +493,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-06",
     "candidateWindowEnd": "2026-12-20",
-    "candidateCount": 97,
+    "candidateCount": 95,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-04",
     "listLookbackDays": 1,
