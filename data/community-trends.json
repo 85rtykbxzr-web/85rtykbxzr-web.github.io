@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-07T18:23:06.708Z",
+  "generatedAt": "2026-12-07T22:55:07.904Z",
   "weekStart": "2026-12-06",
   "weekEnd": "2026-12-08",
   "windowStart": "2026-12-06",
@@ -271,6 +271,126 @@
     },
     {
       "rank": 3,
+      "title": "와일드 호스 나인",
+      "posterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "localPosterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121961&playDt=20261208&tsId=TS0056&pno=4",
+      "score": 78.6,
+      "signal": 9.3,
+      "positiveSignal": 9.3,
+      "mentionCount": 3.8,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 6,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum",
+        "cinecube"
+      ],
+      "venueNames": [
+        "필름포럼",
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-12-08",
+      "nextTime": "19:00",
+      "evidence": [
+        {
+          "title": "와일드 호스 나인같은 느낌의 영화 장르를 뭐라고 함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888095&page=2",
+          "date": "2026-12-06",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "와일드호스나인 재밌나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888070&page=2",
+          "date": "2026-12-06",
+          "positive": 18,
+          "rawPositive": 18,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재미있",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "재밋",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼 가치",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋음",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 9,
+          "commentPositive": 18,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "와호나 어치피 오스카 시즌에 다시 걸어주겠지?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888792&page=1",
+          "date": "2026-12-08",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
+    },
+    {
+      "rank": 4,
       "title": "드라이브 마이 카(류스케감독 필모 깨기)",
       "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
       "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
@@ -360,110 +480,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "와일드 호스 나인",
-      "posterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
-      "localPosterUrl": "/assets/recommendation-posters/d6ba6e7b3198f7d4.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121961&playDt=20261208&tsId=TS0056&pno=4",
-      "score": 63.6,
-      "signal": 9.3,
-      "positiveSignal": 9.3,
-      "mentionCount": 2.3,
-      "rawPositiveSignal": 18,
-      "rawMentionCount": 4.5,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "filmforum",
-        "cinecube"
-      ],
-      "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-08",
-      "nextTime": "19:00",
-      "evidence": [
-        {
-          "title": "와일드 호스 나인같은 느낌의 영화 장르를 뭐라고 함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888095&page=2",
-          "date": "2026-12-06",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "와일드호스나인 재밌나",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888070&page=2",
-          "date": "2026-12-06",
-          "positive": 18,
-          "rawPositive": 18,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재미있",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "재밋",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "재밌",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "볼 가치",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            },
-            {
-              "term": "볼만",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            },
-            {
-              "term": "좋음",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 9,
-          "commentPositive": 18,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
     }
   ],
   "festivalPicks": [],
@@ -472,11 +488,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 57,
+    "fetchedPostCount": 64,
     "listedPostCount": 292,
-    "detailedPostCount": 5,
-    "commentFetchCount": 5,
-    "commentCount": 10,
+    "detailedPostCount": 6,
+    "commentFetchCount": 6,
+    "commentCount": 12,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
