@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-07T06:13:32.069Z",
+  "generatedAt": "2026-12-07T09:19:21.809Z",
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-07",
   "windowStart": "2026-12-05",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-09&movieCd=030292&playSDT=2026-12-09&screenId=01&showSeq=3",
-      "score": 172.4,
-      "signal": 7.3,
-      "positiveSignal": 7.3,
-      "mentionCount": 13.9,
-      "rawPositiveSignal": 14,
-      "rawMentionCount": 22.149604009193638,
+      "score": 218.4,
+      "signal": 11.3,
+      "positiveSignal": 11.3,
+      "mentionCount": 16.9,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 25.149604009193638,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -255,7 +255,7 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-07&movieCd=029805&playSDT=2026-12-07&screenId=01&showSeq=6",
-      "score": 87.2,
+      "score": 87.7,
       "signal": 13,
       "positiveSignal": 13,
       "mentionCount": 3.2,
@@ -353,70 +353,81 @@
     },
     {
       "rank": 4,
-      "title": "레이 건",
-      "posterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
-      "localPosterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
+      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
+      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
+      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261209&tsId=TS0039&pno=4",
-      "score": 66.6,
-      "signal": 9.2,
-      "positiveSignal": 9.2,
-      "mentionCount": 2.8,
-      "rawPositiveSignal": 14,
-      "rawMentionCount": 4.160964047443681,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
+      "score": 80.9,
+      "signal": 8.6,
+      "positiveSignal": 8.6,
+      "mentionCount": 4.5,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 6.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
-        "kucine"
+        "filmforum",
+        "cinecube"
       ],
       "venueNames": [
-        "KU시네마테크"
+        "필름포럼",
+        "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-09",
-      "nextTime": "17:10",
+      "nextDate": "2026-12-18",
+      "nextTime": "12:10",
       "evidence": [
         {
-          "title": "노스포) 레이 건, 뇌 빼고 보면 볼만함",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887710&page=3",
+          "title": "드마카 또 보고 싶어서 보려는데 김민경 gv로 보는거 추천하니?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887758&page=3",
           "date": "2026-12-05",
-          "positive": 10,
-          "rawPositive": 10,
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 5,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "드마카 레박 평점 언제 저렇게 떨어졌냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888052&page=3",
+          "date": "2026-12-06",
+          "positive": 12,
+          "rawPositive": 12,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "잘만들",
+              "term": "걸작",
               "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
             },
             {
-              "term": "재밌",
+              "term": "최고",
               "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "볼만",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
             }
           ],
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 4,
-          "commentPositive": 8,
+          "commentCount": 12,
+          "commentPositive": 12,
           "commentNegative": 0,
-          "dayWeight": 0.518
+          "dayWeight": 0.72
         },
         {
-          "title": "레이건 극장 관람 vs 베헤모스",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888064&page=2",
-          "date": "2026-12-06",
+          "title": "누유림 드마카에서보고 뉴페이스 나왔구나 싶었는데",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888478&page=1",
+          "date": "2026-12-07",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
@@ -424,37 +435,13 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "베헤모스 vs 레이건 vs 완벽한 초대",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888341&page=2",
-          "date": "2026-12-07",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "극장서",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
+          "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
     }
   ],
   "festivalPicks": [],
@@ -463,11 +450,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 141,
+    "fetchedPostCount": 180,
     "listedPostCount": 292,
-    "detailedPostCount": 12,
-    "commentFetchCount": 12,
-    "commentCount": 16,
+    "detailedPostCount": 15,
+    "commentFetchCount": 15,
+    "commentCount": 19,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
