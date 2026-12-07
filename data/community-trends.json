@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-06T21:11:03.116Z",
+  "generatedAt": "2026-12-07T00:16:37.350Z",
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-07",
   "windowStart": "2026-12-05",
@@ -136,12 +136,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122044&playDt=20261208&tsId=TS0056&pno=3",
-      "score": 123.8,
+      "score": 126.8,
       "signal": 10.1,
       "positiveSignal": 10.1,
-      "mentionCount": 8.2,
+      "mentionCount": 8.5,
       "rawPositiveSignal": 14,
-      "rawMentionCount": 12.292481250360577,
+      "rawMentionCount": 12.584962500721154,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -353,79 +353,108 @@
     },
     {
       "rank": 4,
-      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
-      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
+      "title": "레이 건",
+      "posterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
+      "localPosterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
-      "score": 65.9,
-      "signal": 8.6,
-      "positiveSignal": 8.6,
-      "mentionCount": 3,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 4.792481250360578,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261209&tsId=TS0039&pno=4",
+      "score": 66.6,
+      "signal": 9.2,
+      "positiveSignal": 9.2,
+      "mentionCount": 2.8,
+      "rawPositiveSignal": 14,
+      "rawMentionCount": 4.160964047443681,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum",
-        "cinecube"
+        "kucine"
       ],
       "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
+        "KU시네마테크"
       ],
-      "nextDate": "2026-12-18",
-      "nextTime": "12:10",
+      "nextDate": "2026-12-09",
+      "nextTime": "17:10",
       "evidence": [
         {
-          "title": "드마카 또 보고 싶어서 보려는데 김민경 gv로 보는거 추천하니?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887758&page=3",
+          "title": "노스포) 레이 건, 뇌 빼고 보면 볼만함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1887710&page=3",
           "date": "2026-12-05",
+          "positive": 10,
+          "rawPositive": 10,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "잘만들",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 8,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "레이건 극장 관람 vs 베헤모스",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888064&page=2",
+          "date": "2026-12-06",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
           "positiveHits": [],
           "negativeHits": [],
           "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 5,
+          "reviewQuestion": false,
+          "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.518
+          "dayWeight": 0.72
         },
         {
-          "title": "드마카 레박 평점 언제 저렇게 떨어졌냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888052&page=3",
-          "date": "2026-12-06",
-          "positive": 12,
-          "rawPositive": 12,
+          "title": "베헤모스 vs 레이건 vs 완벽한 초대",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888341&page=1",
+          "date": "2026-12-07",
+          "positive": 4,
+          "rawPositive": 4,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "걸작",
+              "term": "극장서",
               "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "최고",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
             }
           ],
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 12,
-          "commentPositive": 12,
+          "commentCount": 0,
+          "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg"
     }
   ],
   "festivalPicks": [],
@@ -434,11 +463,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 44,
+    "fetchedPostCount": 64,
     "listedPostCount": 292,
-    "detailedPostCount": 7,
-    "commentFetchCount": 7,
-    "commentCount": 6,
+    "detailedPostCount": 8,
+    "commentFetchCount": 8,
+    "commentCount": 8,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
