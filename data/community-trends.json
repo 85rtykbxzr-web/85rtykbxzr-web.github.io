@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-08T00:12:26.912Z",
+  "generatedAt": "2026-12-08T03:18:48.061Z",
   "weekStart": "2026-12-06",
   "weekEnd": "2026-12-08",
   "windowStart": "2026-12-06",
@@ -391,95 +391,96 @@
     },
     {
       "rank": 4,
-      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
-      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
+      "title": "완벽한 초대",
+      "posterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
+      "localPosterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
-      "score": 68.1,
-      "signal": 6.2,
-      "positiveSignal": 6.2,
-      "mentionCount": 4.2,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 6.5,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-08&movieCd=030018&playSDT=2026-12-08&screenId=02&showSeq=3",
+      "score": 71.6,
+      "signal": 6.9,
+      "positiveSignal": 6.9,
+      "mentionCount": 4,
+      "rawPositiveSignal": 8,
+      "rawMentionCount": 4.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum",
-        "cinecube"
+        "cinecube",
+        "kucine"
       ],
       "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "KU시네마테크"
       ],
-      "nextDate": "2026-12-18",
-      "nextTime": "12:10",
+      "nextDate": "2026-12-08",
+      "nextTime": "13:55",
       "evidence": [
         {
-          "title": "드마카 레박 평점 언제 저렇게 떨어졌냐",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888052&page=3",
-          "date": "2026-12-06",
-          "positive": 12,
-          "rawPositive": 12,
+          "title": "베헤모스 vs 레이건 vs 완벽한 초대",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888341&page=4",
+          "date": "2026-12-07",
+          "positive": 4,
+          "rawPositive": 4,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "걸작",
+              "term": "극장서",
               "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "최고",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
             }
           ],
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 12,
-          "commentPositive": 12,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "드마카는 사람들이 왤케 많이 봐주는거임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888518&page=1",
-          "date": "2026-12-07",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 7,
+          "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 0.72
         },
         {
-          "title": "누유림 드마카에서보고 뉴페이스 나왔구나 싶었는데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888478&page=2",
-          "date": "2026-12-07",
+          "title": "미국 완벽한 초대 하입은 진짜 기괴하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888810&page=1",
+          "date": "2026-12-08",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "명작",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "완벽한 초대는 진짜 몰겠다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888736&page=2",
+          "date": "2026-12-08",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
           "positiveHits": [],
           "negativeHits": [],
-          "questionLike": true,
+          "questionLike": false,
           "reviewQuestion": false,
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
     }
   ],
   "festivalPicks": [],
@@ -488,11 +489,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 71,
+    "fetchedPostCount": 93,
     "listedPostCount": 292,
-    "detailedPostCount": 6,
-    "commentFetchCount": 6,
-    "commentCount": 12,
+    "detailedPostCount": 7,
+    "commentFetchCount": 7,
+    "commentCount": 14,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -501,7 +502,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-08",
     "candidateWindowEnd": "2026-12-22",
-    "candidateCount": 91,
+    "candidateCount": 93,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-06",
     "listLookbackDays": 1,
