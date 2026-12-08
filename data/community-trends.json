@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-08T15:13:02.298Z",
+  "generatedAt": "2026-12-08T18:11:03.521Z",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-09",
   "windowStart": "2026-12-07",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-09&movieCd=030292&playSDT=2026-12-09&screenId=01&showSeq=3",
-      "score": 231.8,
+      "score": 238.4,
       "signal": 5,
       "positiveSignal": 5,
-      "mentionCount": 20.8,
+      "mentionCount": 21.5,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 30.491853096329674,
+      "rawMentionCount": 31.152817143773355,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -223,32 +223,64 @@
     },
     {
       "rank": 3,
-      "title": "열정",
-      "posterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
-      "localPosterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
+      "title": "마른 잎",
+      "posterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
+      "localPosterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122115&playDt=20261209&tsId=TS0056&pno=4",
-      "score": 28.4,
+      "url": "https://www.tinyticket.net/event/EV7og39koQhH",
+      "score": 44.2,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 2.5,
+      "mentionCount": 4.4,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 4.19615871138938,
+      "rawMentionCount": 5.792481250360578,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum"
+        "sac"
       ],
       "venueNames": [
-        "필름포럼"
+        "서울아트시네마"
       ],
-      "nextDate": "2026-12-09",
-      "nextTime": "16:20",
+      "nextDate": "2026-12-12",
+      "nextTime": "17:10",
       "evidence": [
         {
-          "title": "열정 개봉 2일전인데 CGV 상영관 이거 맞냐?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888384&page=4",
+          "title": "라이카 12일 행잉록이랑 마른잎 시간표 뭐임 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888273&page=5",
           "date": "2026-12-07",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "마른잎 나중에 4k ai 업스케일링 해서 봐야지",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888757&page=4",
+          "date": "2026-12-08",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "내일 마른 잎을 보까 유레카를 볼까",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889045&page=1",
+          "date": "2026-12-09",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
@@ -256,88 +288,55 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
-          "commentCount": 6,
+          "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "유캔씨 vs 열정",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888949&page=1",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/8htVq2GRrGyz5MUVO60hBsYuzES.jpg"
     },
     {
       "rank": 4,
-      "title": "레이 건",
-      "posterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
-      "localPosterUrl": "/assets/recommendation-posters/6597aef2f9c69746.webp",
+      "title": "유레카",
+      "posterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
+      "localPosterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261209&tsId=TS0039&pno=4",
-      "score": 27.9,
-      "signal": 3.5,
-      "positiveSignal": 3.5,
-      "mentionCount": 1.2,
-      "rawPositiveSignal": 6,
-      "rawMentionCount": 2,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-09&movieCd=028013&playSDT=2026-12-09&screenId=01&showSeq=2",
+      "score": 37.6,
+      "signal": 2.1,
+      "positiveSignal": 2.1,
+      "mentionCount": 2.8,
+      "rawPositiveSignal": 4,
+      "rawMentionCount": 3.5,
       "scheduleBackfill": false,
       "venueIds": [
-        "kucine"
+        "cinecube"
       ],
       "venueNames": [
-        "KU시네마테크"
+        "씨네큐브 광화문"
       ],
       "nextDate": "2026-12-09",
-      "nextTime": "17:10",
+      "nextTime": "11:30",
       "evidence": [
         {
-          "title": "베헤모스 vs 레이건 vs 완벽한 초대",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888341&page=4",
+          "title": "유튜브에 김소미 유레카 GV영상 있어서 보는데 좋네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888377&page=4",
           "date": "2026-12-07",
           "positive": 4,
           "rawPositive": 4,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "극장서",
+              "term": "괜찮",
               "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "레이 건 후기 - 소프트 보일드",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888857&page=3",
-          "date": "2026-12-08",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
             {
-              "term": "볼만",
+              "term": "좋네",
               "count": 1,
               "weight": 2,
               "score": 2,
@@ -347,13 +346,29 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 0,
+          "commentCount": 1,
+          "commentPositive": 2,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "내일 마른 잎을 보까 유레카를 볼까",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889045&page=1",
+          "date": "2026-12-09",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261123_ea64838c.jpg"
     }
   ],
   "festivalPicks": [],
@@ -362,11 +377,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 4,
+    "fetchedPostCount": 27,
     "listedPostCount": 292,
-    "detailedPostCount": 1,
-    "commentFetchCount": 1,
-    "commentCount": 1,
+    "detailedPostCount": 2,
+    "commentFetchCount": 2,
+    "commentCount": 7,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
