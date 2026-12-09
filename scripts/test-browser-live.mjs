@@ -67,6 +67,40 @@ assert.equal(noScreenings.sessions.length, 0);
 const closed = await fetchBrowserVenue(browserLiveConfigs[1], { now, fetchImpl: async () => ({ ok: true, json: async () => ({ RetCode: "success", Recordset: [] }) }) });
 assert.equal(closed.status, "ok", "a cinema with no dates ahead is closed, not failing");
 assert.equal(closed.empty, true);
+// All-night programmes list late screenings as "30:15" on the evening's date (Laika, 2026-12-12).
+// They move to the next calendar day; booking keeps the official date; the cinema is not emptied.
+const overnight = await fetchBrowserVenue(browserLiveConfigs[1], { now, fetchImpl: async (url, options) => {
+  const result = await fetchImpl(url, options);
+  const body = await result.json();
+  if (new URL(url).searchParams.get("PlaySDT") === "2026-09-12") {
+    body.Recordset.push({ ...body.Recordset[0], StartTime: "30:15", MovieCd: "night1", MovieNm: "Night 1", ShowSeq: 90 });
+    body.Recordset.push({ ...body.Recordset[0], StartTime: "32:00", MovieCd: "night2", MovieNm: "Night 2", ShowSeq: 91 });
+  }
+  return { ok: true, json: async () => body };
+} });
+assert.equal(overnight.sessions.length, 34, "overnight screenings must not empty the cinema");
+const night = overnight.sessions.find((session) => session.title === "Night 1");
+assert.equal(night.date, "2026-09-13");
+assert.equal(night.time, "06:15");
+assert.equal(new URL(night.bookingUrl).searchParams.get("PlaySDT"), "2026-09-12", "booking keeps the official date");
+assert.equal(overnight.sessions.find((session) => session.title === "Night 2").time, "08:00");
+// One broken row is skipped and counted; the rest of the cinema stays.
+const oneBroken = await fetchBrowserVenue(browserLiveConfigs[1], { now, fetchImpl: async (url, options) => {
+  const result = await fetchImpl(url, options);
+  const body = await result.json();
+  if (new URL(url).searchParams.get("PlaySDT") === "2026-09-12") body.Recordset[0] = { ...body.Recordset[0], MovieNm: "" };
+  return { ok: true, json: async () => body };
+} });
+assert.equal(oneBroken.sessions.length, 31);
+assert.equal(oneBroken.skipped, 1);
+// Most rows broken means the format changed: fail instead of showing a guess.
+await assert.rejects(() => fetchBrowserVenue(browserLiveConfigs[1], { now, fetchImpl: async (url, options) => {
+  const result = await fetchImpl(url, options);
+  const body = await result.json();
+  if (new URL(url).searchParams.has("PlaySDT")) body.Recordset = body.Recordset.map((row) => ({ ...row, StartTime: "" }));
+  return { ok: true, json: async () => body };
+} }), /필수 정보/);
+
 const partial = await refreshBrowserLiveSchedule(prepared, { now, retryDelayMs: 0, cache: null, fetchImpl: (url, options) => {
   if (new URL(url).searchParams.get("CinemaCd") === "000065") throw new Error("offline");
   return fetchImpl(url, options);

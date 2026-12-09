@@ -73,9 +73,14 @@ function dateValue(value) {
 }
 
 export function browserSession(config, item, date) {
-  const time = String(item.StartTime || "").match(/^(\d{1,2}):(\d{2})/)?.slice(1).map((part) => part.padStart(2, "0")).join(":");
-  if (!time || Number(time.slice(0, 2)) > 29 || Number(time.slice(3)) > 59 || !item.MovieNm || !item.MovieCd || !item.ScreenCd || item.ShowSeq == null) throw new Error("공식 상영회차의 필수 정보가 누락됐습니다.");
+  const officialTime = String(item.StartTime || "").match(/^(\d{1,2}):(\d{2})/)?.slice(1).map((part) => part.padStart(2, "0")).join(":");
+  if (!officialTime || Number(officialTime.slice(0, 2)) > 47 || Number(officialTime.slice(3)) > 59 || !item.MovieNm || !item.MovieCd || !item.ScreenCd || item.ShowSeq == null) throw new Error("공식 상영회차의 필수 정보가 누락됐습니다.");
   if (item.PlaySDT && dateValue(item.PlaySDT) !== date) throw new Error("공식 상영회차의 날짜가 요청과 다릅니다.");
+  // All-night programmes list their late screenings on the evening's date as "30:15" (06:15 the
+  // next morning). Show them on the calendar day they actually start; booking keeps the official date.
+  const overnight = Number(officialTime.slice(0, 2)) >= 24;
+  const time = overnight ? `${String(Number(officialTime.slice(0, 2)) - 24).padStart(2, "0")}:${officialTime.slice(3)}` : officialTime;
+  const sessionDate = overnight ? new Date(Date.parse(`${date}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10) : date;
   const remaining = item.SeatRemainCnt ?? item.RemainSeatCnt;
   if (item.CinemaCd && String(item.CinemaCd) !== config.cinemaCd) throw new Error("공식 상영회차의 영화관이 요청과 다릅니다.");
   if (remaining != null && (!Number.isFinite(Number(remaining)) || Number(remaining) < 0)) throw new Error("공식 잔여 좌석 수를 확인할 수 없습니다.");
@@ -92,7 +97,7 @@ export function browserSession(config, item, date) {
   }
   return {
     id: `live-${config.venueId}-${date.replaceAll("-", "")}-${item.MovieCd}-${item.ScreenCd}-${item.ShowSeq}`,
-    date, time, timeSort: time, title: item.MovieNm, venueId: config.venueId,
+    date: sessionDate, time, timeSort: time, title: item.MovieNm, venueId: config.venueId,
     screen: item.ScreenNm || config.name, program,
     kind: /영화제/.test(program) ? "festival" : /GV|관객과의 대화|톡|토크|강연/.test(program) ? "talk" : "program",
     status: !reserve ? "needs-check" : remaining != null && Number(remaining) === 0 ? "soldout" : "confirmed",
@@ -123,10 +128,19 @@ export async function fetchBrowserVenue(config, { fetchImpl = fetch, now = new D
   if (!dates.length) return { venueId: config.venueId, sourceId: config.sourceId, sessions: [], checkedAt: new Date().toISOString(), status: "ok", empty: true };
   if (new Set(dates).size !== dates.length) throw new Error("공식 시간표 형식이 평소와 달라요");
   const sessions = [];
+  let rowCount = 0;
+  let skipped = 0;
+  let firstRowError = null;
   for (const date of dates) {
     const rows = await apiRows("third-party-type2-timetable-list", config, { PlaySDT: date, ImgSize: "small" }, fetchImpl);
-    sessions.push(...rows.map((item) => browserSession(config, item, date)));
+    rowCount += rows.length;
+    // One odd screening must not empty the whole cinema: skip that row and keep the rest.
+    for (const item of rows) {
+      try { sessions.push(browserSession(config, item, date)); } catch (error) { skipped += 1; firstRowError ||= error; }
+    }
   }
+  // When most rows fail, the format itself changed: fail loudly instead of showing a thin guess.
+  if (skipped && skipped * 2 > rowCount) throw firstRowError;
   if (new Set(sessions.map((session) => session.id)).size !== sessions.length) throw new Error("공식 시간표 형식이 평소와 달라요");
   const naturalKeys = sessions.map((session) => `${session.date}|${session.time}|${session.screen}|${session.title}`);
   if (new Set(naturalKeys).size !== sessions.length) throw new Error("공식 시간표 형식이 평소와 달라요");
@@ -135,7 +149,7 @@ export async function fetchBrowserVenue(config, { fetchImpl = fetch, now = new D
   // It is shown as it is; `thin` only marks it for the ?live-debug view.
   const activeDates = new Set(sessions.map((session) => session.date));
   const thin = sessions.length < config.minimum || activeDates.size < config.minimumDates;
-  return { venueId: config.venueId, sourceId: config.sourceId, sessions, checkedAt: new Date().toISOString(), status: "ok", thin };
+  return { venueId: config.venueId, sourceId: config.sourceId, sessions, checkedAt: new Date().toISOString(), status: "ok", thin, ...(skipped ? { skipped } : {}) };
 }
 
 // The cinemas' API answers a visitor's browser most of the time but not always, so one
