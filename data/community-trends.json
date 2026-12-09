@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-09T05:39:47.265Z",
+  "generatedAt": "2026-12-09T06:12:46.752Z",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-09",
   "windowStart": "2026-12-07",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261209&tsId=TS0057&pno=6",
-      "score": 294,
+      "score": 315.3,
       "signal": 9,
       "positiveSignal": 9,
-      "mentionCount": 25.4,
+      "mentionCount": 27.5,
       "rawPositiveSignal": 12,
-      "rawMentionCount": 35.10626244157761,
+      "rawMentionCount": 37.23777964449451,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -239,6 +239,66 @@
     },
     {
       "rank": 3,
+      "title": "마우스",
+      "posterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
+      "localPosterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122145&playDt=20261216&tsId=TS0057&pno=6",
+      "score": 59,
+      "signal": 12,
+      "positiveSignal": 12,
+      "mentionCount": 1,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 1,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum",
+        "cinecube"
+      ],
+      "venueNames": [
+        "필름포럼",
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-12-16",
+      "nextTime": "19:30",
+      "evidence": [
+        {
+          "title": "마우스 아쉽다...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889128&page=1",
+          "date": "2026-12-09",
+          "positive": 12,
+          "rawPositive": 12,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "걸작",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            },
+            {
+              "term": "올해의",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
+    },
+    {
+      "rank": 4,
       "title": "마른 잎",
       "posterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
       "localPosterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
@@ -311,80 +371,6 @@
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/8htVq2GRrGyz5MUVO60hBsYuzES.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "유레카",
-      "posterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
-      "localPosterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-11&movieCd=028013&playSDT=2026-12-11&screenId=02&showSeq=6",
-      "score": 38.7,
-      "signal": 2.1,
-      "positiveSignal": 2.1,
-      "mentionCount": 2.9,
-      "rawPositiveSignal": 4,
-      "rawMentionCount": 3.660964047443681,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-11",
-      "nextTime": "19:50",
-      "evidence": [
-        {
-          "title": "유튜브에 김소미 유레카 GV영상 있어서 보는데 좋네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888377&page=4",
-          "date": "2026-12-07",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "괜찮",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            },
-            {
-              "term": "좋네",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 2,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "내일 마른 잎을 보까 유레카를 볼까",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889045&page=2",
-          "date": "2026-12-09",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261123_ea64838c.jpg"
     }
   ],
   "festivalPicks": [],
@@ -393,11 +379,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 74,
+    "fetchedPostCount": 85,
     "listedPostCount": 292,
-    "detailedPostCount": 5,
-    "commentFetchCount": 5,
-    "commentCount": 16,
+    "detailedPostCount": 7,
+    "commentFetchCount": 7,
+    "commentCount": 21,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,

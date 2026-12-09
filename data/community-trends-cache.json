@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-09",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-09T05:39:43.566Z",
+  "updatedAt": "2026-12-09T06:12:43.653Z",
   "days": {
     "2026-12-07": {
       "유캔씨에브리씽": {
@@ -749,8 +749,23 @@
       "유캔씨에브리씽": {
         "title": "유 캔 씨 에브리씽(2D)",
         "positiveSignal": 4,
-        "mentionCount": 6.11440934524794,
+        "mentionCount": 8.245926548164837,
         "evidence": [
+          {
+            "title": "유캔씨에브리씽 본 후기",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889132&page=1",
+            "date": "2026-12-09",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 1,
+            "commentPositive": 0,
+            "commentNegative": 0
+          },
           {
             "title": "유캔씨 보기 전에 주요 보도물은 꼭 보는거 추천",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889109&page=1",
@@ -770,7 +785,7 @@
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 4,
+            "commentCount": 5,
             "commentPositive": 0,
             "commentNegative": 0
           },
@@ -785,22 +800,44 @@
             "negativeHits": [],
             "questionLike": true,
             "reviewQuestion": false,
-            "commentCount": 2,
+            "commentCount": 4,
             "commentPositive": 0,
             "commentNegative": 0
-          },
+          }
+        ]
+      },
+      "마우스": {
+        "title": "마우스(2D)",
+        "positiveSignal": 12,
+        "mentionCount": 1,
+        "evidence": [
           {
-            "title": "스포) 유캔씨 본 사람들 들어와봐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889029&page=2",
+            "title": "마우스 아쉽다...",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889128&page=1",
             "date": "2026-12-09",
-            "positive": 0,
-            "rawPositive": 0,
+            "positive": 12,
+            "rawPositive": 12,
             "negative": 0,
-            "positiveHits": [],
+            "positiveHits": [
+              {
+                "term": "걸작",
+                "count": 1,
+                "weight": 6,
+                "score": 6,
+                "label": "strong"
+              },
+              {
+                "term": "올해의",
+                "count": 1,
+                "weight": 6,
+                "score": 6,
+                "label": "strong"
+              }
+            ],
             "negativeHits": [],
-            "questionLike": true,
+            "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 4,
+            "commentCount": 0,
             "commentPositive": 0,
             "commentNegative": 0
           }
