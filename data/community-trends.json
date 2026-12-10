@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-10T00:20:41.124Z",
+  "generatedAt": "2026-12-10T03:11:21.400Z",
   "weekStart": "2026-12-08",
   "weekEnd": "2026-12-10",
   "windowStart": "2026-12-08",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-10&movieCd=030292&playSDT=2026-12-10&screenId=01&showSeq=3",
-      "score": 834.8,
-      "signal": 41.4,
-      "positiveSignal": 41.4,
-      "mentionCount": 66.5,
-      "rawPositiveSignal": 54,
-      "rawMentionCount": 89.40307137571348,
+      "score": 835.9,
+      "signal": 37.4,
+      "positiveSignal": 37.4,
+      "mentionCount": 68.2,
+      "rawPositiveSignal": 50,
+      "rawMentionCount": 91.1105901253529,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -130,6 +130,80 @@
     },
     {
       "rank": 2,
+      "title": "열정",
+      "posterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
+      "localPosterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122115&playDt=20261211&tsId=TS0057&pno=4",
+      "score": 60.3,
+      "signal": 6,
+      "positiveSignal": 6,
+      "mentionCount": 3.4,
+      "rawPositiveSignal": 6,
+      "rawMentionCount": 4.292481250360578,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum"
+      ],
+      "venueNames": [
+        "필름포럼"
+      ],
+      "nextDate": "2026-12-11",
+      "nextTime": "16:20",
+      "evidence": [
+        {
+          "title": "유캔씨 vs 열정",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888949&page=1",
+          "date": "2026-12-08",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "사라진 열정을 되살리는 방법 없냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889369&page=1",
+          "date": "2026-12-10",
+          "positive": 6,
+          "rawPositive": 6,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "추천",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "좋고",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 9,
+          "commentPositive": 4,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+    },
+    {
+      "rank": 3,
       "title": "마우스",
       "posterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
       "localPosterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
@@ -189,7 +263,7 @@
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "완벽한 초대",
       "posterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
       "localPosterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
@@ -272,65 +346,6 @@
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "마른 잎",
-      "posterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
-      "localPosterUrl": "/assets/recommendation-posters/c9fc524c8243b621.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.tinyticket.net/event/EV7og39koQhH",
-      "score": 26.4,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 2.6,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 4.160964047443681,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "sac"
-      ],
-      "venueNames": [
-        "서울아트시네마"
-      ],
-      "nextDate": "2026-12-12",
-      "nextTime": "17:10",
-      "evidence": [
-        {
-          "title": "마른잎 나중에 4k ai 업스케일링 해서 봐야지",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888757&page=4",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "내일 마른 잎을 보까 유레카를 볼까",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889045&page=3",
-          "date": "2026-12-09",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/8htVq2GRrGyz5MUVO60hBsYuzES.jpg"
     }
   ],
   "festivalPicks": [],
@@ -339,11 +354,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 59,
+    "fetchedPostCount": 74,
     "listedPostCount": 292,
-    "detailedPostCount": 14,
-    "commentFetchCount": 14,
-    "commentCount": 32,
+    "detailedPostCount": 16,
+    "commentFetchCount": 16,
+    "commentCount": 43,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
