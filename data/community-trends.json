@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-10T03:11:21.400Z",
+  "generatedAt": "2026-12-10T06:17:19.155Z",
   "weekStart": "2026-12-08",
   "weekEnd": "2026-12-10",
   "windowStart": "2026-12-08",
@@ -18,13 +18,13 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-10&movieCd=030292&playSDT=2026-12-10&screenId=01&showSeq=3",
-      "score": 835.9,
-      "signal": 37.4,
-      "positiveSignal": 37.4,
-      "mentionCount": 68.2,
-      "rawPositiveSignal": 50,
-      "rawMentionCount": 91.1105901253529,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-10&movieCd=030292&playSDT=2026-12-10&screenId=01&showSeq=4",
+      "score": 922.8,
+      "signal": 41.4,
+      "positiveSignal": 41.4,
+      "mentionCount": 75.3,
+      "rawPositiveSignal": 54,
+      "rawMentionCount": 98.19555262607406,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -35,7 +35,7 @@
         "필름포럼"
       ],
       "nextDate": "2026-12-10",
-      "nextTime": "13:20",
+      "nextTime": "16:30",
       "evidence": [
         {
           "title": "유캔씨 vs 타여초 vs 베천시",
@@ -136,11 +136,11 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122115&playDt=20261211&tsId=TS0057&pno=4",
-      "score": 60.3,
-      "signal": 6,
-      "positiveSignal": 6,
+      "score": 84.3,
+      "signal": 12,
+      "positiveSignal": 12,
       "mentionCount": 3.4,
-      "rawPositiveSignal": 6,
+      "rawPositiveSignal": 12,
       "rawMentionCount": 4.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
@@ -172,10 +172,17 @@
           "title": "사라진 열정을 되살리는 방법 없냐",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889369&page=1",
           "date": "2026-12-10",
-          "positive": 6,
-          "rawPositive": 6,
+          "positive": 12,
+          "rawPositive": 12,
           "negative": 0,
           "positiveHits": [
+            {
+              "term": "감동",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
             {
               "term": "추천",
               "count": 1,
@@ -184,7 +191,88 @@
               "label": "clear"
             },
             {
+              "term": "봐라",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
               "term": "좋고",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 16,
+          "commentPositive": 10,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+    },
+    {
+      "rank": 3,
+      "title": "추락의 해부",
+      "posterUrl": "/assets/recommendation-posters/fd46a12338d2a63d.webp",
+      "localPosterUrl": "/assets/recommendation-posters/fd46a12338d2a63d.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122093&playDt=20261210&tsId=TS0057&pno=4",
+      "score": 47.2,
+      "signal": 4,
+      "positiveSignal": 4,
+      "mentionCount": 3,
+      "rawPositiveSignal": 4,
+      "rawMentionCount": 3.5,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum"
+      ],
+      "venueNames": [
+        "필름포럼"
+      ],
+      "nextDate": "2026-12-10",
+      "nextTime": "17:00",
+      "evidence": [
+        {
+          "title": "추락의 해부",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888860&page=3",
+          "date": "2026-12-08",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "추락의 해부 절대 보지마라 드럽게 재미없음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889377&page=1",
+          "date": "2026-12-10",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "좋고",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋음",
               "count": 1,
               "weight": 2,
               "score": 2,
@@ -200,10 +288,10 @@
           "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "마우스",
       "posterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
       "localPosterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
@@ -261,91 +349,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
-    },
-    {
-      "rank": 4,
-      "title": "완벽한 초대",
-      "posterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
-      "localPosterUrl": "/assets/recommendation-posters/5d69549570a4dbc0.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-10&movieCd=030018&playSDT=2026-12-10&screenId=02&showSeq=3",
-      "score": 41.7,
-      "signal": 2.1,
-      "positiveSignal": 2.1,
-      "mentionCount": 3,
-      "rawPositiveSignal": 4,
-      "rawMentionCount": 5.084962500721156,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube",
-        "kucine"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문",
-        "KU시네마테크"
-      ],
-      "nextDate": "2026-12-10",
-      "nextTime": "13:40",
-      "evidence": [
-        {
-          "title": "미국 완벽한 초대 하입은 진짜 기괴하네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888810&page=3",
-          "date": "2026-12-08",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "명작",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "완벽한 초대는 진짜 몰겠다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888736&page=5",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "오바마 완벽한 초대 거른게 진짜 웃기네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889088&page=3",
-          "date": "2026-12-09",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
     }
   ],
   "festivalPicks": [],
@@ -354,20 +357,20 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 74,
+    "fetchedPostCount": 111,
     "listedPostCount": 292,
-    "detailedPostCount": 16,
-    "commentFetchCount": 16,
-    "commentCount": 43,
+    "detailedPostCount": 24,
+    "commentFetchCount": 24,
+    "commentCount": 65,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
-    "oldestScannedDate": "2026-12-08",
+    "oldestScannedDate": "2026-12-09",
     "newestScannedDate": "2026-12-10",
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-10",
     "candidateWindowEnd": "2026-12-24",
-    "candidateCount": 101,
+    "candidateCount": 103,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-08",
     "listLookbackDays": 1,
