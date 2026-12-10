@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-10T12:14:28.974Z",
-  "weekStart": "2026-12-08",
-  "weekEnd": "2026-12-10",
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-10",
+  "generatedAt": "2026-12-10T15:20:18.121Z",
+  "weekStart": "2026-12-09",
+  "weekEnd": "2026-12-11",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-11",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-11&movieCd=030292&playSDT=2026-12-11&screenId=01&showSeq=3",
-      "score": 1099.5,
-      "signal": 49.4,
-      "positiveSignal": 49.4,
-      "mentionCount": 89.8,
-      "rawPositiveSignal": 62,
-      "rawMentionCount": 112.66387159557534,
+      "score": 722.5,
+      "signal": 34.1,
+      "positiveSignal": 34.1,
+      "mentionCount": 58.2,
+      "rawPositiveSignal": 58,
+      "rawMentionCount": 92.96449974960625,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -37,62 +37,6 @@
       "nextDate": "2026-12-11",
       "nextTime": "14:10",
       "evidence": [
-        {
-          "title": "유캔씨 vs 타여초 vs 베천시",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888965&page=1",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "유캔씨 vs 열정",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888949&page=1",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "유캔씨 봤다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888944&page=1",
-          "date": "2026-12-08",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "흥미롭",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "리트냥이만 살아있었으면 내가 k유캔씨에브리씽찍는데",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889216&page=1",
@@ -107,7 +51,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "스포) 유캔씨 본사람들아 이거 다큐맞음?",
@@ -123,6 +67,62 @@
           "commentCount": 5,
           "commentPositive": 0,
           "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "스포) 유캔씨 보고 왔는데 나만 그랬나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889198&page=1",
+          "date": "2026-12-09",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 5,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "유캔씨에브리씽 거대한 극영화 같네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889478&page=1",
+          "date": "2026-12-10",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "고독의오후 vs 유캔씨에브리씽 뭐가 더 좋냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889463&page=1",
+          "date": "2026-12-10",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 9,
+          "commentPositive": 4,
+          "commentNegative": 0,
           "dayWeight": 0.72
         }
       ],
@@ -136,10 +136,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=1",
-      "score": 90,
-      "signal": 12,
-      "positiveSignal": 12,
-      "mentionCount": 4,
+      "score": 65.5,
+      "signal": 8.6,
+      "positiveSignal": 8.6,
+      "mentionCount": 2.8,
       "rawPositiveSignal": 12,
       "rawMentionCount": 3.953445297804259,
       "scheduleBackfill": false,
@@ -188,7 +188,7 @@
           "commentCount": 4,
           "commentPositive": 12,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "파더랜드 언톡 입갤",
@@ -204,7 +204,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
@@ -217,12 +217,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.tinyticket.net/event/EV7og39koQhH",
-      "score": 64.3,
+      "score": 39,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 6.4,
+      "mentionCount": 3.8,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 7.953445297804259,
+      "rawMentionCount": 5.953445297804259,
       "scheduleBackfill": false,
       "venueIds": [
         "sac"
@@ -233,22 +233,6 @@
       "nextDate": "2026-12-12",
       "nextTime": "17:10",
       "evidence": [
-        {
-          "title": "마른잎 나중에 4k ai 업스케일링 해서 봐야지",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888757&page=4",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "내일 마른 잎을 보까 유레카를 볼까",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889045&page=3",
@@ -263,7 +247,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "마른잎 톱10 리스트에 없다고 찡찡대노",
@@ -279,7 +263,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "마른잎 한국 개봉 소식 듣고 왔음",
@@ -295,84 +279,72 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/8htVq2GRrGyz5MUVO60hBsYuzES.jpg"
     },
     {
       "rank": 4,
-      "title": "열정",
-      "posterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
-      "localPosterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
+      "title": "마우스",
+      "posterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
+      "localPosterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122115&playDt=20261211&tsId=TS0057&pno=4",
-      "score": 50.2,
-      "signal": 4,
-      "positiveSignal": 4,
-      "mentionCount": 3.2,
-      "rawPositiveSignal": 4,
-      "rawMentionCount": 4.084962500721156,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122145&playDt=20261216&tsId=TS0039&pno=3",
+      "score": 33.5,
+      "signal": 6.2,
+      "positiveSignal": 6.2,
+      "mentionCount": 0.5,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 1,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum"
+        "kucine",
+        "filmforum",
+        "cinecube"
       ],
       "venueNames": [
-        "필름포럼"
+        "KU시네마테크",
+        "필름포럼",
+        "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-11",
-      "nextTime": "16:20",
+      "nextDate": "2026-12-16",
+      "nextTime": "19:20",
       "evidence": [
         {
-          "title": "유캔씨 vs 열정",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1888949&page=1",
-          "date": "2026-12-08",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "하류 열정 재밌나요???",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889450&page=1",
-          "date": "2026-12-10",
-          "positive": 4,
-          "rawPositive": 4,
+          "title": "마우스 아쉽다...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889128&page=2",
+          "date": "2026-12-09",
+          "positive": 12,
+          "rawPositive": 12,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "좋음",
+              "term": "걸작",
               "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
             },
             {
-              "term": "좋음",
+              "term": "올해의",
               "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
             }
           ],
           "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 5,
-          "commentPositive": 4,
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.518
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
     }
   ],
   "festivalPicks": [],
@@ -381,24 +353,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 181,
+    "fetchedPostCount": 10,
     "listedPostCount": 292,
-    "detailedPostCount": 36,
-    "commentFetchCount": 36,
-    "commentCount": 102,
+    "detailedPostCount": 1,
+    "commentFetchCount": 1,
+    "commentCount": 1,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-12-09",
-    "newestScannedDate": "2026-12-10",
+    "newestScannedDate": "2026-12-11",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-12-10",
-    "candidateWindowEnd": "2026-12-24",
-    "candidateCount": 104,
+    "candidateWindowStart": "2026-12-11",
+    "candidateWindowEnd": "2026-12-25",
+    "candidateCount": 110,
     "seedLookbackDays": 3,
-    "seedStart": "2026-12-08",
+    "seedStart": "2026-12-09",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-12-10",
+    "listWindowStart": "2026-12-11",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -406,7 +378,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-12-10"
+      "2026-12-11"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [
