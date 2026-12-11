@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-11T15:08:53.552Z",
+  "generatedAt": "2026-12-11T18:15:00.976Z",
   "weekStart": "2026-12-10",
   "weekEnd": "2026-12-12",
   "windowStart": "2026-12-10",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-12&movieCd=030292&playSDT=2026-12-12&screenId=01&showSeq=3",
-      "score": 521.5,
-      "signal": 19,
-      "positiveSignal": 19,
-      "mentionCount": 44.1,
-      "rawPositiveSignal": 32,
-      "rawMentionCount": 73.58032923049781,
+      "score": 596.2,
+      "signal": 23,
+      "positiveSignal": 23,
+      "mentionCount": 50,
+      "rawPositiveSignal": 36,
+      "rawMentionCount": 79.44881202758091,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -229,6 +229,57 @@
     },
     {
       "rank": 3,
+      "title": "토니 에드만",
+      "posterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
+      "localPosterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122095&playDt=20261215&tsId=TS0056&pno=5",
+      "score": 28.5,
+      "signal": 2,
+      "positiveSignal": 2,
+      "mentionCount": 2,
+      "rawPositiveSignal": 2,
+      "rawMentionCount": 2,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum"
+      ],
+      "venueNames": [
+        "필름포럼"
+      ],
+      "nextDate": "2026-12-15",
+      "nextTime": "19:00",
+      "evidence": [
+        {
+          "title": "올해 본 토니 에드만이랑 위커맨에서 너무 좋았던 거",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889847&page=1",
+          "date": "2026-12-12",
+          "positive": 2,
+          "rawPositive": 2,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "좋았다",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 2,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/3RBg5SiDPFUbyBi7SONLAGnfTcY.jpg"
+    },
+    {
+      "rank": 4,
       "title": "인사이드 르윈",
       "posterUrl": "/assets/recommendation-posters/f3b3b469ce74fd51.webp",
       "localPosterUrl": "/assets/recommendation-posters/f3b3b469ce74fd51.webp",
@@ -289,65 +340,6 @@
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "호루몽",
-      "posterUrl": "/assets/recommendation-posters/9802bbf041194fa8.webp",
-      "localPosterUrl": "/assets/recommendation-posters/9802bbf041194fa8.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000121940&playDt=20261212&tsId=TS0044&pno=2",
-      "score": 22.7,
-      "signal": 1.4,
-      "positiveSignal": 1.4,
-      "mentionCount": 1.3,
-      "rawPositiveSignal": 2,
-      "rawMentionCount": 1.792481250360578,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "sangsangmadang",
-        "indiespace",
-        "kucine",
-        "cinecube",
-        "filmforum"
-      ],
-      "venueNames": [
-        "KT&G 상상마당 시네마",
-        "인디스페이스",
-        "KU시네마테크",
-        "씨네큐브 광화문",
-        "필름포럼"
-      ],
-      "nextDate": "2026-12-12",
-      "nextTime": "10:50",
-      "evidence": [
-        {
-          "title": "호루몽 생각보다 볼 만한 영화인가?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889649&page=3",
-          "date": "2026-12-11",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "볼만",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 2,
-          "commentPositive": 2,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261023_a03b7c94.jpg"
     }
   ],
   "festivalPicks": [],
@@ -356,11 +348,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 3,
+    "fetchedPostCount": 32,
     "listedPostCount": 292,
-    "detailedPostCount": 1,
-    "commentFetchCount": 1,
-    "commentCount": 2,
+    "detailedPostCount": 6,
+    "commentFetchCount": 6,
+    "commentCount": 37,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
