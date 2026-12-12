@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-12T12:19:31.548Z",
+  "generatedAt": "2026-12-12T14:44:58.696Z",
   "weekStart": "2026-12-10",
   "weekEnd": "2026-12-12",
   "windowStart": "2026-12-10",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-13&movieCd=030292&playSDT=2026-12-13&screenId=01&showSeq=3",
-      "score": 1012.7,
+      "score": 1046.8,
       "signal": 37,
       "positiveSignal": 37,
-      "mentionCount": 86.1,
+      "mentionCount": 89.5,
       "rawPositiveSignal": 50,
-      "rawMentionCount": 115.50530663238308,
+      "rawMentionCount": 118.90898409341187,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -231,18 +231,18 @@
     },
     {
       "rank": 3,
-      "title": "토니 에드만",
-      "posterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
-      "localPosterUrl": "/assets/recommendation-posters/9cfedc5dfda46e38.webp",
+      "title": "열정",
+      "posterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
+      "localPosterUrl": "/assets/recommendation-posters/5109f0c939a52efa.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122095&playDt=20261215&tsId=TS0056&pno=5",
-      "score": 28.5,
-      "signal": 2,
-      "positiveSignal": 2,
-      "mentionCount": 2,
-      "rawPositiveSignal": 2,
-      "rawMentionCount": 2,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122115&playDt=20261216&tsId=TS0056&pno=2",
+      "score": 59.6,
+      "signal": 2.1,
+      "positiveSignal": 2.1,
+      "mentionCount": 5,
+      "rawPositiveSignal": 4,
+      "rawMentionCount": 6.084962500721156,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum"
@@ -250,19 +250,26 @@
       "venueNames": [
         "필름포럼"
       ],
-      "nextDate": "2026-12-15",
-      "nextTime": "19:00",
+      "nextDate": "2026-12-16",
+      "nextTime": "13:20",
       "evidence": [
         {
-          "title": "올해 본 토니 에드만이랑 위커맨에서 너무 좋았던 거",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889847&page=3",
-          "date": "2026-12-12",
-          "positive": 2,
-          "rawPositive": 2,
+          "title": "하류 열정 재밌나요???",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889450&page=1",
+          "date": "2026-12-10",
+          "positive": 4,
+          "rawPositive": 4,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "좋았다",
+              "term": "좋음",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋음",
               "count": 1,
               "weight": 2,
               "score": 2,
@@ -270,50 +277,33 @@
             }
           ],
           "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 5,
+          "commentPositive": 4,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "열정 봤는데 엄청 비범하다고 느낌",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890022&page=1",
+          "date": "2026-12-12",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
           "commentCount": 3,
-          "commentPositive": 2,
+          "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/3RBg5SiDPFUbyBi7SONLAGnfTcY.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "인사이드 르윈",
-      "posterUrl": "/assets/recommendation-posters/f3b3b469ce74fd51.webp",
-      "localPosterUrl": "/assets/recommendation-posters/f3b3b469ce74fd51.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122077&playDt=20261213&tsId=TS0039&pno=5",
-      "score": 25.6,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 2.2,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 3,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "kucine",
-        "cinecube",
-        "filmforum",
-        "sangsangmadang"
-      ],
-      "venueNames": [
-        "KU시네마테크",
-        "씨네큐브 광화문",
-        "필름포럼",
-        "KT&G 상상마당 시네마"
-      ],
-      "nextDate": "2026-12-13",
-      "nextTime": "19:00",
-      "evidence": [
+        },
         {
-          "title": "극장에서 인사이드르윈, 노나없 안보면 후회함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889774&page=1",
-          "date": "2026-12-11",
+          "title": "열정 클리프부스 뭐보는게 낫냐? 둘다 개쳐구리냐?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890013&page=1",
+          "date": "2026-12-12",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
@@ -321,15 +311,42 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
-          "commentCount": 3,
+          "commentCount": 2,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
-        },
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/em1O57xmPso5qpz8FLe64atAPGq.jpg"
+    },
+    {
+      "rank": 4,
+      "title": "유레카",
+      "posterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
+      "localPosterUrl": "/assets/recommendation-posters/6ba695788189a159.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-13&movieCd=028013&playSDT=2026-12-13&screenId=02&showSeq=6",
+      "score": 39.4,
+      "signal": 4,
+      "positiveSignal": 4,
+      "mentionCount": 2.2,
+      "rawPositiveSignal": 4,
+      "rawMentionCount": 3.292481250360578,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "cinecube"
+      ],
+      "venueNames": [
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-12-13",
+      "nextTime": "19:40",
+      "evidence": [
         {
-          "title": "인사이드 르윈 남주가 듄 폴 아빠일 줄이야",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889754&page=1",
-          "date": "2026-12-11",
+          "title": "알론소 유레카 갤주 씨네토크",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889405&page=2",
+          "date": "2026-12-10",
           "positive": 0,
           "rawPositive": 0,
           "negative": 0,
@@ -337,13 +354,37 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "리산드로 알론소의 유레카를 봄",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890028&page=1",
+          "date": "2026-12-12",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261123_ea64838c.jpg"
     }
   ],
   "festivalPicks": [],
@@ -352,11 +393,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 138,
+    "fetchedPostCount": 172,
     "listedPostCount": 292,
-    "detailedPostCount": 26,
-    "commentFetchCount": 26,
-    "commentCount": 125,
+    "detailedPostCount": 30,
+    "commentFetchCount": 30,
+    "commentCount": 142,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -365,7 +406,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-12",
     "candidateWindowEnd": "2026-12-26",
-    "candidateCount": 113,
+    "candidateCount": 116,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-10",
     "listLookbackDays": 1,
