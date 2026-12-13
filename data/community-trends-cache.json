@@ -2,190 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-11",
-  "windowEnd": "2026-12-13",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-14",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-13",
-    "lastWindowEnd": "2026-12-13",
+    "lastWindowStart": "2026-12-14",
+    "lastWindowEnd": "2026-12-14",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-13T12:19:08.585Z",
+  "updatedAt": "2026-12-13T15:09:12.994Z",
   "days": {
-    "2026-12-11": {
-      "인사이드르윈": {
-        "title": "인사이드 르윈",
-        "positiveSignal": 0,
-        "mentionCount": 3,
-        "evidence": [
-          {
-            "title": "극장에서 인사이드르윈, 노나없 안보면 후회함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889774&page=1",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "인사이드 르윈 남주가 듄 폴 아빠일 줄이야",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889754&page=1",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽",
-        "positiveSignal": 12,
-        "mentionCount": 25.584962500721154,
-        "evidence": [
-          {
-            "title": "유캔씨는 진짜 하늘이 돕네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889762&page=1",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨, 클리프 부스 둘중에",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889761&page=1",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "스포) 유캔씨 재미는 있었는데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889758&page=1",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 5,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "베를린천사의시": {
-        "title": "베를린 천사의 시(2D)",
-        "positiveSignal": 0,
-        "mentionCount": 1.5,
-        "evidence": [
-          {
-            "title": "베를린 천사의 시 진짜 좋당",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889712&page=2",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "호루몽": {
-        "title": "호루몽(2D)",
-        "positiveSignal": 2,
-        "mentionCount": 1.792481250360578,
-        "evidence": [
-          {
-            "title": "호루몽 생각보다 볼 만한 영화인가?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889649&page=3",
-            "date": "2026-12-11",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "볼만",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 2,
-            "commentPositive": 2,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "파더랜드": {
-        "title": "파더랜드",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "갤주 파더랜드 gv 떴네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889639&page=3",
-            "date": "2026-12-11",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-12": {
       "유레카": {
         "title": "유레카",
@@ -612,7 +447,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-14": {}
   },
   "festivals": {}
 }
