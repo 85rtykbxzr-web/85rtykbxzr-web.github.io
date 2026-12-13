@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-13T18:15:10.656Z",
+  "generatedAt": "2026-12-13T21:20:53.937Z",
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-14",
   "windowStart": "2026-12-12",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-14&movieCd=030292&playSDT=2026-12-14&screenId=01&showSeq=3",
-      "score": 736.3,
+      "score": 746.3,
       "signal": 38.1,
       "positiveSignal": 38.1,
-      "mentionCount": 58,
+      "mentionCount": 59,
       "rawPositiveSignal": 58,
-      "rawMentionCount": 91.25938008421825,
+      "rawMentionCount": 92.25938008421825,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -248,6 +248,75 @@
     },
     {
       "rank": 3,
+      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
+      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
+      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
+      "score": 93.5,
+      "signal": 18,
+      "positiveSignal": 18,
+      "mentionCount": 2,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 2,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum",
+        "cinecube"
+      ],
+      "venueNames": [
+        "필름포럼",
+        "씨네큐브 광화문"
+      ],
+      "nextDate": "2026-12-18",
+      "nextTime": "12:10",
+      "evidence": [
+        {
+          "title": "드마카 맨체스터바이더씨 둘중에 더 좋은 영화는 뭐임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890358&page=1",
+          "date": "2026-12-14",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "하마구치 미야케쇼 각각 드마카 너눈들이 최고점일거같은데",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890339&page=1",
+          "date": "2026-12-14",
+          "positive": 18,
+          "rawPositive": 18,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "최고",
+              "count": 3,
+              "weight": 6,
+              "score": 18,
+              "label": "strong"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
+    },
+    {
+      "rank": 4,
       "title": "해피 아워(류스케감독 필모 깨기)",
       "posterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
       "localPosterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
@@ -312,59 +381,6 @@
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/qUSbCLhKyiO3BZn9ywYJwSOXBza.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "드라이브 마이 카(류스케감독 필모 깨기)",
-      "posterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "localPosterUrl": "/assets/recommendation-posters/67945d8c9b7d23e9.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122126&playDt=20261218&tsId=TS0056&pno=2",
-      "score": 83.5,
-      "signal": 18,
-      "positiveSignal": 18,
-      "mentionCount": 1,
-      "rawPositiveSignal": 18,
-      "rawMentionCount": 1,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "filmforum",
-        "cinecube"
-      ],
-      "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-18",
-      "nextTime": "12:10",
-      "evidence": [
-        {
-          "title": "하마구치 미야케쇼 각각 드마카 너눈들이 최고점일거같은데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890339&page=1",
-          "date": "2026-12-14",
-          "positive": 18,
-          "rawPositive": 18,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "최고",
-              "count": 3,
-              "weight": 6,
-              "score": 18,
-              "label": "strong"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/uploads/MOVIE/2021122411029584.jpg"
     }
   ],
   "festivalPicks": [],
@@ -373,10 +389,10 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 29,
+    "fetchedPostCount": 40,
     "listedPostCount": 292,
-    "detailedPostCount": 7,
-    "commentFetchCount": 7,
+    "detailedPostCount": 10,
+    "commentFetchCount": 10,
     "commentCount": 13,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
