@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-14T15:10:40.538Z",
+  "generatedAt": "2026-12-14T18:16:29.927Z",
   "weekStart": "2026-12-13",
   "weekEnd": "2026-12-15",
   "windowStart": "2026-12-13",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261215&tsId=TS0056&pno=1",
-      "score": 559.1,
+      "score": 583.1,
       "signal": 33.7,
       "positiveSignal": 33.7,
-      "mentionCount": 42,
+      "mentionCount": 44.4,
       "rawPositiveSignal": 58,
-      "rawMentionCount": 68.9691330198296,
+      "rawMentionCount": 71.3728104808584,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -136,12 +136,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122111&playDt=20261215&tsId=TS0044&pno=1",
-      "score": 106.4,
-      "signal": 13.5,
-      "positiveSignal": 13.5,
-      "mentionCount": 4.9,
-      "rawPositiveSignal": 26,
-      "rawMentionCount": 8.792481250360577,
+      "score": 164.4,
+      "signal": 25.5,
+      "positiveSignal": 25.5,
+      "mentionCount": 5.9,
+      "rawPositiveSignal": 38,
+      "rawMentionCount": 9.792481250360577,
       "scheduleBackfill": false,
       "venueIds": [
         "sangsangmadang",
@@ -266,6 +266,30 @@
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 0.72
+        },
+        {
+          "title": "베를린 천사의 시 친구들이랑 보고 왔는데",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890568&page=1",
+          "date": "2026-12-15",
+          "positive": 12,
+          "rawPositive": 12,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재밌",
+              "count": 3,
+              "weight": 4,
+              "score": 12,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/aQspyMnGU9ZCaC0I3SaWXmrSkpK.jpg"
@@ -459,11 +483,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 1,
+    "fetchedPostCount": 32,
     "listedPostCount": 292,
-    "detailedPostCount": 0,
-    "commentFetchCount": 0,
-    "commentCount": 0,
+    "detailedPostCount": 5,
+    "commentFetchCount": 5,
+    "commentCount": 21,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
