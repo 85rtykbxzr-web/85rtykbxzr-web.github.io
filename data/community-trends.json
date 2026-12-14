@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-14T09:13:40.592Z",
+  "generatedAt": "2026-12-14T12:20:20.373Z",
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-14",
   "windowStart": "2026-12-12",
@@ -18,13 +18,13 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261214&tsId=TS0057&pno=5",
-      "score": 906.8,
-      "signal": 50.1,
-      "positiveSignal": 50.1,
-      "mentionCount": 70.2,
-      "rawPositiveSignal": 70,
-      "rawMentionCount": 103.50530663238308,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261215&tsId=TS0056&pno=1",
+      "score": 964.8,
+      "signal": 52.1,
+      "positiveSignal": 52.1,
+      "mentionCount": 75.2,
+      "rawPositiveSignal": 72,
+      "rawMentionCount": 108.50530663238308,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -34,8 +34,8 @@
         "필름포럼",
         "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-14",
-      "nextTime": "19:00",
+      "nextDate": "2026-12-15",
+      "nextTime": "10:10",
       "evidence": [
         {
           "title": "ㅅㅍ)유캔씨 배우 연기한거 아님?",
@@ -122,33 +122,153 @@
     },
     {
       "rank": 2,
+      "title": "해피 아워(류스케감독 필모 깨기)",
+      "posterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
+      "localPosterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122127&playDt=20261218&tsId=TS0056&pno=3",
+      "score": 152.9,
+      "signal": 18,
+      "positiveSignal": 18,
+      "mentionCount": 8,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 8.953445297804258,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "filmforum"
+      ],
+      "venueNames": [
+        "필름포럼"
+      ],
+      "nextDate": "2026-12-18",
+      "nextTime": "15:20",
+      "evidence": [
+        {
+          "title": "갑병세 뭔가 해피아워 느낌인가 보네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889977&page=2",
+          "date": "2026-12-12",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "해피아워 올해 마지막 영화로 어떰?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890465&page=1",
+          "date": "2026-12-14",
+          "positive": 18,
+          "rawPositive": 18,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "강추",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            },
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "추천",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "추천",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 5,
+          "commentPositive": 18,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "해피아워는 의자세우는 멸치새끼가 너무 비호감이야",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890448&page=2",
+          "date": "2026-12-14",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 8,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "하류의 영화는 해피아워와 아사코만 보면 충분. 나머진 자가복제",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890416&page=2",
+          "date": "2026-12-14",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/qUSbCLhKyiO3BZn9ywYJwSOXBza.jpg"
+    },
+    {
+      "rank": 3,
       "title": "베를린 천사의 시",
       "posterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
       "localPosterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-14&movieCd=019280&playSDT=2026-12-14&screenId=01&showSeq=5",
-      "score": 131.4,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122111&playDt=20261215&tsId=TS0044&pno=1",
+      "score": 141.4,
       "signal": 18.7,
       "positiveSignal": 18.7,
-      "mentionCount": 5.3,
+      "mentionCount": 6.3,
       "rawPositiveSignal": 26,
-      "rawMentionCount": 7.292481250360578,
+      "rawMentionCount": 8.292481250360577,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube",
         "sangsangmadang",
         "kucine",
-        "filmforum"
+        "filmforum",
+        "cinecube"
       ],
       "venueNames": [
-        "씨네큐브 광화문",
         "KT&G 상상마당 시네마",
         "KU시네마테크",
-        "필름포럼"
+        "필름포럼",
+        "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-14",
-      "nextTime": "19:50",
+      "nextDate": "2026-12-15",
+      "nextTime": "10:20",
       "evidence": [
         {
           "title": "베천시 영화관에서 보고왓음",
@@ -242,24 +362,40 @@
           "commentPositive": 16,
           "commentNegative": 0,
           "dayWeight": 0.72
+        },
+        {
+          "title": "베천시 보고 남자의 눈물 흘림",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890483&page=1",
+          "date": "2026-12-14",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/aQspyMnGU9ZCaC0I3SaWXmrSkpK.jpg"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "파더랜드",
       "posterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=1",
-      "score": 61,
+      "score": 71,
       "signal": 8,
       "positiveSignal": 8,
-      "mentionCount": 2.5,
+      "mentionCount": 3.5,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 2.5,
+      "rawMentionCount": 3.5,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -275,8 +411,24 @@
       "nextTime": "10:10",
       "evidence": [
         {
+          "title": "파더랜드 왤케 히하냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890493&page=1",
+          "date": "2026-12-14",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
           "title": "파더랜드 언톡으로 본다vs일반상영으로 본다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890386&page=2",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890386&page=3",
           "date": "2026-12-14",
           "positive": 8,
           "rawPositive": 8,
@@ -307,81 +459,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "해피 아워(류스케감독 필모 깨기)",
-      "posterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
-      "localPosterUrl": "/assets/recommendation-posters/e32a3fc1cb6a5e35.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122127&playDt=20261218&tsId=TS0056&pno=3",
-      "score": 56.4,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 5.5,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 6.5,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "filmforum"
-      ],
-      "venueNames": [
-        "필름포럼"
-      ],
-      "nextDate": "2026-12-18",
-      "nextTime": "15:20",
-      "evidence": [
-        {
-          "title": "갑병세 뭔가 해피아워 느낌인가 보네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1889977&page=2",
-          "date": "2026-12-12",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "해피아워는 의자세우는 멸치새끼가 너무 비호감이야",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890448&page=1",
-          "date": "2026-12-14",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 8,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "하류의 영화는 해피아워와 아사코만 보면 충분. 나머진 자가복제",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890416&page=1",
-          "date": "2026-12-14",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/qUSbCLhKyiO3BZn9ywYJwSOXBza.jpg"
     }
   ],
   "festivalPicks": [],
@@ -390,11 +467,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 109,
+    "fetchedPostCount": 149,
     "listedPostCount": 292,
-    "detailedPostCount": 18,
-    "commentFetchCount": 18,
-    "commentCount": 54,
+    "detailedPostCount": 26,
+    "commentFetchCount": 26,
+    "commentCount": 70,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
