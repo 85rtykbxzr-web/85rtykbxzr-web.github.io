@@ -2,235 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-13",
-  "windowEnd": "2026-12-15",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-16",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-15",
-    "lastWindowEnd": "2026-12-15",
+    "lastWindowStart": "2026-12-16",
+    "lastWindowEnd": "2026-12-16",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-15T12:23:05.414Z",
+  "updatedAt": "2026-12-15T15:13:15.533Z",
   "days": {
-    "2026-12-13": {
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽",
-        "positiveSignal": 40,
-        "mentionCount": 37.7345665099148,
-        "evidence": [
-          {
-            "title": "오늘 부갤주 유캔씨 클리프부스 올라오나",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890260&page=1",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유 캔 씨 에브리씽 다큐냐 아니냐가 중요함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890253&page=1",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨 걍 무도 몰디브특집 같은거임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890248&page=1",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "베를린천사의시": {
-        "title": "베를린 천사의 시",
-        "positiveSignal": 26,
-        "mentionCount": 7.292481250360578,
-        "evidence": [
-          {
-            "title": "베천시 영화관에서 보고왓음",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890250&page=1",
-            "date": "2026-12-13",
-            "positive": 4,
-            "rawPositive": 4,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "명작",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 4,
-            "commentNegative": 0
-          },
-          {
-            "title": "베천시 진짜 핵꿀잼이네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890224&page=2",
-            "date": "2026-12-13",
-            "positive": 4,
-            "rawPositive": 4,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "꿀잼",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "베천시 ㅈㄴ 재미없던데 영알못이냐;",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890162&page=2",
-            "date": "2026-12-13",
-            "positive": 16,
-            "rawPositive": 16,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "꿀잼",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "재밋",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 8,
-            "commentPositive": 16,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "완벽한초대": {
-        "title": "완벽한 초대",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "완벽한 초대랑 윗집 사람들 차이 심하게남?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890231&page=1",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "완벽한 초대 못느끼는애들은 자아성찰을 안해본 애들이다",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890205&page=2",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "개봉인디토크": {
-        "title": "개봉 인디토크",
-        "positiveSignal": 0,
-        "mentionCount": 1,
-        "evidence": [
-          {
-            "title": "더 풀스 << 공포영화 크리스마스 개봉인데 정보나온거 왜케없음",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890164&page=2",
-            "date": "2026-12-13",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-14": {
       "유캔씨에브리씽": {
         "title": "유 캔 씨 에브리씽(2D)",
@@ -952,7 +742,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-16": {}
   },
   "festivals": {}
 }
