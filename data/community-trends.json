@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-15T09:15:39.170Z",
+  "generatedAt": "2026-12-15T12:00:12.752Z",
   "weekStart": "2026-12-13",
   "weekEnd": "2026-12-15",
   "windowStart": "2026-12-13",
@@ -18,24 +18,24 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-15&movieCd=030292&playSDT=2026-12-15&screenId=02&showSeq=5",
-      "score": 716.6,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261216&tsId=TS0056&pno=1",
+      "score": 708.6,
       "signal": 37.7,
       "positiveSignal": 37.7,
-      "mentionCount": 56.2,
+      "mentionCount": 55.4,
       "rawPositiveSignal": 62,
-      "rawMentionCount": 83.11873702902324,
+      "rawMentionCount": 82.32625577866266,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube",
-        "filmforum"
+        "filmforum",
+        "cinecube"
       ],
       "venueNames": [
-        "씨네큐브 광화문",
-        "필름포럼"
+        "필름포럼",
+        "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-15",
-      "nextTime": "19:40",
+      "nextDate": "2026-12-16",
+      "nextTime": "10:20",
       "evidence": [
         {
           "title": "오늘 부갤주 유캔씨 클리프부스 올라오나",
@@ -269,7 +269,7 @@
         },
         {
           "title": "벤더스 파트3 인기픽은 베천시인데 정작 대중픽은 도앨일 수도",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890656&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890656&page=2",
           "date": "2026-12-15",
           "positive": 0,
           "rawPositive": 0,
@@ -398,12 +398,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=1",
-      "score": 52.2,
+      "score": 73.8,
       "signal": 5.8,
       "positiveSignal": 5.8,
-      "mentionCount": 2.5,
+      "mentionCount": 4.7,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 3.5,
+      "rawMentionCount": 5.660964047443681,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -464,6 +464,22 @@
           "commentPositive": 8,
           "commentNegative": 0,
           "dayWeight": 0.72
+        },
+        {
+          "title": "씨네큐브 하루죙일 파더랜드트네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890717&page=1",
+          "date": "2026-12-15",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
@@ -475,11 +491,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 127,
+    "fetchedPostCount": 165,
     "listedPostCount": 298,
-    "detailedPostCount": 15,
-    "commentFetchCount": 15,
-    "commentCount": 64,
+    "detailedPostCount": 19,
+    "commentFetchCount": 19,
+    "commentCount": 67,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -488,7 +504,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-15",
     "candidateWindowEnd": "2026-12-29",
-    "candidateCount": 118,
+    "candidateCount": 116,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-13",
     "listLookbackDays": 1,
