@@ -2,368 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-15",
-  "windowEnd": "2026-12-17",
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-18",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-17",
-    "lastWindowEnd": "2026-12-17",
+    "lastWindowStart": "2026-12-18",
+    "lastWindowEnd": "2026-12-18",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-17T12:54:35.126Z",
+  "updatedAt": "2026-12-17T15:22:05.864Z",
   "days": {
-    "2026-12-15": {
-      "파더랜드": {
-        "title": "파더랜드",
-        "positiveSignal": 0,
-        "mentionCount": 2.160964047443681,
-        "evidence": [
-          {
-            "title": "씨네큐브 하루죙일 파더랜드트네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890717&page=1",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 4,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "슈퍼히어로": {
-        "title": "슈퍼히어로",
-        "positiveSignal": 0,
-        "mentionCount": 1.5,
-        "evidence": [
-          {
-            "title": "슈퍼히어로 영화에 대한 여러 생각",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890705&page=1",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "인사이드르윈": {
-        "title": "인사이드 르윈",
-        "positiveSignal": 2,
-        "mentionCount": 2.792481250360578,
-        "evidence": [
-          {
-            "title": "인사이드 르윈 보고 나왔는데 캐리 멀리건 보고 감탄함",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890700&page=1",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "인사이드 르윈 극장에서 보니까 훨씬 좋네",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890695&page=1",
-            "date": "2026-12-15",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "좋네",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽(2D)",
-        "positiveSignal": 4,
-        "mentionCount": 13.35712275883306,
-        "evidence": [
-          {
-            "title": "유캔씨 내일부터 상영관 다빠지네...",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890694&page=1",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨 볼때 상영관 다들 웃던씬 ( 스포)",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890672&page=2",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨에서 궁금한점이 있다면 단 하나임",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890671&page=2",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "베를린천사의시": {
-        "title": "베를린 천사의 시(2D)",
-        "positiveSignal": 16,
-        "mentionCount": 4.321928094887362,
-        "evidence": [
-          {
-            "title": "벤더스 파트3 인기픽은 베천시인데 정작 대중픽은 도앨일 수도",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890656&page=2",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 4,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "베를린 천사의 시 친구들이랑 보고 왔는데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890568&page=4",
-            "date": "2026-12-15",
-            "positive": 16,
-            "rawPositive": 16,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "재밌",
-                "count": 3,
-                "weight": 4,
-                "score": 12,
-                "label": "clear"
-              },
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 4,
-            "commentPositive": 4,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유레카": {
-        "title": "유레카",
-        "positiveSignal": 0,
-        "mentionCount": 2.403677461028802,
-        "evidence": [
-          {
-            "title": "유레카 이거 1부는 왜넣은걸까",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890650&page=2",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 6,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "이다": {
-        "title": "이다",
-        "positiveSignal": 0,
-        "mentionCount": 2.160964047443681,
-        "evidence": [
-          {
-            "title": "이다 콜드 워 극장 가서 봐?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890620&page=3",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "콜드워": {
-        "title": "콜드 워",
-        "positiveSignal": 0,
-        "mentionCount": 2.160964047443681,
-        "evidence": [
-          {
-            "title": "이다 콜드 워 극장 가서 봐?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890620&page=3",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "열정": {
-        "title": "열정(2D)",
-        "positiveSignal": 2,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "하류 열정 이번에 안보면 볼 기회 별로 없음?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890616&page=3",
-            "date": "2026-12-15",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "볼만",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 3,
-            "commentPositive": 2,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "라라랜드": {
-        "title": "라라랜드(2D)",
-        "positiveSignal": 2,
-        "mentionCount": 1.5,
-        "evidence": [
-          {
-            "title": "라라랜드 봤는데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890550&page=4",
-            "date": "2026-12-15",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "좋더라",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 2,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "펄프픽션": {
-        "title": "펄프 픽션",
-        "positiveSignal": 0,
-        "mentionCount": 2.5,
-        "evidence": [
-          {
-            "title": "호프를 펄프픽션이랑 엮는게 웃긴 이유",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1890543&page=4",
-            "date": "2026-12-15",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 24,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-16": {
       "파더랜드": {
         "title": "파더랜드",
@@ -631,6 +288,30 @@
             "reviewQuestion": true,
             "commentCount": 2,
             "commentPositive": 6,
+            "commentNegative": 0
+          }
+        ]
+      }
+    },
+    "2026-12-18": {
+      "유캔씨에브리씽": {
+        "title": "유 캔 씨 에브리씽",
+        "positiveSignal": 0,
+        "mentionCount": 1,
+        "evidence": [
+          {
+            "title": "나 유캔씨 못봤다고!!!!!",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891379&page=1",
+            "date": "2026-12-18",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
             "commentNegative": 0
           }
         ]
