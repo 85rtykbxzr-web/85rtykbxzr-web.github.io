@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-17",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-17T00:00:03.710Z",
+  "updatedAt": "2026-12-17T00:20:21.847Z",
   "days": {
     "2026-12-15": {
       "파더랜드": {
@@ -547,22 +547,30 @@
     "2026-12-17": {
       "워킹걸스": {
         "title": "워킹 걸스 (1986)",
-        "positiveSignal": 0,
-        "mentionCount": 1,
+        "positiveSignal": 6,
+        "mentionCount": 1.5,
         "evidence": [
           {
             "title": "영자원 워킹 걸스 어때??",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891214&page=1",
             "date": "2026-12-17",
-            "positive": 0,
-            "rawPositive": 0,
+            "positive": 6,
+            "rawPositive": 6,
             "negative": 0,
-            "positiveHits": [],
+            "positiveHits": [
+              {
+                "term": "걸작",
+                "count": 1,
+                "weight": 6,
+                "score": 6,
+                "label": "strong"
+              }
+            ],
             "negativeHits": [],
             "questionLike": true,
             "reviewQuestion": true,
-            "commentCount": 0,
-            "commentPositive": 0,
+            "commentCount": 1,
+            "commentPositive": 6,
             "commentNegative": 0
           }
         ]
