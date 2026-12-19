@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-19",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-19T05:00:36.529Z",
+  "updatedAt": "2026-12-19T06:15:19.016Z",
   "days": {
     "2026-12-17": {
       "유캔씨에브리씽": {
@@ -324,33 +324,34 @@
       }
     },
     "2026-12-19": {
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽",
-        "positiveSignal": 0,
-        "mentionCount": 1.5,
-        "evidence": [
-          {
-            "title": "유캔씨 이제 상영 안 함?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891659&page=1",
-            "date": "2026-12-19",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
       "파더랜드": {
         "title": "파더랜드",
-        "positiveSignal": 0,
-        "mentionCount": 1.792481250360578,
+        "positiveSignal": 2,
+        "mentionCount": 2.792481250360578,
         "evidence": [
+          {
+            "title": "파더랜드 평 좋네",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891679&page=1",
+            "date": "2026-12-19",
+            "positive": 2,
+            "rawPositive": 2,
+            "negative": 0,
+            "positiveHits": [
+              {
+                "term": "좋네",
+                "count": 1,
+                "weight": 2,
+                "score": 2,
+                "label": "soft"
+              }
+            ],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          },
           {
             "title": "파더랜드 씨네21 별점 ㅈㄴ 높네",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891639&page=1",
@@ -363,6 +364,43 @@
             "questionLike": false,
             "reviewQuestion": false,
             "commentCount": 2,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "유캔씨에브리씽": {
+        "title": "유 캔 씨 에브리씽",
+        "positiveSignal": 0,
+        "mentionCount": 3.792481250360578,
+        "evidence": [
+          {
+            "title": "유캔씨에브리띵 엄마랑 보기 ㄱㅊ?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891668&page=1",
+            "date": "2026-12-19",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": false,
+            "commentCount": 5,
+            "commentPositive": 0,
+            "commentNegative": 0
+          },
+          {
+            "title": "유캔씨 이제 상영 안 함?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891659&page=1",
+            "date": "2026-12-19",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": false,
+            "commentCount": 1,
             "commentPositive": 0,
             "commentNegative": 0
           }
