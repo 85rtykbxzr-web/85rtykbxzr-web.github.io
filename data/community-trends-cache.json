@@ -2,117 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-17",
-  "windowEnd": "2026-12-19",
+  "windowStart": "2026-12-18",
+  "windowEnd": "2026-12-20",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-19",
-    "lastWindowEnd": "2026-12-19",
+    "lastWindowStart": "2026-12-20",
+    "lastWindowEnd": "2026-12-20",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-19T12:17:23.984Z",
+  "updatedAt": "2026-12-19T15:09:22.705Z",
   "days": {
-    "2026-12-17": {
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽",
-        "positiveSignal": 4,
-        "mentionCount": 4,
-        "evidence": [
-          {
-            "title": "유캔씨 에브리띵은 보고 느낀건",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891236&page=3",
-            "date": "2026-12-17",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨 후기",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891196&page=3",
-            "date": "2026-12-17",
-            "positive": 4,
-            "rawPositive": 4,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 3,
-            "commentPositive": 4,
-            "commentNegative": 0
-          },
-          {
-            "title": "( 스포) 유캔씨는 주술회전 오마주다",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891178&page=3",
-            "date": "2026-12-17",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "워킹걸스": {
-        "title": "워킹 걸스 (1986)",
-        "positiveSignal": 6,
-        "mentionCount": 1.792481250360578,
-        "evidence": [
-          {
-            "title": "영자원 워킹 걸스 어때??",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891214&page=3",
-            "date": "2026-12-17",
-            "positive": 6,
-            "rawPositive": 6,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "걸작",
-                "count": 1,
-                "weight": 6,
-                "score": 6,
-                "label": "strong"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 2,
-            "commentPositive": 6,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-18": {
       "파더랜드": {
         "title": "파더랜드",
@@ -472,7 +380,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-20": {}
   },
   "festivals": {}
 }
