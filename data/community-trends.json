@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-20T12:20:44.563Z",
-  "weekStart": "2026-12-18",
-  "weekEnd": "2026-12-20",
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-20",
+  "generatedAt": "2026-12-20T15:14:11.143Z",
+  "weekStart": "2026-12-19",
+  "weekEnd": "2026-12-21",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-21",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=1",
-      "score": 287.1,
-      "signal": 25,
-      "positiveSignal": 25,
-      "mentionCount": 18.3,
-      "rawPositiveSignal": 30,
-      "rawMentionCount": 23.877443751081735,
+      "score": 173.5,
+      "signal": 15,
+      "positiveSignal": 15,
+      "mentionCount": 10.9,
+      "rawPositiveSignal": 22,
+      "rawMentionCount": 17.877443751081735,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -42,62 +42,6 @@
       "nextTime": "10:10",
       "evidence": [
         {
-          "title": "병역기피자가 파더랜드 gv한다는 게",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891532&page=1",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 보기전에 알아야할게 토마스만? 이사람맞음?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891457&page=2",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 박평식 4점",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891455&page=2",
-          "date": "2026-12-18",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "좋네",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 2,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
           "title": "파더랜드 부갤주 4.5점 예상해봄",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891735&page=1",
           "date": "2026-12-19",
@@ -111,7 +55,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "ㅅㅍ) 파더랜드 엔딩",
@@ -124,6 +68,69 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 볼만함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891699&page=2",
+          "date": "2026-12-19",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 2번째로 보니까 걸작이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891982&page=1",
+          "date": "2026-12-20",
+          "positive": 14,
+          "rawPositive": 14,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "걸작",
+              "count": 2,
+              "weight": 6,
+              "score": 12,
+              "label": "strong"
+            },
+            {
+              "term": "봐라",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "파더랜드 소재가 뭐임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891963&page=1",
+          "date": "2026-12-20",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
@@ -140,10 +147,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122181&playDt=20261225&tsId=TS0039&pno=4",
-      "score": 133.9,
-      "signal": 20,
-      "positiveSignal": 20,
-      "mentionCount": 5.3,
+      "score": 96.7,
+      "signal": 14.4,
+      "positiveSignal": 14.4,
+      "mentionCount": 3.8,
       "rawPositiveSignal": 20,
       "rawMentionCount": 5.292481250360578,
       "scheduleBackfill": false,
@@ -185,7 +192,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "영화 이다 아는 사람? 이거 신기하네",
@@ -201,7 +208,7 @@
           "commentCount": 2,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "<이다> 명작이네",
@@ -232,7 +239,7 @@
           "commentCount": 6,
           "commentPositive": 2,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg"
@@ -245,12 +252,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-21&movieCd=030292&playSDT=2026-12-21&screenId=01&showSeq=3",
-      "score": 111.8,
+      "score": 77.9,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 10.8,
+      "mentionCount": 7.4,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 12.745926548164837,
+      "rawMentionCount": 11.745926548164837,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -263,22 +270,6 @@
       "nextDate": "2026-12-21",
       "nextTime": "13:30",
       "evidence": [
-        {
-          "title": "나 유캔씨 못봤다고!!!!!",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891379&page=3",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "스포) 유캔씨 이장면 시네마임?",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891714&page=2",
@@ -293,7 +284,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "유캔씨에브리띵 엄마랑 보기 ㄱㅊ?",
@@ -309,7 +300,7 @@
           "commentCount": 5,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "유캔씨 이제 상영 안 함?",
@@ -325,7 +316,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "유 캔 씨 에브리씽 어제봤는데",
@@ -341,7 +332,23 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
+        },
+        {
+          "title": "유캔씨 도대체 뭐냐?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891890&page=3",
+          "date": "2026-12-20",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
@@ -354,10 +361,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122185&playDt=20261225&tsId=TS0039&pno=2",
-      "score": 67,
-      "signal": 14,
-      "positiveSignal": 14,
-      "mentionCount": 1,
+      "score": 48.5,
+      "signal": 10.1,
+      "positiveSignal": 10.1,
+      "mentionCount": 0.7,
       "rawPositiveSignal": 14,
       "rawMentionCount": 1,
       "scheduleBackfill": false,
@@ -399,7 +406,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg"
@@ -411,24 +418,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 162,
+    "fetchedPostCount": 5,
     "listedPostCount": 292,
-    "detailedPostCount": 16,
-    "commentFetchCount": 16,
-    "commentCount": 34,
+    "detailedPostCount": 0,
+    "commentFetchCount": 0,
+    "commentCount": 0,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
-    "oldestScannedDate": "2026-12-10",
-    "newestScannedDate": "2026-12-20",
+    "oldestScannedDate": "2026-12-19",
+    "newestScannedDate": "2026-12-21",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-12-20",
-    "candidateWindowEnd": "2027-01-03",
+    "candidateWindowStart": "2026-12-21",
+    "candidateWindowEnd": "2027-01-04",
     "candidateCount": 103,
     "seedLookbackDays": 3,
-    "seedStart": "2026-12-18",
+    "seedStart": "2026-12-19",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-12-20",
+    "listWindowStart": "2026-12-21",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -436,7 +443,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-12-20"
+      "2026-12-21"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [

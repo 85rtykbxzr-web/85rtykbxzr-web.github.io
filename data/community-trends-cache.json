@@ -2,235 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-20",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-21",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-20",
-    "lastWindowEnd": "2026-12-20",
+    "lastWindowStart": "2026-12-21",
+    "lastWindowEnd": "2026-12-21",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-20T12:20:41.519Z",
+  "updatedAt": "2026-12-20T15:14:09.022Z",
   "days": {
-    "2026-12-18": {
-      "파더랜드": {
-        "title": "파더랜드",
-        "positiveSignal": 8,
-        "mentionCount": 6,
-        "evidence": [
-          {
-            "title": "병역기피자가 파더랜드 gv한다는 게",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891532&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 보기전에 알아야할게 토마스만? 이사람맞음?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891457&page=2",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 박평식 4점",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891455&page=2",
-            "date": "2026-12-18",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "좋네",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 2,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "베를린천사의시": {
-        "title": "베를린 천사의 시(2D)",
-        "positiveSignal": 0,
-        "mentionCount": 4.792481250360578,
-        "evidence": [
-          {
-            "title": "베천시 생각보다 슴슴하네(ㅅㅍ)",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891520&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "베천시 생각보다 별로더라;",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891505&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "빔벤 베를린 천사의 시 봤으면 멀고도 가까운도 필관임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891497&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "드라이브마이카": {
-        "title": "드라이브 마이 카(류스케감독 필모 깨기)",
-        "positiveSignal": 0,
-        "mentionCount": 1.792481250360578,
-        "evidence": [
-          {
-            "title": "베천시 생각보다 별로더라;",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891505&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "마른잎": {
-        "title": "마른 잎(GV)",
-        "positiveSignal": 0,
-        "mentionCount": 2,
-        "evidence": [
-          {
-            "title": "코베리제 마른 잎 vs 홍상수 물 안에서",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891495&page=1",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유레카": {
-        "title": "유레카",
-        "positiveSignal": 2,
-        "mentionCount": 2.292481250360578,
-        "evidence": [
-          {
-            "title": "유레카(알론소) 극장 필관작임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891426&page=3",
-            "date": "2026-12-18",
-            "positive": 2,
-            "rawPositive": 2,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "좋긴",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 5,
-            "commentPositive": 2,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽",
-        "positiveSignal": 0,
-        "mentionCount": 1,
-        "evidence": [
-          {
-            "title": "나 유캔씨 못봤다고!!!!!",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891379&page=3",
-            "date": "2026-12-18",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-19": {
       "파더랜드": {
         "title": "파더랜드",
@@ -777,7 +567,8 @@
           }
         ]
       }
-    }
+    },
+    "2026-12-21": {}
   },
   "festivals": {}
 }
