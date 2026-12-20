@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-20",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-19T21:13:21.982Z",
+  "updatedAt": "2026-12-20T00:18:03.672Z",
   "days": {
     "2026-12-18": {
       "파더랜드": {
@@ -384,22 +384,30 @@
     "2026-12-20": {
       "해리가샐리를만났을때": {
         "title": "해리가 샐리를 만났을 때 (4K)",
-        "positiveSignal": 0,
-        "mentionCount": 1,
+        "positiveSignal": 6,
+        "mentionCount": 1.792481250360578,
         "evidence": [
           {
             "title": "해리가 샐리를 만났을 때 <-이거 볼만함?",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891849&page=1",
             "date": "2026-12-20",
-            "positive": 0,
-            "rawPositive": 0,
+            "positive": 6,
+            "rawPositive": 6,
             "negative": 0,
-            "positiveHits": [],
+            "positiveHits": [
+              {
+                "term": "갓작",
+                "count": 1,
+                "weight": 6,
+                "score": 6,
+                "label": "strong"
+              }
+            ],
             "negativeHits": [],
             "questionLike": true,
             "reviewQuestion": true,
-            "commentCount": 0,
-            "commentPositive": 0,
+            "commentCount": 2,
+            "commentPositive": 6,
             "commentNegative": 0
           }
         ]

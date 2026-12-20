@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-19T21:13:24.829Z",
+  "generatedAt": "2026-12-20T00:18:06.255Z",
   "weekStart": "2026-12-18",
   "weekEnd": "2026-12-20",
   "windowStart": "2026-12-18",
@@ -243,6 +243,57 @@
     },
     {
       "rank": 3,
+      "title": "해리가 샐리를 만났을 때",
+      "posterUrl": "/assets/recommendation-posters/3d5877a65e8950e4.webp",
+      "localPosterUrl": "/assets/recommendation-posters/3d5877a65e8950e4.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
+      "score": 42.9,
+      "signal": 6,
+      "positiveSignal": 6,
+      "mentionCount": 1.8,
+      "rawPositiveSignal": 6,
+      "rawMentionCount": 1.792481250360578,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "kofa"
+      ],
+      "venueNames": [
+        "시네마테크KOFA"
+      ],
+      "nextDate": "2026-12-25",
+      "nextTime": "15:30",
+      "evidence": [
+        {
+          "title": "해리가 샐리를 만났을 때 <-이거 볼만함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891849&page=1",
+          "date": "2026-12-20",
+          "positive": 6,
+          "rawPositive": 6,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "갓작",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 2,
+          "commentPositive": 6,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/3wkbKeowUp1Zpkw1KkBqMWbt0P9.jpg"
+    },
+    {
+      "rank": 4,
       "title": "마우스",
       "posterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
       "localPosterUrl": "/assets/recommendation-posters/260f24f0df6b140f.webp",
@@ -311,87 +362,6 @@
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
-    },
-    {
-      "rank": 4,
-      "title": "베를린 천사의 시",
-      "posterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
-      "localPosterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-20&movieCd=019280&playSDT=2026-12-20&screenId=01&showSeq=2",
-      "score": 28.8,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 2.5,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 4.792481250360578,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "cinecube",
-        "filmforum",
-        "sangsangmadang",
-        "kucine"
-      ],
-      "venueNames": [
-        "씨네큐브 광화문",
-        "필름포럼",
-        "KT&G 상상마당 시네마",
-        "KU시네마테크"
-      ],
-      "nextDate": "2026-12-20",
-      "nextTime": "11:55",
-      "evidence": [
-        {
-          "title": "베천시 생각보다 슴슴하네(ㅅㅍ)",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891520&page=1",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "베천시 생각보다 별로더라;",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891505&page=1",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "빔벤 베를린 천사의 시 봤으면 멀고도 가까운도 필관임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891497&page=1",
-          "date": "2026-12-18",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/aQspyMnGU9ZCaC0I3SaWXmrSkpK.jpg"
     }
   ],
   "festivalPicks": [],
@@ -400,11 +370,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 35,
+    "fetchedPostCount": 37,
     "listedPostCount": 292,
     "detailedPostCount": 6,
     "commentFetchCount": 6,
-    "commentCount": 7,
+    "commentCount": 9,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
