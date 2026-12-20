@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-20T09:13:17.988Z",
+  "generatedAt": "2026-12-20T12:02:22.178Z",
   "weekStart": "2026-12-18",
   "weekEnd": "2026-12-20",
   "windowStart": "2026-12-18",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=1",
-      "score": 188,
-      "signal": 7,
-      "positiveSignal": 7,
-      "mentionCount": 15.6,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 21.169925001442312,
+      "score": 287.1,
+      "signal": 25,
+      "positiveSignal": 25,
+      "mentionCount": 18.3,
+      "rawPositiveSignal": 30,
+      "rawMentionCount": 23.877443751081735,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -134,12 +134,117 @@
     },
     {
       "rank": 2,
+      "title": "이다",
+      "posterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
+      "localPosterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122181&playDt=20261225&tsId=TS0039&pno=4",
+      "score": 133.9,
+      "signal": 20,
+      "positiveSignal": 20,
+      "mentionCount": 5.3,
+      "rawPositiveSignal": 20,
+      "rawMentionCount": 5.292481250360578,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "kucine"
+      ],
+      "venueNames": [
+        "KU시네마테크"
+      ],
+      "nextDate": "2026-12-25",
+      "nextTime": "14:20",
+      "evidence": [
+        {
+          "title": "파더랜드 2번째로 보니까 걸작이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891982&page=1",
+          "date": "2026-12-20",
+          "positive": 14,
+          "rawPositive": 14,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "걸작",
+              "count": 2,
+              "weight": 6,
+              "score": 12,
+              "label": "strong"
+            },
+            {
+              "term": "봐라",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "영화 이다 아는 사람? 이거 신기하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891978&page=1",
+          "date": "2026-12-20",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "<이다> 명작이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891869&page=3",
+          "date": "2026-12-20",
+          "positive": 6,
+          "rawPositive": 6,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "명작",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "좋았음",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 6,
+          "commentPositive": 2,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg"
+    },
+    {
+      "rank": 3,
       "title": "유 캔 씨 에브리씽",
       "posterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-20&movieCd=030292&playSDT=2026-12-20&screenId=01&showSeq=5",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-21&movieCd=030292&playSDT=2026-12-21&screenId=01&showSeq=3",
       "score": 111.8,
       "signal": 0,
       "positiveSignal": 0,
@@ -155,8 +260,8 @@
         "씨네큐브 광화문",
         "필름포럼"
       ],
-      "nextDate": "2026-12-20",
-      "nextTime": "19:15",
+      "nextDate": "2026-12-21",
+      "nextTime": "13:30",
       "evidence": [
         {
           "title": "나 유캔씨 못봤다고!!!!!",
@@ -242,77 +347,19 @@
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
     },
     {
-      "rank": 3,
-      "title": "해리가 샐리를 만났을 때",
-      "posterUrl": "/assets/recommendation-posters/3d5877a65e8950e4.webp",
-      "localPosterUrl": "/assets/recommendation-posters/3d5877a65e8950e4.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
-      "score": 63.9,
-      "signal": 10,
-      "positiveSignal": 10,
-      "mentionCount": 2.3,
-      "rawPositiveSignal": 10,
-      "rawMentionCount": 2.292481250360578,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "kofa"
-      ],
-      "venueNames": [
-        "시네마테크KOFA"
-      ],
-      "nextDate": "2026-12-25",
-      "nextTime": "15:30",
-      "evidence": [
-        {
-          "title": "해리가 샐리를 만났을 때 <-이거 볼만함?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891849&page=2",
-          "date": "2026-12-20",
-          "positive": 10,
-          "rawPositive": 10,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "갓작",
-              "count": 1,
-              "weight": 6,
-              "score": 6,
-              "label": "strong"
-            },
-            {
-              "term": "존잼",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 5,
-          "commentPositive": 10,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/3wkbKeowUp1Zpkw1KkBqMWbt0P9.jpg"
-    },
-    {
       "rank": 4,
-      "title": "이다",
-      "posterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
-      "localPosterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
+      "title": "콜드 워",
+      "posterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
+      "localPosterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122181&playDt=20261225&tsId=TS0039&pno=4",
-      "score": 50,
-      "signal": 6,
-      "positiveSignal": 6,
-      "mentionCount": 2.5,
-      "rawPositiveSignal": 6,
-      "rawMentionCount": 2.5,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122185&playDt=20261225&tsId=TS0039&pno=2",
+      "score": 67,
+      "signal": 14,
+      "positiveSignal": 14,
+      "mentionCount": 1,
+      "rawPositiveSignal": 14,
+      "rawMentionCount": 1,
       "scheduleBackfill": false,
       "venueIds": [
         "kucine"
@@ -321,25 +368,25 @@
         "KU시네마테크"
       ],
       "nextDate": "2026-12-25",
-      "nextTime": "14:20",
+      "nextTime": "16:00",
       "evidence": [
         {
-          "title": "<이다> 명작이네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891869&page=2",
+          "title": "파더랜드 2번째로 보니까 걸작이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891982&page=1",
           "date": "2026-12-20",
-          "positive": 6,
-          "rawPositive": 6,
+          "positive": 14,
+          "rawPositive": 14,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "명작",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
+              "term": "걸작",
+              "count": 2,
+              "weight": 6,
+              "score": 12,
+              "label": "strong"
             },
             {
-              "term": "좋았음",
+              "term": "봐라",
               "count": 1,
               "weight": 2,
               "score": 2,
@@ -349,13 +396,13 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 6,
-          "commentPositive": 2,
+          "commentCount": 0,
+          "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg"
     }
   ],
   "festivalPicks": [],
@@ -364,11 +411,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 113,
+    "fetchedPostCount": 154,
     "listedPostCount": 292,
-    "detailedPostCount": 12,
-    "commentFetchCount": 12,
-    "commentCount": 27,
+    "detailedPostCount": 16,
+    "commentFetchCount": 16,
+    "commentCount": 34,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -377,7 +424,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-20",
     "candidateWindowEnd": "2027-01-03",
-    "candidateCount": 104,
+    "candidateCount": 103,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-18",
     "listLookbackDays": 1,
