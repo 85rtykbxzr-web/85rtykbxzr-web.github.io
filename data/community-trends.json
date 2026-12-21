@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-21T05:27:43.509Z",
+  "generatedAt": "2026-12-21T06:22:40.723Z",
   "weekStart": "2026-12-19",
   "weekEnd": "2026-12-21",
   "windowStart": "2026-12-19",
@@ -361,12 +361,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261223&tsId=TS0039&pno=2",
-      "score": 73.4,
-      "signal": 10,
-      "positiveSignal": 10,
-      "mentionCount": 3.3,
-      "rawPositiveSignal": 10,
-      "rawMentionCount": 3.292481250360578,
+      "score": 86.4,
+      "signal": 12,
+      "positiveSignal": 12,
+      "mentionCount": 3.8,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 3.792481250360578,
       "scheduleBackfill": false,
       "venueIds": [
         "kucine"
@@ -381,8 +381,8 @@
           "title": "<레이 건> 역시 무난한 빵새 애니",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892147&page=1",
           "date": "2026-12-21",
-          "positive": 4,
-          "rawPositive": 4,
+          "positive": 6,
+          "rawPositive": 6,
           "negative": 0,
           "positiveHits": [
             {
@@ -391,13 +391,20 @@
               "weight": 4,
               "score": 4,
               "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
             }
           ],
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
+          "commentCount": 1,
+          "commentPositive": 2,
           "commentNegative": 0,
           "dayWeight": 1
         },
@@ -442,11 +449,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 87,
+    "fetchedPostCount": 94,
     "listedPostCount": 292,
     "detailedPostCount": 9,
     "commentFetchCount": 9,
-    "commentCount": 33,
+    "commentCount": 34,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
