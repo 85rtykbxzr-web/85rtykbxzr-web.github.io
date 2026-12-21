@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-21T03:46:13.921Z",
+  "generatedAt": "2026-12-21T05:27:43.509Z",
   "weekStart": "2026-12-19",
   "weekEnd": "2026-12-21",
   "windowStart": "2026-12-19",
@@ -146,7 +146,7 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-21&movieCd=030292&playSDT=2026-12-21&screenId=01&showSeq=3",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-21&movieCd=030292&playSDT=2026-12-21&screenId=01&showSeq=4",
       "score": 112.9,
       "signal": 0,
       "positiveSignal": 0,
@@ -163,7 +163,7 @@
         "필름포럼"
       ],
       "nextDate": "2026-12-21",
-      "nextTime": "13:30",
+      "nextTime": "16:40",
       "evidence": [
         {
           "title": "스포) 유캔씨 이장면 시네마임?",
@@ -355,18 +355,18 @@
     },
     {
       "rank": 4,
-      "title": "콜드 워",
-      "posterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
-      "localPosterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
+      "title": "레이 건",
+      "posterUrl": "/assets/recommendation-posters/8c12cb3eba8428f3.webp",
+      "localPosterUrl": "/assets/recommendation-posters/8c12cb3eba8428f3.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122185&playDt=20261225&tsId=TS0039&pno=2",
-      "score": 48.5,
-      "signal": 10.1,
-      "positiveSignal": 10.1,
-      "mentionCount": 0.7,
-      "rawPositiveSignal": 14,
-      "rawMentionCount": 1,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261223&tsId=TS0039&pno=2",
+      "score": 73.4,
+      "signal": 10,
+      "positiveSignal": 10,
+      "mentionCount": 3.3,
+      "rawPositiveSignal": 10,
+      "rawMentionCount": 3.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
         "kucine"
@@ -374,30 +374,23 @@
       "venueNames": [
         "KU시네마테크"
       ],
-      "nextDate": "2026-12-25",
-      "nextTime": "16:00",
+      "nextDate": "2026-12-23",
+      "nextTime": "10:20",
       "evidence": [
         {
-          "title": "파더랜드 2번째로 보니까 걸작이네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1891982&page=1",
-          "date": "2026-12-20",
-          "positive": 14,
-          "rawPositive": 14,
+          "title": "<레이 건> 역시 무난한 빵새 애니",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892147&page=1",
+          "date": "2026-12-21",
+          "positive": 4,
+          "rawPositive": 4,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "걸작",
-              "count": 2,
-              "weight": 6,
-              "score": 12,
-              "label": "strong"
-            },
-            {
-              "term": "봐라",
+              "term": "재밌",
               "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
             }
           ],
           "negativeHits": [],
@@ -406,10 +399,41 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 1
+        },
+        {
+          "title": "넷플 <레이 건> 핵꿀잼작임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892128&page=1",
+          "date": "2026-12-21",
+          "positive": 6,
+          "rawPositive": 6,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "수작",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 5,
+          "commentPositive": 6,
+          "commentNegative": 0,
+          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg"
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/qXexEAo999wlEp5rMsFnVSRaTSM.jpg"
     }
   ],
   "festivalPicks": [],
@@ -418,15 +442,15 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 74,
+    "fetchedPostCount": 87,
     "listedPostCount": 292,
-    "detailedPostCount": 8,
-    "commentFetchCount": 8,
-    "commentCount": 29,
+    "detailedPostCount": 9,
+    "commentFetchCount": 9,
+    "commentCount": 33,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
-    "oldestScannedDate": "2026-12-19",
+    "oldestScannedDate": "2026-12-20",
     "newestScannedDate": "2026-12-21",
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-21",
