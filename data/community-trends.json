@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-21T06:22:40.723Z",
+  "generatedAt": "2026-12-21T09:15:42.264Z",
   "weekStart": "2026-12-19",
   "weekEnd": "2026-12-21",
   "windowStart": "2026-12-19",
@@ -146,7 +146,7 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-21&movieCd=030292&playSDT=2026-12-21&screenId=01&showSeq=4",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261222&tsId=TS0056&pno=2",
       "score": 112.9,
       "signal": 0,
       "positiveSignal": 0,
@@ -155,15 +155,15 @@
       "rawMentionCount": 15.245926548164837,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube",
-        "filmforum"
+        "filmforum",
+        "cinecube"
       ],
       "venueNames": [
-        "씨네큐브 광화문",
-        "필름포럼"
+        "필름포럼",
+        "씨네큐브 광화문"
       ],
-      "nextDate": "2026-12-21",
-      "nextTime": "16:40",
+      "nextDate": "2026-12-22",
+      "nextTime": "12:30",
       "evidence": [
         {
           "title": "스포) 유캔씨 이장면 시네마임?",
@@ -361,12 +361,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122075&playDt=20261223&tsId=TS0039&pno=2",
-      "score": 86.4,
-      "signal": 12,
-      "positiveSignal": 12,
-      "mentionCount": 3.8,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 3.792481250360578,
+      "score": 49.5,
+      "signal": 6,
+      "positiveSignal": 6,
+      "mentionCount": 2.5,
+      "rawPositiveSignal": 6,
+      "rawMentionCount": 2.5,
       "scheduleBackfill": false,
       "venueIds": [
         "kucine"
@@ -378,39 +378,8 @@
       "nextTime": "10:20",
       "evidence": [
         {
-          "title": "<레이 건> 역시 무난한 빵새 애니",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892147&page=1",
-          "date": "2026-12-21",
-          "positive": 6,
-          "rawPositive": 6,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재밌",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "볼만",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 2,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
           "title": "넷플 <레이 건> 핵꿀잼작임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892128&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892128&page=2",
           "date": "2026-12-21",
           "positive": 6,
           "rawPositive": 6,
@@ -434,7 +403,7 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": true,
-          "commentCount": 5,
+          "commentCount": 7,
           "commentPositive": 6,
           "commentNegative": 0,
           "dayWeight": 1
@@ -449,11 +418,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 94,
+    "fetchedPostCount": 113,
     "listedPostCount": 292,
-    "detailedPostCount": 9,
-    "commentFetchCount": 9,
-    "commentCount": 34,
+    "detailedPostCount": 8,
+    "commentFetchCount": 8,
+    "commentCount": 35,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -462,7 +431,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-21",
     "candidateWindowEnd": "2027-01-04",
-    "candidateCount": 102,
+    "candidateCount": 101,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-19",
     "listLookbackDays": 1,
