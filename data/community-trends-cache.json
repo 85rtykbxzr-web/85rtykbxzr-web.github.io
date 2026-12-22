@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-22",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-22T06:12:36.981Z",
+  "updatedAt": "2026-12-22T06:38:33.014Z",
   "days": {
     "2026-12-20": {
       "파더랜드": {
@@ -694,6 +694,43 @@
       }
     },
     "2026-12-22": {
+      "파더랜드": {
+        "title": "파더랜드",
+        "positiveSignal": 8,
+        "mentionCount": 1.792481250360578,
+        "evidence": [
+          {
+            "title": "<파더랜드> 핵꿀잼 걸작임?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892315&page=1",
+            "date": "2026-12-22",
+            "positive": 8,
+            "rawPositive": 8,
+            "negative": 0,
+            "positiveHits": [
+              {
+                "term": "꿀잼",
+                "count": 1,
+                "weight": 4,
+                "score": 4,
+                "label": "clear"
+              },
+              {
+                "term": "수작",
+                "count": 1,
+                "weight": 4,
+                "score": 4,
+                "label": "clear"
+              }
+            ],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": true,
+            "commentCount": 2,
+            "commentPositive": 8,
+            "commentNegative": 0
+          }
+        ]
+      },
       "개봉인디토크": {
         "title": "개봉 인디토크",
         "positiveSignal": 0,
@@ -733,6 +770,28 @@
             "questionLike": true,
             "reviewQuestion": false,
             "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "광야시대": {
+        "title": "광야시대",
+        "positiveSignal": 0,
+        "mentionCount": 1.5,
+        "evidence": [
+          {
+            "title": "광야시대 아맥 상영 가능성 0이겠지",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892293&page=1",
+            "date": "2026-12-22",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 1,
             "commentPositive": 0,
             "commentNegative": 0
           }
