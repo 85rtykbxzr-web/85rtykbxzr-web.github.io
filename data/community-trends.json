@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-22T03:18:33.499Z",
+  "generatedAt": "2026-12-22T06:12:40.244Z",
   "weekStart": "2026-12-20",
   "weekEnd": "2026-12-22",
   "windowStart": "2026-12-20",
@@ -190,7 +190,7 @@
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261222&tsId=TS0056&pno=2",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=030292&playSDT=2026-12-22&screenId=02&showSeq=6",
       "score": 145.8,
       "signal": 4.3,
       "positiveSignal": 4.3,
@@ -199,15 +199,15 @@
       "rawMentionCount": 17.123370299246574,
       "scheduleBackfill": false,
       "venueIds": [
-        "filmforum",
-        "cinecube"
+        "cinecube",
+        "filmforum"
       ],
       "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "필름포럼"
       ],
       "nextDate": "2026-12-22",
-      "nextTime": "12:30",
+      "nextTime": "19:40",
       "evidence": [
         {
           "title": "유 캔 씨 에브리씽 어제봤는데",
@@ -300,22 +300,24 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122111&playDt=20261222&tsId=TS0044&pno=5",
-      "score": 71.2,
-      "signal": 8,
-      "positiveSignal": 8,
-      "mentionCount": 3.5,
-      "rawPositiveSignal": 8,
-      "rawMentionCount": 4,
+      "score": 75.1,
+      "signal": 12,
+      "positiveSignal": 12,
+      "mentionCount": 2.3,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 2.792481250360578,
       "scheduleBackfill": false,
       "venueIds": [
         "sangsangmadang",
         "kucine",
-        "cinecube"
+        "cinecube",
+        "filmforum"
       ],
       "venueNames": [
         "KT&G 상상마당 시네마",
         "KU시네마테크",
-        "씨네큐브 광화문"
+        "씨네큐브 광화문",
+        "필름포럼"
       ],
       "nextDate": "2026-12-22",
       "nextTime": "17:25",
@@ -337,31 +339,22 @@
           "dayWeight": 0.518
         },
         {
-          "title": "스포) 베천시에서",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892284&page=1",
-          "date": "2026-12-22",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
           "title": "베천시로 빔 벤더스 첨봤는데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892251&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892251&page=2",
           "date": "2026-12-22",
-          "positive": 8,
-          "rawPositive": 8,
+          "positive": 12,
+          "rawPositive": 12,
           "negative": 0,
           "positiveHits": [
             {
               "term": "꿀잼",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "추천",
               "count": 1,
               "weight": 4,
               "score": 4,
@@ -378,8 +371,8 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 4,
+          "commentCount": 2,
+          "commentPositive": 8,
           "commentNegative": 0,
           "dayWeight": 1
         }
@@ -498,7 +491,7 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 41,
+    "fetchedPostCount": 59,
     "listedPostCount": 292,
     "detailedPostCount": 6,
     "commentFetchCount": 6,
@@ -511,7 +504,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-22",
     "candidateWindowEnd": "2027-01-05",
-    "candidateCount": 102,
+    "candidateCount": 109,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-20",
     "listLookbackDays": 1,

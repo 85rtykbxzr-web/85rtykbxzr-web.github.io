@@ -4,12 +4,12 @@
     "rangeStart": "2026-12-22",
     "rangeEnd": "2027-01-31",
     "rangeLabel": "2026.12.22 - 01.31",
-    "generatedAt": "2026-12-22T03:17:57.646Z",
-    "lastVerifiedAt": "2026-12-22T03:17:57.646Z",
+    "generatedAt": "2026-12-22T06:11:28.275Z",
+    "lastVerifiedAt": "2026-12-22T06:11:28.275Z",
     "sourceMode": "official-source monitor + curated timetable",
     "notice": "시간이 이미지 공지에만 있는 항목은 확인 필요로 표시합니다.",
-    "seatStatusVerifiedAt": "2026-12-22T03:17:57.646Z",
-    "lastRefreshAttemptAt": "2026-12-22T03:17:57.646Z",
+    "seatStatusVerifiedAt": "2026-12-22T06:11:28.275Z",
+    "lastRefreshAttemptAt": "2026-12-22T06:11:28.275Z",
     "collectionMode": "browser-live",
     "browserLiveVenueIds": [
       "momo",
@@ -20,7 +20,9 @@
       "forest",
       "heyri"
     ],
-    "degradedSourceIds": []
+    "degradedSourceIds": [
+      "indiespace-official-posts"
+    ]
   },
   "venues": [
     {
@@ -170,7 +172,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001059",
+      "id": "live-filmforum-20261222-PT20261222001224",
       "date": "2026-12-22",
       "time": "10:20",
       "timeSort": "10:20",
@@ -218,7 +220,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001061",
+      "id": "live-filmforum-20261222-PT20261222001226",
       "date": "2026-12-22",
       "time": "10:30",
       "timeSort": "10:30",
@@ -266,7 +268,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001060",
+      "id": "live-filmforum-20261222-PT20261222001225",
       "date": "2026-12-22",
       "time": "12:20",
       "timeSort": "12:20",
@@ -310,7 +312,7 @@
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbQdZsI%2FdJMcagALzCg%2FAAAAAAAAAAAAAAAAAAAAAMGcyNuT3eyGq7aO66Wsx1af29WzVaRBGqWxIuZHnX_y%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D%252F0vv%252FXg1cvdC%252FwnmsGZHELhdeYY%253D"
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001065",
+      "id": "live-filmforum-20261222-PT20261222001230",
       "date": "2026-12-22",
       "time": "12:30",
       "timeSort": "12:30",
@@ -343,63 +345,19 @@
       "screen": "1관",
       "program": "2D",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "청소년관람불가",
         "107분",
         "2D"
       ],
-      "summary": "1관 · 잔여 150/152석",
+      "summary": "1관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122081&playDt=20261222&tsId=TS0039&pno=2",
       "detailUrl": "https://kucinema.net/reservation/",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "kucine-moviee-showtimes",
       "posterUrl": ""
-    },
-    {
-      "id": "live-cinecube-2026-12-22-026930-01-3",
-      "date": "2026-12-22",
-      "time": "13:00",
-      "timeSort": "13:00",
-      "title": "호루몽",
-      "venueId": "cinecube",
-      "screen": "1관",
-      "program": "날짜별 시간표",
-      "kind": "program",
-      "status": "confirmed",
-      "tags": [
-        "100분",
-        "ALL세"
-      ],
-      "summary": "1관 · 잔여 253/293석",
-      "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=026930&playSDT=2026-12-22&screenId=01&showSeq=3",
-      "bookingType": "booking",
-      "actionLabel": "예매",
-      "sourceId": "cinecube-time-order",
-      "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261023_a03b7c94.jpg"
-    },
-    {
-      "id": "live-cinecube-2026-12-22-030018-02-3",
-      "date": "2026-12-22",
-      "time": "13:25",
-      "timeSort": "13:25",
-      "title": "완벽한 초대",
-      "venueId": "cinecube",
-      "screen": "2관",
-      "program": "날짜별 시간표",
-      "kind": "program",
-      "status": "confirmed",
-      "tags": [
-        "107분",
-        "18세"
-      ],
-      "summary": "2관 · 잔여 55/72석",
-      "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=030018&playSDT=2026-12-22&screenId=02&showSeq=3",
-      "bookingType": "booking",
-      "actionLabel": "예매",
-      "sourceId": "cinecube-time-order",
-      "posterUrl": "https://img.dtryx.com/poster/2026/10/7D908061-2EC1-4073-B836-EE94CC05977A.small.jpg"
     },
     {
       "id": "live-sangsangmadang-20261222-PT20261222001184",
@@ -411,17 +369,17 @@
       "screen": "1관",
       "program": "2D",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "15세이상관람가",
         "100분",
         "2D"
       ],
-      "summary": "1관 · 잔여 71/76석",
+      "summary": "1관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000121940&playDt=20261222&tsId=TS0044&pno=3",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "sangsangmadang-cinema",
       "posterUrl": ""
     },
@@ -449,7 +407,7 @@
       "reservationId": "19437"
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001062",
+      "id": "live-filmforum-20261222-PT20261222001227",
       "date": "2026-12-22",
       "time": "14:20",
       "timeSort": "14:20",
@@ -458,17 +416,17 @@
       "screen": "2관",
       "program": "2D",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "15세이상관람가",
         "103분",
         "2D"
       ],
-      "summary": "2관 · 잔여 52/52석",
+      "summary": "2관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122048&playDt=20261222&tsId=TS0057&pno=3",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
@@ -502,17 +460,17 @@
       "screen": "1관",
       "program": "영문자막",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "12세이상관람가",
         "72분",
         "영문자막"
       ],
-      "summary": "1관 · 잔여 151/152석",
+      "summary": "1관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122083&playDt=20261222&tsId=TS0039&pno=3",
       "detailUrl": "https://kucinema.net/reservation/",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "kucine-moviee-showtimes",
       "posterUrl": ""
     },
@@ -526,17 +484,17 @@
       "screen": "1관",
       "program": "2D",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "12세이상관람가",
         "107분",
         "2D"
       ],
-      "summary": "1관 · 잔여 67/76석",
+      "summary": "1관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122119&playDt=20261222&tsId=TS0044&pno=4",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "sangsangmadang-cinema",
       "posterUrl": ""
     },
@@ -555,7 +513,7 @@
         "97분",
         "15세"
       ],
-      "summary": "2관 · 잔여 41/72석",
+      "summary": "2관 · 잔여 32/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=030086&playSDT=2026-12-22&screenId=02&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -563,7 +521,7 @@
       "posterUrl": "https://img.dtryx.com/poster/2026/10/F4ED5DDD-9BAD-4D02-B1FA-11800368B476.small.jpg"
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001067",
+      "id": "live-filmforum-20261222-PT20261222001232",
       "date": "2026-12-22",
       "time": "15:30",
       "timeSort": "15:30",
@@ -572,22 +530,22 @@
       "screen": "1관",
       "program": "기획전",
       "kind": "program",
-      "status": "confirmed",
+      "status": "needs-check",
       "tags": [
         "15세이상관람가",
         "133분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 72/90석",
+      "summary": "1관 · 온라인 예매 마감 여부 공식 확인",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122189&playDt=20261222&tsId=TS0056&pno=3",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
-      "bookingType": "booking",
-      "actionLabel": "예매",
+      "bookingType": "official",
+      "actionLabel": "공식 확인",
       "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001064",
+      "id": "live-filmforum-20261222-PT20261222001229",
       "date": "2026-12-22",
       "time": "16:20",
       "timeSort": "16:20",
@@ -665,7 +623,7 @@
         "121분",
         "12세"
       ],
-      "summary": "2관 · 잔여 59/72석",
+      "summary": "2관 · 잔여 55/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=030157&playSDT=2026-12-22&screenId=02&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -688,7 +646,7 @@
         "129분",
         "2D"
       ],
-      "summary": "1관 · 잔여 70/76석",
+      "summary": "1관 · 잔여 66/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122111&playDt=20261222&tsId=TS0044&pno=5",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
@@ -697,7 +655,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001063",
+      "id": "live-filmforum-20261222-PT20261222001228",
       "date": "2026-12-22",
       "time": "18:00",
       "timeSort": "18:00",
@@ -712,7 +670,7 @@
         "186분",
         "GV"
       ],
-      "summary": "1관 · 잔여 66/90석",
+      "summary": "1관 · 잔여 67/90석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122050&playDt=20261222&tsId=TS0056&pno=4",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
       "bookingType": "booking",
@@ -721,7 +679,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001066",
+      "id": "live-filmforum-20261222-PT20261222001231",
       "date": "2026-12-22",
       "time": "18:00",
       "timeSort": "18:00",
@@ -759,7 +717,7 @@
         "61분",
         "15세"
       ],
-      "summary": "1관 · 잔여 285/293석",
+      "summary": "1관 · 잔여 283/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=030291&playSDT=2026-12-22&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -833,7 +791,7 @@
       "reservationId": "19439"
     },
     {
-      "id": "live-filmforum-20261222-PT20261222001058",
+      "id": "live-filmforum-20261222-PT20261222001223",
       "date": "2026-12-22",
       "time": "19:10",
       "timeSort": "19:10",
@@ -848,7 +806,7 @@
         "100분",
         "2D"
       ],
-      "summary": "2관 · 잔여 48/52석",
+      "summary": "2관 · 잔여 43/52석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121940&playDt=20261222&tsId=TS0057&pno=6",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
       "bookingType": "booking",
@@ -871,7 +829,7 @@
         "100분",
         "ALL세"
       ],
-      "summary": "1관 · 잔여 258/293석",
+      "summary": "1관 · 잔여 256/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-22&movieCd=026930&playSDT=2026-12-22&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -894,7 +852,7 @@
         "129분",
         "2D"
       ],
-      "summary": "1관 · 잔여 144/152석",
+      "summary": "1관 · 잔여 143/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122111&playDt=20261222&tsId=TS0039&pno=4",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
@@ -960,7 +918,7 @@
         "123분",
         "2D"
       ],
-      "summary": "1관 · 잔여 47/76석",
+      "summary": "1관 · 잔여 53/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122172&playDt=20261222&tsId=TS0044&pno=6",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
@@ -1061,7 +1019,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000591",
+      "id": "live-filmforum-20261223-PT20261223000903",
       "date": "2026-12-23",
       "time": "10:30",
       "timeSort": "10:30",
@@ -1085,7 +1043,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000590",
+      "id": "live-filmforum-20261223-PT20261223000902",
       "date": "2026-12-23",
       "time": "10:30",
       "timeSort": "10:30",
@@ -1145,7 +1103,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 232/293석",
+      "summary": "1관 · 잔여 229/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1177,7 +1135,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000588",
+      "id": "live-filmforum-20261223-PT20261223000900",
       "date": "2026-12-23",
       "time": "12:10",
       "timeSort": "12:10",
@@ -1259,7 +1217,7 @@
         "116분",
         "15세"
       ],
-      "summary": "2관 · 잔여 10/72석",
+      "summary": "2관 · 잔여 6/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=029805&playSDT=2026-12-23&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1281,7 +1239,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 215/293석",
+      "summary": "1관 · 잔여 211/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1312,7 +1270,7 @@
       "reservationId": "19440"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000598",
+      "id": "live-filmforum-20261223-PT20261223000910",
       "date": "2026-12-23",
       "time": "13:40",
       "timeSort": "13:40",
@@ -1327,7 +1285,7 @@
         "106분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 63/90석",
+      "summary": "1관 · 잔여 64/90석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122198&playDt=20261223&tsId=TS0056&pno=2",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
       "bookingType": "booking",
@@ -1403,7 +1361,7 @@
       "sourceId": "sac-timetable"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000589",
+      "id": "live-filmforum-20261223-PT20261223000901",
       "date": "2026-12-23",
       "time": "14:10",
       "timeSort": "14:10",
@@ -1485,7 +1443,7 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 145/293석",
+      "summary": "1관 · 잔여 139/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030292&playSDT=2026-12-23&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1507,7 +1465,7 @@
         "97분",
         "15세"
       ],
-      "summary": "2관 · 잔여 40/72석",
+      "summary": "2관 · 잔여 39/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030086&playSDT=2026-12-23&screenId=02&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1515,7 +1473,7 @@
       "posterUrl": "https://img.dtryx.com/poster/2026/10/F4ED5DDD-9BAD-4D02-B1FA-11800368B476.small.jpg"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000593",
+      "id": "live-filmforum-20261223-PT20261223000905",
       "date": "2026-12-23",
       "time": "15:40",
       "timeSort": "15:40",
@@ -1563,7 +1521,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000592",
+      "id": "live-filmforum-20261223-PT20261223000904",
       "date": "2026-12-23",
       "time": "16:10",
       "timeSort": "16:10",
@@ -1651,7 +1609,7 @@
       "posterUrl": ""
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000595",
+      "id": "live-filmforum-20261223-PT20261223000907",
       "date": "2026-12-23",
       "time": "17:20",
       "timeSort": "17:20",
@@ -1697,7 +1655,7 @@
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261211_4fc6ceb2.jpg"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000597",
+      "id": "live-filmforum-20261223-PT20261223000909",
       "date": "2026-12-23",
       "time": "17:50",
       "timeSort": "17:50",
@@ -1712,7 +1670,7 @@
         "130분",
         "2D"
       ],
-      "summary": "1관 · 잔여 72/90석",
+      "summary": "1관 · 잔여 73/90석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122187&playDt=20261223&tsId=TS0056&pno=4",
       "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
       "bookingType": "booking",
@@ -1808,7 +1766,7 @@
       "reservationId": "19442"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000594",
+      "id": "live-filmforum-20261223-PT20261223000906",
       "date": "2026-12-23",
       "time": "19:10",
       "timeSort": "19:10",
@@ -1846,7 +1804,7 @@
         "129분",
         "12세"
       ],
-      "summary": "2관 · 잔여 29/72석",
+      "summary": "2관 · 잔여 31/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=019280&playSDT=2026-12-23&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1912,7 +1870,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 246/293석",
+      "summary": "1관 · 잔여 244/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-23&movieCd=030154&playSDT=2026-12-23&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -1920,7 +1878,7 @@
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
     },
     {
-      "id": "live-filmforum-20261223-PT20261223000596",
+      "id": "live-filmforum-20261223-PT20261223000908",
       "date": "2026-12-23",
       "time": "20:10",
       "timeSort": "20:10",
@@ -1987,6 +1945,54 @@
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "sangsangmadang-cinema",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000752",
+      "date": "2026-12-24",
+      "time": "10:10",
+      "timeSort": "10:10",
+      "title": "파더랜드(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "82분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122156&playDt=20261224&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000745",
+      "date": "2026-12-24",
+      "time": "10:10",
+      "timeSort": "10:10",
+      "title": "와일드 호스 나인(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "116분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121961&playDt=20261224&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -2070,12 +2076,36 @@
         "98분",
         "15세"
       ],
-      "summary": "2관 · 잔여 55/72석",
+      "summary": "2관 · 잔여 53/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030252&playSDT=2026-12-24&screenId=02&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/11/866F72E1-C8CF-450E-9DE5-784C32B8FED3.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000747",
+      "date": "2026-12-24",
+      "time": "11:40",
+      "timeSort": "11:40",
+      "title": "존 오브 인터레스트(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "104분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122097&playDt=20261224&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sangsangmadang-20261224-PT20261224000703",
@@ -2116,12 +2146,36 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 269/293석",
+      "summary": "1관 · 잔여 267/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030154&playSDT=2026-12-24&screenId=01&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000755",
+      "date": "2026-12-24",
+      "time": "12:20",
+      "timeSort": "12:20",
+      "title": "악은 존재하지 않는다(기획전)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "106분",
+        "기획전"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122198&playDt=20261224&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kucine-20261224-PT20261224000709",
@@ -2228,12 +2282,36 @@
         "121분",
         "12세"
       ],
-      "summary": "2관 · 잔여 60/72석",
+      "summary": "2관 · 잔여 59/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030157&playSDT=2026-12-24&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000749",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "timeSort": "13:30",
+      "title": "크리스마스에 기적을 만날 확률(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "91분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122117&playDt=20261224&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-movieland-20261224-319-1330",
@@ -2270,7 +2348,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 248/293석",
+      "summary": "1관 · 잔여 249/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030154&playSDT=2026-12-24&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2346,6 +2424,30 @@
       "posterUrl": ""
     },
     {
+      "id": "live-filmforum-20261224-PT20261224000746",
+      "date": "2026-12-24",
+      "time": "14:20",
+      "timeSort": "14:20",
+      "title": "인 디 아일(기획전)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "125분",
+        "기획전"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122091&playDt=20261224&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-indiespace-20261224-f086684889",
       "date": "2026-12-24",
       "time": "14:50",
@@ -2389,6 +2491,30 @@
       "reservationId": "19444"
     },
     {
+      "id": "live-filmforum-20261224-PT20261224000751",
+      "date": "2026-12-24",
+      "time": "15:10",
+      "timeSort": "15:10",
+      "title": "마우스(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "120분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122145&playDt=20261224&tsId=TS0056&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-24-030292-01-4",
       "date": "2026-12-24",
       "time": "15:30",
@@ -2403,7 +2529,7 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 178/293석",
+      "summary": "1관 · 잔여 169/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030292&playSDT=2026-12-24&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2449,7 +2575,7 @@
         "107분",
         "18세"
       ],
-      "summary": "2관 · 잔여 58/72석",
+      "summary": "2관 · 잔여 55/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030018&playSDT=2026-12-24&screenId=02&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2492,7 +2618,7 @@
         "82분",
         "2D"
       ],
-      "summary": "1관 · 잔여 71/76석",
+      "summary": "1관 · 잔여 69/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122156&playDt=20261224&tsId=TS0044&pno=4",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
@@ -2521,6 +2647,30 @@
       "sourceId": "sac-timetable"
     },
     {
+      "id": "live-filmforum-20261224-PT20261224000750",
+      "date": "2026-12-24",
+      "time": "16:40",
+      "timeSort": "16:40",
+      "title": "유 캔 씨 에브리씽(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "174분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261224&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-indiespace-20261224-35e1c722fc",
       "date": "2026-12-24",
       "time": "17:00",
@@ -2539,6 +2689,30 @@
       "detailUrl": "https://indiespace.kr/491727",
       "sourceId": "indiespace-official-posts",
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbiVAPx%2FdJMcafoIyUz%2FAAAAAAAAAAAAAAAAAAAAAEiv_xUuPwwzvbgpaXugCb7dt3Lrwpp3P6ckeENDWJPS%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DIdShjiMxdD3Ft%252FMrlwWOKCUIiOY%253D"
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000754",
+      "date": "2026-12-24",
+      "time": "17:20",
+      "timeSort": "17:20",
+      "title": "캐롤(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "청소년관람불가",
+        "118분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122191&playDt=20261224&tsId=TS0056&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sangsangmadang-20261224-PT20261224000708",
@@ -2579,7 +2753,7 @@
         "97분",
         "15세"
       ],
-      "summary": "2관 · 잔여 63/72석",
+      "summary": "2관 · 잔여 62/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030086&playSDT=2026-12-24&screenId=02&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2602,7 +2776,7 @@
         "80분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 109/152석",
+      "summary": "1관 · 잔여 108/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122179&playDt=20261224&tsId=TS0039&pno=3",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
@@ -2645,7 +2819,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 242/293석",
+      "summary": "1관 · 잔여 248/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030154&playSDT=2026-12-24&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2693,6 +2867,54 @@
       "sourceId": "sac-timetable"
     },
     {
+      "id": "live-filmforum-20261224-PT20261224000753",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "timeSort": "19:30",
+      "title": "러브 액츄얼리(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "130분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122187&playDt=20261224&tsId=TS0056&pno=6",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261224-PT20261224000748",
+      "date": "2026-12-24",
+      "time": "19:40",
+      "timeSort": "19:40",
+      "title": "베를린 천사의 시(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "129분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122111&playDt=20261224&tsId=TS0057&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-kucine-20261224-PT20261224000713",
       "date": "2026-12-24",
       "time": "19:40",
@@ -2731,7 +2953,7 @@
         "116분",
         "15세"
       ],
-      "summary": "2관 · 잔여 15/72석",
+      "summary": "2관 · 잔여 13/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=029805&playSDT=2026-12-24&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2777,7 +2999,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 269/293석",
+      "summary": "1관 · 잔여 267/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030154&playSDT=2026-12-24&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2799,7 +3021,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 269/293석",
+      "summary": "1관 · 잔여 267/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=1",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2891,7 +3113,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 264/293석",
+      "summary": "1관 · 잔여 262/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -2933,7 +3155,7 @@
         "107분",
         "18세"
       ],
-      "summary": "2관 · 잔여 55/72석",
+      "summary": "2관 · 잔여 50/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030018&playSDT=2026-12-25&screenId=02&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3003,7 +3225,7 @@
         "82분",
         "2D"
       ],
-      "summary": "1관 · 잔여 135/152석",
+      "summary": "1관 · 잔여 133/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122156&playDt=20261225&tsId=TS0039&pno=1",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
@@ -3026,7 +3248,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 245/293석",
+      "summary": "1관 · 잔여 244/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3068,7 +3290,7 @@
         "92분",
         "12세"
       ],
-      "summary": "2관 · 잔여 2/72석",
+      "summary": "2관 · 잔여 1/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=019252&playSDT=2026-12-25&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3131,7 +3353,7 @@
         "91분",
         "굿즈패키지"
       ],
-      "summary": "1관 · 잔여 26/76석",
+      "summary": "1관 · 잔여 13/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122184&playDt=20261225&tsId=TS0044&pno=3",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
@@ -3164,6 +3386,30 @@
       "posterUrl": ""
     },
     {
+      "id": "live-filmforum-20261225-PT20261225000806",
+      "date": "2026-12-25",
+      "time": "14:30",
+      "timeSort": "14:30",
+      "title": "드라이브 마이 카(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "179분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122229&playDt=20261225&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-25-030154-01-4",
       "date": "2026-12-25",
       "time": "14:40",
@@ -3184,6 +3430,30 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261225-PT20261225000803",
+      "date": "2026-12-25",
+      "time": "15:00",
+      "timeSort": "15:00",
+      "title": "러브 액츄얼리(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "130분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 83/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122187&playDt=20261225&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kofa-2026-12-25-ff9f267428",
@@ -3353,12 +3623,60 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 50/293석",
+      "summary": "1관 · 잔여 47/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030292&playSDT=2026-12-25&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/12/A755CC5B-CDFB-49C9-9DA7-D1CA3298209D.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261225-PT20261225000804",
+      "date": "2026-12-25",
+      "time": "17:20",
+      "timeSort": "17:20",
+      "title": "캐롤(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "청소년관람불가",
+        "118분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 84/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122191&playDt=20261225&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261225-PT20261225000802",
+      "date": "2026-12-25",
+      "time": "17:40",
+      "timeSort": "17:40",
+      "title": "크리스마스에 기적을 만날 확률(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "91분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122117&playDt=20261225&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-cinecube-2026-12-25-030157-02-5",
@@ -3375,7 +3693,7 @@
         "121분",
         "12세"
       ],
-      "summary": "2관 · 잔여 50/72석",
+      "summary": "2관 · 잔여 49/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030157&playSDT=2026-12-25&screenId=02&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3422,7 +3740,7 @@
         "125분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 125/152석",
+      "summary": "1관 · 잔여 124/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122177&playDt=20261225&tsId=TS0039&pno=3",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
@@ -3514,6 +3832,30 @@
       "sourceId": "sac-timetable"
     },
     {
+      "id": "live-filmforum-20261225-PT20261225000801",
+      "date": "2026-12-25",
+      "time": "19:20",
+      "timeSort": "19:20",
+      "title": "베를린 천사의 시(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "129분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 50/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122111&playDt=20261225&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-25-030154-01-6",
       "date": "2026-12-25",
       "time": "19:30",
@@ -3528,12 +3870,36 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 19/293석",
+      "summary": "1관 · 잔여 15/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261225-PT20261225000805",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "timeSort": "19:30",
+      "title": "그린 북(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "130분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122195&playDt=20261225&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kofa-2026-12-25-5850b6005f",
@@ -3573,7 +3939,7 @@
         "129분",
         "12세"
       ],
-      "summary": "2관 · 잔여 12/72석",
+      "summary": "2관 · 잔여 13/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=019280&playSDT=2026-12-25&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3688,12 +4054,60 @@
         "91분",
         "2D"
       ],
-      "summary": "1관 · 잔여 57/76석",
+      "summary": "1관 · 잔여 55/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122117&playDt=20261226&tsId=TS0044&pno=6",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "sangsangmadang-cinema",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000754",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "유 캔 씨 에브리씽(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "174분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261226&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000757",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "캐롤(기획전)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "청소년관람불가",
+        "118분",
+        "기획전"
+      ],
+      "summary": "2관 · 잔여 51/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122191&playDt=20261226&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -3824,12 +4238,36 @@
         "107분",
         "2D"
       ],
-      "summary": "1관 · 잔여 75/152석",
+      "summary": "1관 · 잔여 73/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122119&playDt=20261226&tsId=TS0039&pno=9",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "kucine-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000750",
+      "date": "2026-12-26",
+      "time": "12:40",
+      "timeSort": "12:40",
+      "title": "패러렐 테일즈: 데칼로그(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "140분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122073&playDt=20261226&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -3847,7 +4285,7 @@
         "116분",
         "15세"
       ],
-      "summary": "2관 · 잔여 13/72석",
+      "summary": "2관 · 잔여 11/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=029805&playSDT=2026-12-26&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3889,7 +4327,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 273/293석",
+      "summary": "1관 · 잔여 270/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=030154&playSDT=2026-12-26&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -3938,6 +4376,30 @@
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "sac-timetable"
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000756",
+      "date": "2026-12-26",
+      "time": "13:40",
+      "timeSort": "13:40",
+      "title": "러브 액츄얼리(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "130분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122187&playDt=20261226&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261226-c18ffdf6d5",
@@ -4046,12 +4508,36 @@
         "110분",
         "15세"
       ],
-      "summary": "2관 · 잔여 39/72석",
+      "summary": "2관 · 잔여 37/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=025606&playSDT=2026-12-26&screenId=02&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/12/B674711F-6B4F-4C2E-B042-DBCD53A0AB7B.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000755",
+      "date": "2026-12-26",
+      "time": "15:10",
+      "timeSort": "15:10",
+      "title": "블루 자이언트(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "119분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122141&playDt=20261226&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kofa-2026-12-26-84fe2d4a20",
@@ -4112,12 +4598,36 @@
         "123분",
         "2D"
       ],
-      "summary": "1관 · 잔여 69/76석",
+      "summary": "1관 · 잔여 68/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122176&playDt=20261226&tsId=TS0044&pno=9",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "sangsangmadang-cinema",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000753",
+      "date": "2026-12-26",
+      "time": "16:00",
+      "timeSort": "16:00",
+      "title": "크리스마스에 기적을 만날 확률(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "91분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 84/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122117&playDt=20261226&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -4155,7 +4665,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 90/293석",
+      "summary": "1관 · 잔여 91/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=030154&playSDT=2026-12-26&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4227,6 +4737,54 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261203_8f92f4e0.jpeg"
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000752",
+      "date": "2026-12-26",
+      "time": "17:20",
+      "timeSort": "17:20",
+      "title": "베를린 천사의 시(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "129분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122111&playDt=20261226&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000749",
+      "date": "2026-12-26",
+      "time": "17:40",
+      "timeSort": "17:40",
+      "title": "와일드 호스 나인(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "116분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121961&playDt=20261226&tsId=TS0056&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kofa-2026-12-26-c11e9cf240",
@@ -4377,7 +4935,7 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 202/293석",
+      "summary": "1관 · 잔여 201/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=030292&playSDT=2026-12-26&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4399,12 +4957,60 @@
         "82분",
         "15세"
       ],
-      "summary": "2관 · 잔여 65/72석",
+      "summary": "2관 · 잔여 64/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=030154&playSDT=2026-12-26&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000758",
+      "date": "2026-12-26",
+      "time": "19:40",
+      "timeSort": "19:40",
+      "title": "악은 존재하지 않는다(기획전)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "106분",
+        "기획전"
+      ],
+      "summary": "2관 · 잔여 51/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122198&playDt=20261226&tsId=TS0057&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261226-PT20261226000751",
+      "date": "2026-12-26",
+      "time": "19:50",
+      "timeSort": "19:50",
+      "title": "존 오브 인터레스트(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "104분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122097&playDt=20261226&tsId=TS0056&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sangsangmadang-20261226-PT20261226000688",
@@ -4422,7 +5028,7 @@
         "119분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 54/76석",
+      "summary": "1관 · 잔여 53/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122178&playDt=20261226&tsId=TS0044&pno=10",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
@@ -4491,7 +5097,7 @@
         "98분",
         "15세"
       ],
-      "summary": "2관 · 잔여 56/72석",
+      "summary": "2관 · 잔여 55/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=030252&playSDT=2026-12-27&screenId=02&showSeq=1",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4581,7 +5187,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 282/293석",
+      "summary": "1관 · 잔여 281/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=030154&playSDT=2026-12-27&screenId=01&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4603,7 +5209,7 @@
         "110분",
         "15세"
       ],
-      "summary": "2관 · 잔여 71/72석",
+      "summary": "2관 · 잔여 70/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=029599&playSDT=2026-12-27&screenId=02&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4719,6 +5325,54 @@
       "posterUrl": ""
     },
     {
+      "id": "live-filmforum-20261227-PT20261227000714",
+      "date": "2026-12-27",
+      "time": "14:00",
+      "timeSort": "14:00",
+      "title": "러브 액츄얼리(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "130분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122187&playDt=20261227&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261227-PT20261227000711",
+      "date": "2026-12-27",
+      "time": "14:00",
+      "timeSort": "14:00",
+      "title": "크리스마스에 기적을 만날 확률(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "91분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122117&playDt=20261227&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-27-029805-02-3",
       "date": "2026-12-27",
       "time": "14:15",
@@ -4733,7 +5387,7 @@
         "116분",
         "15세"
       ],
-      "summary": "2관 · 잔여 28/72석",
+      "summary": "2관 · 잔여 26/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=029805&playSDT=2026-12-27&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4755,7 +5409,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 272/293석",
+      "summary": "1관 · 잔여 270/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=030154&playSDT=2026-12-27&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -4778,7 +5432,7 @@
         "119분",
         "기획전"
       ],
-      "summary": "1관 · 잔여 115/152석",
+      "summary": "1관 · 잔여 114/152석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122178&playDt=20261227&tsId=TS0039&pno=3",
       "detailUrl": "https://kucinema.net/reservation/",
       "bookingType": "booking",
@@ -4827,6 +5481,30 @@
       "posterUrl": ""
     },
     {
+      "id": "live-filmforum-20261227-PT20261227000710",
+      "date": "2026-12-27",
+      "time": "15:40",
+      "timeSort": "15:40",
+      "title": "와일드 호스 나인(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "116분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121961&playDt=20261227&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-indiespace-20261227-a2ee2843bb",
       "date": "2026-12-27",
       "time": "16:05",
@@ -4861,12 +5539,36 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 198/293석",
+      "summary": "1관 · 잔여 197/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=030292&playSDT=2026-12-27&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/12/A755CC5B-CDFB-49C9-9DA7-D1CA3298209D.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261227-PT20261227000712",
+      "date": "2026-12-27",
+      "time": "16:20",
+      "timeSort": "16:20",
+      "title": "유 캔 씨 에브리씽(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "174분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261227&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-cinecube-2026-12-27-030086-02-4",
@@ -4908,6 +5610,30 @@
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "movieland-cafe24-options",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261227-PT20261227000715",
+      "date": "2026-12-27",
+      "time": "17:50",
+      "timeSort": "17:50",
+      "title": "바튼 아카데미(기획전)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "133분",
+        "기획전"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122189&playDt=20261227&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -4995,12 +5721,36 @@
         "129분",
         "12세"
       ],
-      "summary": "1관 · 잔여 262/293석",
+      "summary": "1관 · 잔여 259/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=019280&playSDT=2026-12-27&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/11/3F706221-7D6D-4FB5-A1FD-4513E3E58C6F.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261227-PT20261227000716",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "timeSort": "19:30",
+      "title": "그린 북(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "130분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122195&playDt=20261227&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kucine-20261227-PT20261227000657",
@@ -5084,12 +5834,36 @@
         "117분",
         "2D"
       ],
-      "summary": "1관 · 잔여 67/76석",
+      "summary": "1관 · 잔여 66/76석",
       "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000120533&playDt=20261227&tsId=TS0044&pno=3",
       "detailUrl": "https://www.sangsangmadang.com/movie/list",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "sangsangmadang-cinema",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261227-PT20261227000713",
+      "date": "2026-12-27",
+      "time": "20:10",
+      "timeSort": "20:10",
+      "title": "내 인생을 망친 제인 오스틴(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "98분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122132&playDt=20261227&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
       "posterUrl": ""
     },
     {
@@ -5149,12 +5923,60 @@
         "105분",
         "15세"
       ],
-      "summary": "2관 · 잔여 70/72석",
+      "summary": "2관 · 잔여 69/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=028448&playSDT=2026-12-28&screenId=02&showSeq=1",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261211_4fc6ceb2.jpg"
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000396",
+      "date": "2026-12-28",
+      "time": "10:10",
+      "timeSort": "10:10",
+      "title": "행잉록에서의 소풍: 디렉터스 컷(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "107분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122119&playDt=20261228&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000394",
+      "date": "2026-12-28",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "왼손 피아니스트(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "전체관람가",
+        "112분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122032&playDt=20261228&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261228-98342fb2dc",
@@ -5213,12 +6035,60 @@
         "100분",
         "ALL세"
       ],
-      "summary": "2관 · 잔여 69/72석",
+      "summary": "2관 · 잔여 68/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=026930&playSDT=2026-12-28&screenId=02&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261023_a03b7c94.jpg"
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000395",
+      "date": "2026-12-28",
+      "time": "12:10",
+      "timeSort": "12:10",
+      "title": "패러렐 테일즈: 데칼로그(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "140분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122073&playDt=20261228&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000399",
+      "date": "2026-12-28",
+      "time": "12:30",
+      "timeSort": "12:30",
+      "title": "미망교실(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "102분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122154&playDt=20261228&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261228-fe23105d71",
@@ -5255,12 +6125,60 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 281/293석",
+      "summary": "1관 · 잔여 279/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030292&playSDT=2026-12-28&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/12/A755CC5B-CDFB-49C9-9DA7-D1CA3298209D.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000398",
+      "date": "2026-12-28",
+      "time": "14:20",
+      "timeSort": "14:20",
+      "title": "지우러 가는 길(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "105분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122152&playDt=20261228&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000392",
+      "date": "2026-12-28",
+      "time": "14:40",
+      "timeSort": "14:40",
+      "title": "해피 아워(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "328분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121615&playDt=20261228&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261228-f9a35a1ecb",
@@ -5297,12 +6215,36 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 290/293석",
+      "summary": "1관 · 잔여 288/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030154&playSDT=2026-12-28&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000393",
+      "date": "2026-12-28",
+      "time": "16:20",
+      "timeSort": "16:20",
+      "title": "호루몽(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "100분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121940&playDt=20261228&tsId=TS0056&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261228-f6f4712f1d",
@@ -5325,6 +6267,30 @@
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FxM4S4%2FdJMcacMv4CU%2FAAAAAAAAAAAAAAAAAAAAAGnI3xlBk-Cr4qs1cmXS1ZgkDRuIh0ZJoSp2Kl9JDaWK%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DqOE95IIAo%252F2SHiyYC1USFmfaxrw%253D"
     },
     {
+      "id": "live-filmforum-20261228-PT20261228000400",
+      "date": "2026-12-28",
+      "time": "18:10",
+      "timeSort": "18:10",
+      "title": "미망교실(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "102분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122154&playDt=20261228&tsId=TS0056&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-28-030291-02-5",
       "date": "2026-12-28",
       "time": "18:45",
@@ -5339,7 +6305,7 @@
         "61분",
         "15세"
       ],
-      "summary": "2관 · 잔여 69/72석",
+      "summary": "2관 · 잔여 68/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030291&playSDT=2026-12-28&screenId=02&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -5393,6 +6359,54 @@
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261211_4fc6ceb2.jpg"
     },
     {
+      "id": "live-filmforum-20261228-PT20261228000397",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "timeSort": "20:00",
+      "title": "밤을 기다리는 사람들(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "60분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122143&playDt=20261228&tsId=TS0056&pno=6",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261228-PT20261228000401",
+      "date": "2026-12-28",
+      "time": "20:20",
+      "timeSort": "20:20",
+      "title": "파더랜드(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "82분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122156&playDt=20261228&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-28-030154-01-6",
       "date": "2026-12-28",
       "time": "20:45",
@@ -5437,6 +6451,30 @@
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
     },
     {
+      "id": "live-filmforum-20261229-PT20261229000390",
+      "date": "2026-12-29",
+      "time": "10:10",
+      "timeSort": "10:10",
+      "title": "유 캔 씨 에브리씽(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "174분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261229&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-29-028448-02-1",
       "date": "2026-12-29",
       "time": "10:20",
@@ -5457,6 +6495,30 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261211_4fc6ceb2.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000386",
+      "date": "2026-12-29",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "왼손 피아니스트(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "전체관람가",
+        "112분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122032&playDt=20261229&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261229-d0ec40c6a5",
@@ -5493,7 +6555,7 @@
         "129분",
         "12세"
       ],
-      "summary": "1관 · 잔여 279/293석",
+      "summary": "1관 · 잔여 276/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-29&movieCd=019280&playSDT=2026-12-29&screenId=01&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -5543,6 +6605,54 @@
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fcs7t97%2FdJMcag8tFgl%2FAAAAAAAAAAAAAAAAAAAAACaU6KWHGeEHTQb9aOfT9G0fCEwE_RkDYwtt3gjzI7o3%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dhgk%252F%252BFRVNAKa%252BmxFJQpDTV3F4I0%253D"
     },
     {
+      "id": "live-filmforum-20261229-PT20261229000391",
+      "date": "2026-12-29",
+      "time": "12:30",
+      "timeSort": "12:30",
+      "title": "지우러 가는 길(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "105분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122152&playDt=20261229&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000395",
+      "date": "2026-12-29",
+      "time": "13:20",
+      "timeSort": "13:20",
+      "title": "드라이브 마이 카(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "179분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122229&playDt=20261229&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-29-030154-01-3",
       "date": "2026-12-29",
       "time": "14:05",
@@ -5557,12 +6667,36 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 288/293석",
+      "summary": "1관 · 잔여 283/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-29&movieCd=030154&playSDT=2026-12-29&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000392",
+      "date": "2026-12-29",
+      "time": "14:30",
+      "timeSort": "14:30",
+      "title": "미망교실(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "102분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122154&playDt=20261229&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-cinecube-2026-12-29-030086-02-3",
@@ -5579,7 +6713,7 @@
         "97분",
         "15세"
       ],
-      "summary": "2관 · 잔여 66/72석",
+      "summary": "2관 · 잔여 65/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-29&movieCd=030086&playSDT=2026-12-29&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -5632,6 +6766,30 @@
       "reservationId": "19454"
     },
     {
+      "id": "live-filmforum-20261229-PT20261229000388",
+      "date": "2026-12-29",
+      "time": "16:20",
+      "timeSort": "16:20",
+      "title": "고래의 바다(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "전체관람가",
+        "91분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122079&playDt=20261229&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-29-030018-02-4",
       "date": "2026-12-29",
       "time": "16:25",
@@ -5652,6 +6810,30 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/10/7D908061-2EC1-4073-B836-EE94CC05977A.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000394",
+      "date": "2026-12-29",
+      "time": "16:30",
+      "timeSort": "16:30",
+      "title": "악은 존재하지 않는다(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "106분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122198&playDt=20261229&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sac-2026-12-29-150237d9a7",
@@ -5694,6 +6876,30 @@
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbiVAPx%2FdJMcafoIyUz%2FAAAAAAAAAAAAAAAAAAAAAEiv_xUuPwwzvbgpaXugCb7dt3Lrwpp3P6ckeENDWJPS%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DIdShjiMxdD3Ft%252FMrlwWOKCUIiOY%253D"
     },
     {
+      "id": "live-filmforum-20261229-PT20261229000387",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "timeSort": "18:00",
+      "title": "공무도하(公無渡河)(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "103분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122048&playDt=20261229&tsId=TS0057&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-29-030154-02-5",
       "date": "2026-12-29",
       "time": "18:30",
@@ -5714,6 +6920,30 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000389",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "timeSort": "18:30",
+      "title": "존 오브 인터레스트(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "104분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122097&playDt=20261229&tsId=TS0056&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261229-29a3a89fd4",
@@ -5793,12 +7023,36 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 283/293석",
+      "summary": "1관 · 잔여 281/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-29&movieCd=030292&playSDT=2026-12-29&screenId=01&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/12/A755CC5B-CDFB-49C9-9DA7-D1CA3298209D.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000385",
+      "date": "2026-12-29",
+      "time": "19:50",
+      "timeSort": "19:50",
+      "title": "호루몽(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "100분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000121940&playDt=20261229&tsId=TS0057&pno=6",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sangsangmadang-20261229-PT20261229000348",
@@ -5839,12 +7093,36 @@
         "116분",
         "15세"
       ],
-      "summary": "2관 · 잔여 64/72석",
+      "summary": "2관 · 잔여 63/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-29&movieCd=029805&playSDT=2026-12-29&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/10/7D0AC789-578B-4473-BF5C-3331F3842479.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261229-PT20261229000393",
+      "date": "2026-12-29",
+      "time": "20:20",
+      "timeSort": "20:20",
+      "title": "파더랜드(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "82분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122156&playDt=20261229&tsId=TS0056&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-cinecube-2026-12-30-030157-02-1",
@@ -5889,6 +7167,54 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000165",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "그린 북(기획전)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "기획전",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "130분",
+        "기획전"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122195&playDt=20261230&tsId=TS0056&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000159",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "timeSort": "10:30",
+      "title": "왼손 피아니스트(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "전체관람가",
+        "112분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122032&playDt=20261230&tsId=TS0057&pno=1",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261230-1cbbdb4965",
@@ -5947,12 +7273,36 @@
         "97분",
         "15세"
       ],
-      "summary": "2관 · 잔여 71/72석",
+      "summary": "2관 · 잔여 69/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030086&playSDT=2026-12-30&screenId=02&showSeq=2",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://img.dtryx.com/poster/2026/10/F4ED5DDD-9BAD-4D02-B1FA-11800368B476.small.jpg"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000161",
+      "date": "2026-12-30",
+      "time": "12:40",
+      "timeSort": "12:40",
+      "title": "밤을 기다리는 사람들(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "60분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122143&playDt=20261230&tsId=TS0057&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-cinecube-2026-12-30-019252-01-3",
@@ -5969,12 +7319,36 @@
         "92분",
         "12세"
       ],
-      "summary": "1관 · 잔여 269/293석",
+      "summary": "1관 · 잔여 267/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=019252&playSDT=2026-12-30&screenId=01&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261209_b0212dec.jpg"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000160",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "timeSort": "13:00",
+      "title": "블루 자이언트(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "119분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122141&playDt=20261230&tsId=TS0056&pno=2",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-indiespace-20261230-2aa6e46c1b",
@@ -6011,12 +7385,36 @@
         "82분",
         "15세"
       ],
-      "summary": "2관 · 잔여 65/72석",
+      "summary": "2관 · 잔여 62/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030154&playSDT=2026-12-30&screenId=02&showSeq=3",
       "bookingType": "booking",
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000162",
+      "date": "2026-12-30",
+      "time": "13:50",
+      "timeSort": "13:50",
+      "title": "지우러 가는 길(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "105분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122152&playDt=20261230&tsId=TS0057&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-sac-2026-12-30-8f8d782858",
@@ -6053,7 +7451,7 @@
         "82분",
         "15세"
       ],
-      "summary": "1관 · 잔여 286/293석",
+      "summary": "1관 · 잔여 285/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030154&playSDT=2026-12-30&screenId=01&showSeq=4",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -6083,6 +7481,30 @@
       "posterUrl": "https://img.dtryx.com/poster/2026/12/B674711F-6B4F-4C2E-B042-DBCD53A0AB7B.small.jpg"
     },
     {
+      "id": "live-filmforum-20261230-PT20261230000164",
+      "date": "2026-12-30",
+      "time": "15:10",
+      "timeSort": "15:10",
+      "title": "파더랜드(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "82분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122156&playDt=20261230&tsId=TS0056&pno=3",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-indiespace-20261230-a89801bd60",
       "date": "2026-12-30",
       "time": "15:10",
@@ -6101,6 +7523,30 @@
       "detailUrl": "https://indiespace.kr/491733",
       "sourceId": "indiespace-official-posts",
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCOyfC%2FdJMcailrsIg%2FAAAAAAAAAAAAAAAAAAAAAAAIOzvxebRa2husZjScnCIJyK4OttXsG95hBADygBIz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DhCq1LalvuF5nOKCSFV57rsO1oNM%253D"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000163",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "timeSort": "16:00",
+      "title": "미망교실(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "102분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122154&playDt=20261230&tsId=TS0057&pno=4",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-kofa-2026-12-30-064475be40",
@@ -6140,7 +7586,7 @@
         "174분",
         "15세"
       ],
-      "summary": "1관 · 잔여 280/293석",
+      "summary": "1관 · 잔여 279/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030292&playSDT=2026-12-30&screenId=01&showSeq=5",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -6210,6 +7656,54 @@
       "posterUrl": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FFEwl4%2FdJMcagO3UBl%2FAAAAAAAAAAAAAAAAAAAAACmzG9JkuoWkQVIVdp8hy-pEcYF_PFLSWhI7yu04kZjL%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dce7vmKOUYe2n6EmOCEYVLA756Co%253D"
     },
     {
+      "id": "live-filmforum-20261230-PT20261230000168",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "timeSort": "18:00",
+      "title": "그래도, 사랑해.(2D)",
+      "venueId": "filmforum",
+      "screen": "2관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "전체관람가",
+        "94분",
+        "2D"
+      ],
+      "summary": "2관 · 잔여 52/52석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122231&playDt=20261230&tsId=TS0057&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000169",
+      "date": "2026-12-30",
+      "time": "18:20",
+      "timeSort": "18:20",
+      "title": "랜드 앤 프리덤(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "15세이상관람가",
+        "109분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122233&playDt=20261230&tsId=TS0056&pno=5",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
+    },
+    {
       "id": "live-cinecube-2026-12-30-030154-02-6",
       "date": "2026-12-30",
       "time": "18:45",
@@ -6224,7 +7718,7 @@
         "82분",
         "15세"
       ],
-      "summary": "2관 · 잔여 65/72석",
+      "summary": "2관 · 잔여 61/72석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030154&playSDT=2026-12-30&screenId=02&showSeq=6",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -6311,7 +7805,7 @@
         "109분",
         "15세"
       ],
-      "summary": "1관 · 잔여 103/293석",
+      "summary": "1관 · 잔여 101/293석",
       "bookingUrl": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-30&movieCd=030270&playSDT=2026-12-30&screenId=01&showSeq=7",
       "bookingType": "booking",
       "actionLabel": "예매",
@@ -6359,6 +7853,30 @@
       "actionLabel": "예매",
       "sourceId": "cinecube-time-order",
       "posterUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261212_de53d6ee.jpg"
+    },
+    {
+      "id": "live-filmforum-20261230-PT20261230000167",
+      "date": "2026-12-30",
+      "time": "20:20",
+      "timeSort": "20:20",
+      "title": "천사의 알(2D)",
+      "venueId": "filmforum",
+      "screen": "1관",
+      "program": "2D",
+      "kind": "program",
+      "status": "confirmed",
+      "tags": [
+        "12세이상관람가",
+        "71분",
+        "2D"
+      ],
+      "summary": "1관 · 잔여 85/90석",
+      "bookingUrl": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122216&playDt=20261230&tsId=TS0056&pno=6",
+      "detailUrl": "http://www.filmforum.kr/movie/ticketing.asp",
+      "bookingType": "booking",
+      "actionLabel": "예매",
+      "sourceId": "filmforum-moviee-showtimes",
+      "posterUrl": ""
     },
     {
       "id": "live-movieland-20261231-316-1300",
@@ -10112,7 +11630,7 @@
       "venueId": "kofa",
       "url": "https://www.koreafilm.or.kr/cinematheque/screenings",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10133,7 +11651,7 @@
       "venueId": "sac",
       "url": "https://www.cinematheque.seoul.kr/bbs/board.php?sfl=wr_30&bo_table=program&stx=1",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10158,7 +11676,7 @@
       "venueId": "laika",
       "url": "https://laikacinema.com/program/",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10179,12 +11697,12 @@
       "venueId": "indiespace",
       "url": "https://indiespace.kr/",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
-      "lastOk": true,
-      "lastStatus": 200,
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
+      "lastOk": false,
+      "lastStatus": 0,
       "lastError": "",
       "liveSessionCount": 0,
-      "lastWarning": "",
+      "lastWarning": "source snapshot unavailable: fetch failed for https://indiespace.kr/: TypeError - fetch failed - UND_ERR_CONNECT_TIMEOUT - Connect Timeout Error (attempted address: indiespace.kr:443, timeout: 10000ms)",
       "preservedExisting": false,
       "lastFallbackUsed": false,
       "lastFallbackReason": "",
@@ -10200,7 +11718,7 @@
       "venueId": "cinecube",
       "url": "https://www.cinecube.co.kr/event",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10221,7 +11739,7 @@
       "venueId": "momo",
       "url": "https://www.arthousemomo.co.kr/pages/board.php?bo_table=special_program",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": false,
       "lastStatus": 0,
       "lastError": "",
@@ -10242,11 +11760,11 @@
       "venueId": "cinecube",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table",
       "parserStatus": "live-api",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
-      "liveSessionCount": 100,
+      "liveSessionCount": 98,
       "lastSeatCheckedAt": "2026-07-31T10:40:10.953Z",
       "lastSeatOk": true,
       "lastSeatError": "",
@@ -10316,7 +11834,7 @@
       "venueId": "sac",
       "url": "https://www.cinematheque.seoul.kr/bbs/content.php?co_id=timetable",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10336,11 +11854,11 @@
       "venueId": "kofa",
       "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
-      "liveSessionCount": 69,
+      "liveSessionCount": 68,
       "lastWarning": "",
       "preservedExisting": false,
       "lastFallbackUsed": false,
@@ -10356,7 +11874,7 @@
       "venueId": "filmforum",
       "url": "http://www.filmforum.kr/movie/schedule/list.asp",
       "parserStatus": "manual-image-heavy",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10426,11 +11944,11 @@
       "venueId": "sangsangmadang",
       "url": "https://www.sangsangmadang.com/movie/list",
       "parserStatus": "live-api",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
-      "liveSessionCount": 30,
+      "liveSessionCount": 29,
       "lastSeatCheckedAt": "2026-07-31T10:40:10.953Z",
       "lastSeatOk": true,
       "lastSeatError": "",
@@ -10475,11 +11993,11 @@
       "venueId": "kucine",
       "url": "https://kucinema.net/reservation/",
       "parserStatus": "live-api",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
-      "liveSessionCount": 32,
+      "liveSessionCount": 30,
       "lastSeatCheckedAt": "2026-07-31T10:40:10.953Z",
       "lastSeatOk": true,
       "lastSeatError": "",
@@ -10499,11 +12017,11 @@
       "venueId": "filmforum",
       "url": "http://www.filmforum.kr/movie/ticketing.asp",
       "parserStatus": "live-api",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
-      "liveSessionCount": 19,
+      "liveSessionCount": 81,
       "lastSeatCheckedAt": "2026-07-31T10:40:10.953Z",
       "lastSeatOk": true,
       "lastSeatError": "",
@@ -10513,7 +12031,7 @@
       "lastFallbackUsed": false,
       "lastFallbackReason": "",
       "lastFallbackSessionCount": 0,
-      "liveDateCount": 2,
+      "liveDateCount": 9,
       "upstreamDateCount": null,
       "upstreamActiveDateCount": null
     },
@@ -10548,13 +12066,13 @@
       "venueId": "indiespace",
       "url": "https://indiespace.kr/",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
-      "lastStatus": 200,
+      "lastStatus": 206,
       "lastError": "",
-      "liveSessionCount": 38,
-      "lastWarning": "",
-      "preservedExisting": false,
+      "liveSessionCount": 36,
+      "lastWarning": "fetch failed for https://indiespace.kr/: TypeError - fetch failed - UND_ERR_CONNECT_TIMEOUT - Connect Timeout Error (attempted address: indiespace.kr:443, timeout: 10000ms); no fallback configured; kept 36 existing sessions across 9 date(s)",
+      "preservedExisting": true,
       "lastFallbackUsed": false,
       "lastFallbackReason": "",
       "lastFallbackSessionCount": 0,
@@ -10568,7 +12086,7 @@
       "venueId": "movieland",
       "url": "https://movieland.co/category/now-showing/24/",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10617,7 +12135,7 @@
       "venueId": "emu",
       "url": "http://www.emuartspace.com/bbs/m/all_data_list.php?type=mcb&ep=ep205032292582d223ceaa81&gp=all&menu=hm18722239235a0ea04f620a1",
       "parserStatus": "live-html",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10638,7 +12156,7 @@
       "url": "https://cine.arirang.go.kr:8443/arirang/event/plan.do",
       "parserStatus": "live-html",
       "programParser": "arirang",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": null,
       "lastStatus": null,
       "lastError": "",
@@ -10662,7 +12180,7 @@
       "url": "http://www.filmforum.kr/community/news/list.asp",
       "parserStatus": "watch-html",
       "programParser": "strict-event",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10683,7 +12201,7 @@
       "url": "https://kucinema.net/make/",
       "parserStatus": "watch-html",
       "programParser": "strict-event",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10704,7 +12222,7 @@
       "url": "https://litt.ly/artnine",
       "parserStatus": "watch-html",
       "programParser": "strict-event",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10725,7 +12243,7 @@
       "url": "https://movieland.co/",
       "parserStatus": "watch-html",
       "programParser": "strict-event",
-      "lastCheckedAt": "2026-12-22T03:17:57.646Z",
+      "lastCheckedAt": "2026-12-22T06:11:28.275Z",
       "lastOk": true,
       "lastStatus": 200,
       "lastError": "",
@@ -10741,7 +12259,7 @@
     }
   ],
   "coverageScope": {
-    "reviewedAt": "2026-12-22T03:17:57.646Z",
+    "reviewedAt": "2026-12-22T06:11:28.275Z",
     "policy": "정기 상영시간표를 공개하는 서울 독립·예술 단관/시네마테크를 우선 반영합니다.",
     "includedVenueIds": [
       "kofa",
