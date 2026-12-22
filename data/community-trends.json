@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-22T21:21:56.825Z",
+  "generatedAt": "2026-12-22T23:01:14.066Z",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-23",
   "windowStart": "2026-12-21",
@@ -183,12 +183,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261223&tsId=TS0056&pno=1",
-      "score": 99.3,
-      "signal": 3.1,
-      "positiveSignal": 3.1,
-      "mentionCount": 8.3,
-      "rawPositiveSignal": 6,
-      "rawMentionCount": 13.073602462471115,
+      "score": 133.3,
+      "signal": 9.1,
+      "positiveSignal": 9.1,
+      "mentionCount": 9.3,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 14.073602462471115,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -452,7 +452,7 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 28,
+    "fetchedPostCount": 34,
     "listedPostCount": 292,
     "detailedPostCount": 0,
     "commentFetchCount": 0,
@@ -582,6 +582,7 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892426&page=1 403",
       "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892422&page=1 403"
     ]
   }
