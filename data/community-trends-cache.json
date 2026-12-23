@@ -2,300 +2,25 @@
   "version": 3,
   "galleryId": "nouvellevague",
   "rollingDays": 3,
-  "windowStart": "2026-12-21",
-  "windowEnd": "2026-12-23",
+  "windowStart": "2026-12-22",
+  "windowEnd": "2026-12-24",
   "scoreModel": {
     "windowDays": 3,
     "recencyDecay": 0.72
   },
   "scanCoverage": {
     "dates": [
-      "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "lastMode": "daily",
-    "lastWindowStart": "2026-12-23",
-    "lastWindowEnd": "2026-12-23",
+    "lastWindowStart": "2026-12-24",
+    "lastWindowEnd": "2026-12-24",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-23T13:38:44.917Z",
+  "updatedAt": "2026-12-23T15:25:29.921Z",
   "days": {
-    "2026-12-21": {
-      "유캔씨에브리씽": {
-        "title": "유 캔 씨 에브리씽(2D)",
-        "positiveSignal": 6,
-        "mentionCount": 5.584962500721156,
-        "evidence": [
-          {
-            "title": "유캔씨 보러 멀리 나가야 하냐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892202&page=1",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "유캔씨 에브리씽 봤는데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892093&page=3",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "스포) 유캔씨에브리씽 후기<스포주의>",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892062&page=3",
-            "date": "2026-12-21",
-            "positive": 6,
-            "rawPositive": 6,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "추천",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "괜찮",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 5,
-            "commentPositive": 6,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "레이건": {
-        "title": "레이 건(2D)",
-        "positiveSignal": 6,
-        "mentionCount": 2.5,
-        "evidence": [
-          {
-            "title": "넷플 <레이 건> 핵꿀잼작임?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892128&page=2",
-            "date": "2026-12-21",
-            "positive": 6,
-            "rawPositive": 6,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "수작",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "볼만",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": true,
-            "commentCount": 7,
-            "commentPositive": 6,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "파더랜드": {
-        "title": "파더랜드",
-        "positiveSignal": 30,
-        "mentionCount": 6.292481250360578,
-        "evidence": [
-          {
-            "title": "파더랜드 순수 재미 고트던데",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892118&page=2",
-            "date": "2026-12-21",
-            "positive": 20,
-            "rawPositive": 20,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "걸작",
-                "count": 1,
-                "weight": 6,
-                "score": 6,
-                "label": "strong"
-              },
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "재밌",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "존잼",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              },
-              {
-                "term": "좋더라",
-                "count": 1,
-                "weight": 2,
-                "score": 2,
-                "label": "soft"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 14,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 이거 완전 예술영화에요?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892112&page=2",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 12,
-            "commentPositive": 0,
-            "commentNegative": 0
-          },
-          {
-            "title": "파더랜드 진짜 걸작 같지 않냐",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892108&page=2",
-            "date": "2026-12-21",
-            "positive": 10,
-            "rawPositive": 10,
-            "negative": 0,
-            "positiveHits": [
-              {
-                "term": "걸작",
-                "count": 1,
-                "weight": 6,
-                "score": 6,
-                "label": "strong"
-              },
-              {
-                "term": "여운",
-                "count": 1,
-                "weight": 4,
-                "score": 4,
-                "label": "clear"
-              }
-            ],
-            "negativeHits": [],
-            "questionLike": false,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "돼지와군함": {
-        "title": "돼지와 군함",
-        "positiveSignal": 0,
-        "mentionCount": 1.792481250360578,
-        "evidence": [
-          {
-            "title": "인간증발이랑 돼지와 군함",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892117&page=2",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 2,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "지우러가는길": {
-        "title": "지우러 가는 길",
-        "positiveSignal": 0,
-        "mentionCount": 2.292481250360578,
-        "evidence": [
-          {
-            "title": "그래도 사랑해, 지우러 가는 길 본 사람?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892060&page=3",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 3,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      },
-      "그래도사랑해": {
-        "title": "그래도, 사랑해.",
-        "positiveSignal": 0,
-        "mentionCount": 2.292481250360578,
-        "evidence": [
-          {
-            "title": "그래도 사랑해, 지우러 가는 길 본 사람?",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892060&page=3",
-            "date": "2026-12-21",
-            "positive": 0,
-            "rawPositive": 0,
-            "negative": 0,
-            "positiveHits": [],
-            "negativeHits": [],
-            "questionLike": true,
-            "reviewQuestion": false,
-            "commentCount": 1,
-            "commentPositive": 0,
-            "commentNegative": 0
-          }
-        ]
-      }
-    },
     "2026-12-22": {
       "파더랜드": {
         "title": "파더랜드",
@@ -923,6 +648,30 @@
             "questionLike": false,
             "reviewQuestion": false,
             "commentCount": 1,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      }
+    },
+    "2026-12-24": {
+      "유캔씨에브리씽": {
+        "title": "유 캔 씨 에브리씽",
+        "positiveSignal": 0,
+        "mentionCount": 1,
+        "evidence": [
+          {
+            "title": "유캔씨 보고나니까 다큐가 미래같다",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892953&page=1",
+            "date": "2026-12-24",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
             "commentPositive": 0,
             "commentNegative": 0
           }
