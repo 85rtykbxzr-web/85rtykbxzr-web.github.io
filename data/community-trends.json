@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-23T12:17:30.797Z",
+  "generatedAt": "2026-12-23T13:38:48.031Z",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-23",
   "windowStart": "2026-12-21",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122156&playDt=20261224&tsId=TS0056&pno=1",
-      "score": 247.3,
-      "signal": 22.7,
-      "positiveSignal": 22.7,
-      "mentionCount": 15.2,
-      "rawPositiveSignal": 40,
-      "rawMentionCount": 21.330889048885993,
+      "score": 333.3,
+      "signal": 26.7,
+      "positiveSignal": 26.7,
+      "mentionCount": 22.2,
+      "rawPositiveSignal": 44,
+      "rawMentionCount": 28.33088904888599,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -177,18 +177,146 @@
     },
     {
       "rank": 2,
+      "title": "돼지와 군함",
+      "posterUrl": "/assets/recommendation-posters/26cd853070e07ee8.webp",
+      "localPosterUrl": "/assets/recommendation-posters/26cd853070e07ee8.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.tinyticket.net/event/EVOFwUNPIp2C",
+      "score": 137.7,
+      "signal": 20,
+      "positiveSignal": 20,
+      "mentionCount": 5.7,
+      "rawPositiveSignal": 20,
+      "rawMentionCount": 6.584962500721156,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "sac"
+      ],
+      "venueNames": [
+        "서울아트시네마"
+      ],
+      "nextDate": "2027-01-02",
+      "nextTime": "16:30",
+      "evidence": [
+        {
+          "title": "인간증발이랑 돼지와 군함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892117&page=2",
+          "date": "2026-12-21",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "돼지와 군함 핵꿀잼 걸작 ㅇㅈ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892900&page=1",
+          "date": "2026-12-23",
+          "positive": 10,
+          "rawPositive": 10,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "걸작",
+              "count": 1,
+              "weight": 6,
+              "score": 6,
+              "label": "strong"
+            },
+            {
+              "term": "꿀잼",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "서아시 돼지와군함 영화 개좋네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892880&page=1",
+          "date": "2026-12-23",
+          "positive": 10,
+          "rawPositive": 10,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "개좋",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "잘만들",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "좋네",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 4,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "오늘 서아시 돼지와 군함 보는 누붕이들?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892642&page=6",
+          "date": "2026-12-23",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 2,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/9WfCDU8hF3zgFGf9IXdyL0j7Rot.jpg"
+    },
+    {
+      "rank": 3,
       "title": "유 캔 씨 에브리씽",
       "posterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030292&playSDT=2026-12-24&screenId=01&showSeq=4",
-      "score": 127.2,
+      "score": 129.3,
       "signal": 3.1,
       "positiveSignal": 3.1,
-      "mentionCount": 11.1,
+      "mentionCount": 11.3,
       "rawPositiveSignal": 6,
-      "rawMentionCount": 15.866083712831692,
+      "rawMentionCount": 16.073602462471115,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -300,77 +428,6 @@
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
     },
     {
-      "rank": 3,
-      "title": "베를린 천사의 시",
-      "posterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
-      "localPosterUrl": "/assets/recommendation-posters/0fc8f4fe4d546980.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122111&playDt=20261224&tsId=TS0044&pno=2",
-      "score": 51.5,
-      "signal": 8.6,
-      "positiveSignal": 8.6,
-      "mentionCount": 1.3,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 1.792481250360578,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "sangsangmadang",
-        "kucine",
-        "filmforum",
-        "cinecube"
-      ],
-      "venueNames": [
-        "KT&G 상상마당 시네마",
-        "KU시네마테크",
-        "필름포럼",
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2026-12-24",
-      "nextTime": "11:45",
-      "evidence": [
-        {
-          "title": "베천시로 빔 벤더스 첨봤는데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892251&page=3",
-          "date": "2026-12-22",
-          "positive": 12,
-          "rawPositive": 12,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "꿀잼",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "추천",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "추천",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 8,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/aQspyMnGU9ZCaC0I3SaWXmrSkpK.jpg"
-    },
-    {
       "rank": 4,
       "title": "지우러 가는 길",
       "posterUrl": "/assets/recommendation-posters/592531363d04074c.webp",
@@ -378,12 +435,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=028448&playSDT=2026-12-24&screenId=02&showSeq=1",
-      "score": 50.9,
+      "score": 55.9,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 4.7,
+      "mentionCount": 5.2,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 5.792481250360578,
+      "rawMentionCount": 6.292481250360578,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -418,7 +475,7 @@
         },
         {
           "title": "지우러가는길 후기",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892856&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892856&page=2",
           "date": "2026-12-23",
           "positive": 0,
           "rawPositive": 0,
@@ -427,14 +484,14 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 0,
+          "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
         },
         {
           "title": "노스포) 지우러 가는 길, 역쉬 kafa",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892689&page=4",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892689&page=5",
           "date": "2026-12-23",
           "positive": 0,
           "rawPositive": 0,
@@ -443,7 +500,7 @@
           "negativeHits": [],
           "questionLike": false,
           "reviewQuestion": false,
-          "commentCount": 6,
+          "commentCount": 7,
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
@@ -458,13 +515,13 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 431,
-    "listedPostCount": 442,
-    "detailedPostCount": 8,
-    "commentFetchCount": 8,
-    "commentCount": 21,
+    "fetchedPostCount": 464,
+    "listedPostCount": 492,
+    "detailedPostCount": 13,
+    "commentFetchCount": 13,
+    "commentCount": 37,
     "commentFetchErrorCount": 0,
-    "scannedPageCount": 9,
+    "scannedPageCount": 10,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-12-22",
     "newestScannedDate": "2026-12-23",
@@ -588,8 +645,9 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892859&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892856&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892903&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892902&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892900&page=1 403"
     ]
   }
 }
