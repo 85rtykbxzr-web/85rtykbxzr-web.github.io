@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-24T10:12:08.343Z",
+  "generatedAt": "2026-12-24T12:20:19.485Z",
   "weekStart": "2026-12-22",
   "weekEnd": "2026-12-24",
   "windowStart": "2026-12-22",
@@ -18,7 +18,7 @@
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-24&movieCd=030154&playSDT=2026-12-24&screenId=01&showSeq=6",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=1",
       "score": 284.6,
       "signal": 12.1,
       "positiveSignal": 12.1,
@@ -38,8 +38,8 @@
         "KU시네마테크",
         "필름포럼"
       ],
-      "nextDate": "2026-12-24",
-      "nextTime": "20:20",
+      "nextDate": "2026-12-25",
+      "nextTime": "09:40",
       "evidence": [
         {
           "title": "파더랜드 드르렁이냐",
@@ -140,12 +140,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030292&playSDT=2026-12-25&screenId=01&showSeq=5",
-      "score": 186.9,
+      "score": 221.9,
       "signal": 2,
       "positiveSignal": 2,
-      "mentionCount": 17.5,
+      "mentionCount": 21,
       "rawPositiveSignal": 2,
-      "rawMentionCount": 21.942085259554215,
+      "rawMentionCount": 25.442085259554215,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -244,8 +244,8 @@
     {
       "rank": 3,
       "title": "돼지와 군함",
-      "posterUrl": "/assets/recommendation-posters/26cd853070e07ee8.webp",
-      "localPosterUrl": "/assets/recommendation-posters/26cd853070e07ee8.webp",
+      "posterUrl": "/assets/recommendation-posters/6b8c267bd97ce999.webp",
+      "localPosterUrl": "/assets/recommendation-posters/6b8c267bd97ce999.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.tinyticket.net/event/EVOFwUNPIp2C",
@@ -361,12 +361,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=019252&playSDT=2026-12-25&screenId=02&showSeq=3",
-      "score": 48,
-      "signal": 6,
-      "positiveSignal": 6,
-      "mentionCount": 2,
-      "rawPositiveSignal": 6,
-      "rawMentionCount": 2,
+      "score": 65.6,
+      "signal": 10,
+      "positiveSignal": 10,
+      "mentionCount": 2.2,
+      "rawPositiveSignal": 10,
+      "rawMentionCount": 2.160964047443681,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -385,10 +385,10 @@
       "evidence": [
         {
           "title": "쉘부르의 우산 어떰",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893079&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893079&page=2",
           "date": "2026-12-24",
-          "positive": 6,
-          "rawPositive": 6,
+          "positive": 10,
+          "rawPositive": 10,
           "negative": 0,
           "positiveHits": [
             {
@@ -397,6 +397,20 @@
               "weight": 4,
               "score": 4,
               "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋긴",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
             },
             {
               "term": "좋긴",
@@ -409,8 +423,8 @@
           "negativeHits": [],
           "questionLike": true,
           "reviewQuestion": true,
-          "commentCount": 2,
-          "commentPositive": 6,
+          "commentCount": 3,
+          "commentPositive": 10,
           "commentNegative": 0,
           "dayWeight": 1
         }
@@ -424,11 +438,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 138,
+    "fetchedPostCount": 174,
     "listedPostCount": 292,
-    "detailedPostCount": 13,
-    "commentFetchCount": 13,
-    "commentCount": 56,
+    "detailedPostCount": 19,
+    "commentFetchCount": 19,
+    "commentCount": 65,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -554,8 +568,8 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893111&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893110&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893140&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893136&page=1 403"
     ]
   }
 }
