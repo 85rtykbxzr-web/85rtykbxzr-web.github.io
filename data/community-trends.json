@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-25T12:22:36.137Z",
-  "weekStart": "2026-12-23",
-  "weekEnd": "2026-12-25",
-  "windowStart": "2026-12-23",
-  "windowEnd": "2026-12-25",
+  "generatedAt": "2026-12-25T15:14:17.705Z",
+  "weekStart": "2026-12-24",
+  "weekEnd": "2026-12-26",
+  "windowStart": "2026-12-24",
+  "windowEnd": "2026-12-26",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-26&movieCd=030154&playSDT=2026-12-26&screenId=01&showSeq=1",
-      "score": 302.1,
-      "signal": 19,
-      "positiveSignal": 19,
-      "mentionCount": 22.2,
-      "rawPositiveSignal": 22,
-      "rawMentionCount": 30.254887502163463,
+      "score": 171.3,
+      "signal": 12.2,
+      "positiveSignal": 12.2,
+      "mentionCount": 11.9,
+      "rawPositiveSignal": 18,
+      "rawMentionCount": 19.169925001442312,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -42,54 +42,6 @@
       "nextTime": "09:50",
       "evidence": [
         {
-          "title": "스포) 근데 파더랜드 엔딩 장소 어디임???",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892903&page=1",
-          "date": "2026-12-23",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 = 신비한tv 서프라이즈",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892902&page=1",
-          "date": "2026-12-23",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 엔딩 미친",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892888&page=1",
-          "date": "2026-12-23",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
           "title": "파더랜드 1월 넘어서도 틀죠...?",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893108&page=2",
           "date": "2026-12-24",
@@ -103,7 +55,7 @@
           "commentCount": 2,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "파더랜드는 역사적 맥락 알고 봐야 좋더라",
@@ -134,6 +86,62 @@
           "commentCount": 7,
           "commentPositive": 0,
           "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 좋긴 좋았는데...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893064&page=2",
+          "date": "2026-12-24",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 1,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드는 거품이고 노트르살뤼가 진짜 시네마다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893393&page=1",
+          "date": "2026-12-25",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "파더랜드 너무 좋네요",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893383&page=1",
+          "date": "2026-12-25",
+          "positive": 2,
+          "rawPositive": 2,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "좋네",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
           "dayWeight": 0.72
         }
       ],
@@ -147,12 +155,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20261226&tsId=TS0056&pno=1",
-      "score": 208.6,
-      "signal": 7.4,
-      "positiveSignal": 7.4,
-      "mentionCount": 17.5,
+      "score": 140,
+      "signal": 5.4,
+      "positiveSignal": 5.4,
+      "mentionCount": 11.5,
       "rawPositiveSignal": 8,
-      "rawMentionCount": 23.11440934524794,
+      "rawMentionCount": 20.11440934524794,
       "scheduleBackfill": false,
       "venueIds": [
         "filmforum",
@@ -165,38 +173,6 @@
       "nextDate": "2026-12-26",
       "nextTime": "10:30",
       "evidence": [
-        {
-          "title": "네이선 필더 유캔씨에서 연기안했다 오피셜",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892846&page=2",
-          "date": "2026-12-23",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "이동진이 올해의 외화로 혼란에 빠지는 영화 <유 캔 씨 에브리씽>",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1892426&page=9",
-          "date": "2026-12-23",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
         {
           "title": "유캔씨 호불호 떠나서 인정하는 부분",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893140&page=1",
@@ -211,7 +187,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "유캔씨랑 가능사는 완전 반대 작품 같네",
@@ -227,7 +203,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "유 캔 씨",
@@ -243,6 +219,38 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "유캔씨에브리씽 네이선 필더는 다 연기인거임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893272&page=3",
+          "date": "2026-12-25",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "유캔씨 보니까",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893262&page=3",
+          "date": "2026-12-25",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 4,
+          "commentPositive": 0,
+          "commentNegative": 0,
           "dayWeight": 0.72
         }
       ],
@@ -256,10 +264,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.koreafilm.or.kr/cinematheque/schedule",
-      "score": 81.5,
-      "signal": 14,
-      "positiveSignal": 14,
-      "mentionCount": 2.5,
+      "score": 58.8,
+      "signal": 10.1,
+      "positiveSignal": 10.1,
+      "mentionCount": 1.8,
       "rawPositiveSignal": 14,
       "rawMentionCount": 2.5,
       "scheduleBackfill": false,
@@ -315,7 +323,7 @@
           "commentCount": 10,
           "commentPositive": 10,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg"
@@ -328,10 +336,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122214&playDt=20261226&tsId=TS0039&pno=6",
-      "score": 73.4,
-      "signal": 7.2,
-      "positiveSignal": 7.2,
-      "mentionCount": 4.1,
+      "score": 53.9,
+      "signal": 5.2,
+      "positiveSignal": 5.2,
+      "mentionCount": 2.9,
       "rawPositiveSignal": 10,
       "rawMentionCount": 4.660964047443681,
       "scheduleBackfill": false,
@@ -393,7 +401,7 @@
           "commentCount": 3,
           "commentPositive": 10,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "쉘부르의 우산 이거 필관작임?",
@@ -409,7 +417,7 @@
           "commentCount": 7,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261209_b0212dec.jpg"
@@ -421,24 +429,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 176,
+    "fetchedPostCount": 4,
     "listedPostCount": 292,
-    "detailedPostCount": 18,
-    "commentFetchCount": 18,
-    "commentCount": 46,
+    "detailedPostCount": 0,
+    "commentFetchCount": 0,
+    "commentCount": 0,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-12-24",
-    "newestScannedDate": "2026-12-25",
+    "newestScannedDate": "2026-12-26",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-12-25",
-    "candidateWindowEnd": "2027-01-08",
-    "candidateCount": 98,
+    "candidateWindowStart": "2026-12-26",
+    "candidateWindowEnd": "2027-01-09",
+    "candidateCount": 100,
     "seedLookbackDays": 3,
-    "seedStart": "2026-12-23",
+    "seedStart": "2026-12-24",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-12-25",
+    "listWindowStart": "2026-12-26",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -446,7 +454,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-12-25"
+      "2026-12-26"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [
@@ -550,9 +558,6 @@
     ],
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
-    "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893394&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893393&page=1 403"
-    ]
+    "errors": []
   }
 }
