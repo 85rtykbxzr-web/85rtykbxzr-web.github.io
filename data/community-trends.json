@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-25T09:13:07.738Z",
+  "generatedAt": "2026-12-25T10:21:23.569Z",
   "weekStart": "2026-12-23",
   "weekEnd": "2026-12-25",
   "windowStart": "2026-12-23",
@@ -19,11 +19,11 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-25&movieCd=030154&playSDT=2026-12-25&screenId=01&showSeq=6",
-      "score": 232.2,
-      "signal": 11,
-      "positiveSignal": 11,
+      "score": 256.2,
+      "signal": 17,
+      "positiveSignal": 17,
       "mentionCount": 18.4,
-      "rawPositiveSignal": 14,
+      "rawPositiveSignal": 20,
       "rawMentionCount": 26.462406251802886,
       "scheduleBackfill": false,
       "venueIds": [
@@ -322,54 +322,65 @@
     },
     {
       "rank": 4,
-      "title": "풍류일대",
-      "posterUrl": "/assets/recommendation-posters/c29d364812c2b1b8.webp",
-      "localPosterUrl": "/assets/recommendation-posters/c29d364812c2b1b8.webp",
+      "title": "쉘부르의 우산(프리미어)",
+      "posterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
+      "localPosterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-31&movieCd=030415&playSDT=2026-12-31&screenId=02&showSeq=5",
-      "score": 67.7,
-      "signal": 2,
-      "positiveSignal": 2,
-      "mentionCount": 5.9,
-      "rawPositiveSignal": 2,
-      "rawMentionCount": 6.292481250360578,
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122214&playDt=20261226&tsId=TS0039&pno=6",
+      "score": 72.4,
+      "signal": 7.2,
+      "positiveSignal": 7.2,
+      "mentionCount": 4,
+      "rawPositiveSignal": 10,
+      "rawMentionCount": 4.564641508472483,
       "scheduleBackfill": false,
       "venueIds": [
-        "cinecube"
+        "kucine",
+        "sangsangmadang",
+        "cinecube",
+        "filmforum"
       ],
       "venueNames": [
-        "씨네큐브 광화문"
+        "KU시네마테크",
+        "KT&G 상상마당 시네마",
+        "씨네큐브 광화문",
+        "필름포럼"
       ],
-      "nextDate": "2026-12-31",
-      "nextTime": "17:30",
+      "nextDate": "2026-12-26",
+      "nextTime": "17:00",
       "evidence": [
         {
-          "title": "풍류일대 1주일뒤개봉썰있네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893125&page=1",
+          "title": "쉘부르의 우산 어떰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893079&page=2",
           "date": "2026-12-24",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.72
-        },
-        {
-          "title": "풍류일대 입작으로 안좋음?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893299&page=1",
-          "date": "2026-12-25",
-          "positive": 2,
-          "rawPositive": 2,
+          "positive": 10,
+          "rawPositive": 10,
           "negative": 0,
           "positiveHits": [
             {
-              "term": "좋음",
+              "term": "추천",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            },
+            {
+              "term": "볼만",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋긴",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            },
+            {
+              "term": "좋긴",
               "count": 1,
               "weight": 2,
               "score": 2,
@@ -380,13 +391,13 @@
           "questionLike": true,
           "reviewQuestion": true,
           "commentCount": 3,
-          "commentPositive": 2,
+          "commentPositive": 10,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
-          "title": "풍류일대 같은건 왜 수입하는거임",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893297&page=1",
+          "title": "쉘부르의 우산 이거 필관작임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893355&page=1",
           "date": "2026-12-25",
           "positive": 0,
           "rawPositive": 0,
@@ -399,25 +410,9 @@
           "commentPositive": 0,
           "commentNegative": 0,
           "dayWeight": 1
-        },
-        {
-          "title": "풍류일대 개봉한다는데 진짜임?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893295&page=2",
-          "date": "2026-12-25",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
         }
       ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261224_a08116e3.jpg"
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261209_b0212dec.jpg"
     }
   ],
   "festivalPicks": [],
@@ -426,11 +421,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 124,
+    "fetchedPostCount": 141,
     "listedPostCount": 292,
-    "detailedPostCount": 13,
-    "commentFetchCount": 13,
-    "commentCount": 32,
+    "detailedPostCount": 14,
+    "commentFetchCount": 14,
+    "commentCount": 35,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -556,8 +551,8 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893324&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893315&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893355&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893324&page=1 403"
     ]
   }
 }
