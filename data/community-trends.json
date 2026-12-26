@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-26T15:15:24.985Z",
+  "generatedAt": "2026-12-26T17:39:27.255Z",
   "weekStart": "2026-12-25",
   "weekEnd": "2026-12-27",
   "windowStart": "2026-12-25",
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-27&movieCd=030154&playSDT=2026-12-27&screenId=01&showSeq=1",
-      "score": 356.1,
+      "score": 384.1,
       "signal": 13,
       "positiveSignal": 13,
-      "mentionCount": 30,
+      "mentionCount": 32.8,
       "rawPositiveSignal": 22,
-      "rawMentionCount": 44.3692968474114,
+      "rawMentionCount": 47.16177809777198,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -395,7 +395,7 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 3,
+    "fetchedPostCount": 21,
     "listedPostCount": 292,
     "detailedPostCount": 0,
     "commentFetchCount": 0,
@@ -524,6 +524,9 @@
     ],
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
-    "errors": []
+    "errors": [
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893765&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893759&page=1 403"
+    ]
   }
 }
