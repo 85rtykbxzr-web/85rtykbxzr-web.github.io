@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-27",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-26T21:44:09.609Z",
+  "updatedAt": "2026-12-27T00:23:19.924Z",
   "days": {
     "2026-12-25": {
       "디거": {
@@ -947,9 +947,24 @@
     "2026-12-27": {
       "파더랜드": {
         "title": "파더랜드",
-        "positiveSignal": 0,
-        "mentionCount": 5.292481250360578,
+        "positiveSignal": 12,
+        "mentionCount": 6.792481250360578,
         "evidence": [
+          {
+            "title": "파더랜드 보기 전에 콜드워 봐야됨?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893781&page=1",
+            "date": "2026-12-27",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          },
           {
             "title": "파더랜드 노래 부르는 사람들 다시 보고싶지 않냐",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893772&page=1",
@@ -969,29 +984,65 @@
             "title": "파더랜드 후기",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893765&page=1",
             "date": "2026-12-27",
-            "positive": 0,
-            "rawPositive": 0,
+            "positive": 12,
+            "rawPositive": 12,
             "negative": 0,
-            "positiveHits": [],
+            "positiveHits": [
+              {
+                "term": "감탄",
+                "count": 1,
+                "weight": 4,
+                "score": 4,
+                "label": "clear"
+              },
+              {
+                "term": "잘 만들",
+                "count": 1,
+                "weight": 4,
+                "score": 4,
+                "label": "clear"
+              },
+              {
+                "term": "볼 가치",
+                "count": 1,
+                "weight": 2,
+                "score": 2,
+                "label": "soft"
+              },
+              {
+                "term": "흥미롭",
+                "count": 1,
+                "weight": 2,
+                "score": 2,
+                "label": "soft"
+              }
+            ],
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
+            "commentCount": 8,
+            "commentPositive": 6,
             "commentNegative": 0
-          },
+          }
+        ]
+      },
+      "콜드워": {
+        "title": "콜드 워(기획전)",
+        "positiveSignal": 0,
+        "mentionCount": 1.5,
+        "evidence": [
           {
-            "title": "파더랜드 후기",
-            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893759&page=1",
+            "title": "파더랜드 보기 전에 콜드워 봐야됨?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893781&page=1",
             "date": "2026-12-27",
             "positive": 0,
             "rawPositive": 0,
             "negative": 0,
             "positiveHits": [],
             "negativeHits": [],
-            "questionLike": false,
+            "questionLike": true,
             "reviewQuestion": false,
-            "commentCount": 2,
+            "commentCount": 0,
             "commentPositive": 0,
             "commentNegative": 0
           }
