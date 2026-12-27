@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-27T13:06:06.923Z",
-  "weekStart": "2026-12-25",
-  "weekEnd": "2026-12-27",
-  "windowStart": "2026-12-25",
-  "windowEnd": "2026-12-27",
+  "generatedAt": "2026-12-27T15:16:56.374Z",
+  "weekStart": "2026-12-26",
+  "weekEnd": "2026-12-28",
+  "windowStart": "2026-12-26",
+  "windowEnd": "2026-12-28",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -19,12 +19,12 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030154&playSDT=2026-12-28&screenId=01&showSeq=2",
-      "score": 699.4,
-      "signal": 41,
-      "positiveSignal": 41,
-      "mentionCount": 53.1,
-      "rawPositiveSignal": 50,
-      "rawMentionCount": 67.49266714665796,
+      "score": 481.9,
+      "signal": 24.3,
+      "positiveSignal": 24.3,
+      "mentionCount": 38.1,
+      "rawPositiveSignal": 36,
+      "rawMentionCount": 61.31138210696562,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -42,62 +42,6 @@
       "nextTime": "11:30",
       "evidence": [
         {
-          "title": "파더랜드는 거품이고 노트르살뤼가 진짜 시네마다",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893393&page=1",
-          "date": "2026-12-25",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 너무 좋네요",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893383&page=1",
-          "date": "2026-12-25",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "좋네",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 보니까 최인훈의 광장이 생각 나네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893380&page=1",
-          "date": "2026-12-25",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 2,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
           "title": "파더랜드 못 느끼면 영알못이지?",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893691&page=1",
           "date": "2026-12-26",
@@ -111,7 +55,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "파더랜드 씹노잼",
@@ -127,6 +71,54 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 많이 -누- 함?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893621&page=2",
+          "date": "2026-12-26",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 3,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 별 셋 준애들 넷으로 올리기 시작",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893956&page=1",
+          "date": "2026-12-27",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "누동진 파더랜드 4.5",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893954&page=1",
+          "date": "2026-12-27",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
           "dayWeight": 0.72
         }
       ],
@@ -140,10 +132,10 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=030162&playSDT=2027-01-01&screenId=01&showSeq=4",
-      "score": 140.2,
-      "signal": 7.2,
-      "positiveSignal": 7.2,
-      "mentionCount": 11.1,
+      "score": 101,
+      "signal": 5.2,
+      "positiveSignal": 5.2,
+      "mentionCount": 8,
       "rawPositiveSignal": 10,
       "rawMentionCount": 14.821928094887362,
       "scheduleBackfill": false,
@@ -170,7 +162,7 @@
           "commentCount": 4,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "중국영화 광야시대 나도 보고싶네",
@@ -194,7 +186,7 @@
           "commentCount": 3,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "광야시대 포스터는 ㄹㅇ 지리는데",
@@ -210,7 +202,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "1월 1일에 광야시대 예매했는데",
@@ -226,124 +218,25 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261224_00f02410.jpg"
     },
     {
       "rank": 3,
-      "title": "신들의 깊은 욕망",
-      "posterUrl": "/assets/recommendation-posters/4a93c239c1085fe6.webp",
-      "localPosterUrl": "/assets/recommendation-posters/4a93c239c1085fe6.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.tinyticket.net/event/EVOmW3IhmVLb",
-      "score": 100.1,
-      "signal": 12,
-      "positiveSignal": 12,
-      "mentionCount": 5.2,
-      "rawPositiveSignal": 12,
-      "rawMentionCount": 5.160964047443681,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "sac"
-      ],
-      "venueNames": [
-        "서울아트시네마"
-      ],
-      "nextDate": "2027-01-05",
-      "nextTime": "16:00",
-      "evidence": [
-        {
-          "title": "신깊욕 재밋누",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893909&page=2",
-          "date": "2026-12-27",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재밋",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "쇼헤이 신들의 깊은 욕망 시네마네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893905&page=2",
-          "date": "2026-12-27",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재밌",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "끝없는 욕망 순수 재미력이 높네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893830&page=3",
-          "date": "2026-12-27",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "좋네",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/n5GTZHtCV0ThjUmDDItz30uVz9c.jpg"
-    },
-    {
-      "rank": 4,
       "title": "이다",
       "posterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
       "localPosterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122181&playDt=20261228&tsId=TS0039&pno=1",
-      "score": 80.6,
+      "score": 82.3,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 8,
+      "mentionCount": 8.1,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 9.584962500721156,
+      "rawMentionCount": 11.988639961749957,
       "scheduleBackfill": false,
       "venueIds": [
         "kucine"
@@ -368,7 +261,7 @@
           "commentCount": 2,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "<파더랜드> 이다, 콜드워 느낌임?",
@@ -384,7 +277,7 @@
           "commentCount": 1,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "파더랜드 잘 모르겠던데 한번 더 봐야하나",
@@ -400,7 +293,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 0.72
+          "dayWeight": 0.518
         },
         {
           "title": "파더랜드 못 느끼는 사람이 많네",
@@ -416,7 +309,7 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         },
         {
           "title": "파더랜드 보기 전에 콜드워 봐야됨?",
@@ -432,10 +325,117 @@
           "commentCount": 0,
           "commentPositive": 0,
           "commentNegative": 0,
-          "dayWeight": 1
+          "dayWeight": 0.72
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg"
+    },
+    {
+      "rank": 4,
+      "title": "콜드 워",
+      "posterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
+      "localPosterUrl": "/assets/recommendation-posters/ffb6cc869e5dc761.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://moviee.co.kr/Movie/Ticket?tid=121&mId=M000122185&playDt=20261228&tsId=TS0039&pno=5",
+      "score": 78.2,
+      "signal": 0,
+      "positiveSignal": 0,
+      "mentionCount": 7.7,
+      "rawPositiveSignal": 0,
+      "rawMentionCount": 11.19615871138938,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "kucine"
+      ],
+      "venueNames": [
+        "KU시네마테크"
+      ],
+      "nextDate": "2026-12-28",
+      "nextTime": "17:50",
+      "evidence": [
+        {
+          "title": "파더랜드가 이다나 콜드워처럼 직관적인 맛은 덜함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893483&page=4",
+          "date": "2026-12-26",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "<파더랜드> 이다, 콜드워 느낌임?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893473&page=5",
+          "date": "2026-12-26",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 잘 모르겠던데 한번 더 봐야하나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893472&page=5",
+          "date": "2026-12-26",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.518
+        },
+        {
+          "title": "파더랜드 못 느끼는 사람이 많네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893936&page=1",
+          "date": "2026-12-27",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": true,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        },
+        {
+          "title": "파더랜드 보기 전에 콜드워 봐야됨?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893781&page=4",
+          "date": "2026-12-27",
+          "positive": 0,
+          "rawPositive": 0,
+          "negative": 0,
+          "positiveHits": [],
+          "negativeHits": [],
+          "questionLike": true,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 0.72
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg"
     }
   ],
   "festivalPicks": [],
@@ -444,24 +444,24 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 180,
+    "fetchedPostCount": 8,
     "listedPostCount": 292,
-    "detailedPostCount": 22,
-    "commentFetchCount": 22,
-    "commentCount": 45,
+    "detailedPostCount": 0,
+    "commentFetchCount": 0,
+    "commentCount": 0,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
     "oldestScannedDate": "2026-12-26",
-    "newestScannedDate": "2026-12-27",
+    "newestScannedDate": "2026-12-28",
     "scanMode": "daily",
-    "candidateWindowStart": "2026-12-27",
-    "candidateWindowEnd": "2027-01-10",
+    "candidateWindowStart": "2026-12-28",
+    "candidateWindowEnd": "2027-01-11",
     "candidateCount": 97,
     "seedLookbackDays": 3,
-    "seedStart": "2026-12-25",
+    "seedStart": "2026-12-26",
     "listLookbackDays": 1,
-    "listWindowStart": "2026-12-27",
+    "listWindowStart": "2026-12-28",
     "listPageCap": 180,
     "minimumListPages": 6,
     "scoreModel": {
@@ -469,7 +469,7 @@
       "recencyDecay": 0.72
     },
     "scoredPostDays": [
-      "2026-12-27"
+      "2026-12-28"
     ],
     "signalMode": "positive-only",
     "positiveTermGroups": [
@@ -574,8 +574,8 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893956&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893954&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893991&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893990&page=1 403"
     ]
   }
 }
