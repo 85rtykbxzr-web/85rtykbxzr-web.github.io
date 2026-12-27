@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-27T09:16:52.145Z",
+  "generatedAt": "2026-12-27T12:09:28.318Z",
   "weekStart": "2026-12-25",
   "weekEnd": "2026-12-27",
   "windowStart": "2026-12-25",
@@ -18,28 +18,28 @@
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=123&mId=M000122156&playDt=20261227&tsId=TS0044&pno=2",
-      "score": 589.1,
-      "signal": 33,
-      "positiveSignal": 33,
-      "mentionCount": 45.3,
-      "rawPositiveSignal": 42,
-      "rawMentionCount": 59.66177809777197,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030154&playSDT=2026-12-28&screenId=01&showSeq=2",
+      "score": 656.9,
+      "signal": 41,
+      "positiveSignal": 41,
+      "mentionCount": 48.9,
+      "rawPositiveSignal": 50,
+      "rawMentionCount": 63.24674059849313,
       "scheduleBackfill": false,
       "venueIds": [
-        "sangsangmadang",
         "cinecube",
         "filmforum",
+        "sangsangmadang",
         "kucine"
       ],
       "venueNames": [
-        "KT&G 상상마당 시네마",
         "씨네큐브 광화문",
         "필름포럼",
+        "KT&G 상상마당 시네마",
         "KU시네마테크"
       ],
-      "nextDate": "2026-12-27",
-      "nextTime": "18:25",
+      "nextDate": "2026-12-28",
+      "nextTime": "11:30",
       "evidence": [
         {
           "title": "파더랜드는 거품이고 노트르살뤼가 진짜 시네마다",
@@ -214,7 +214,7 @@
         },
         {
           "title": "1월 1일에 광야시대 예매했는데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893857&page=1",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893857&page=2",
           "date": "2026-12-27",
           "positive": 0,
           "rawPositive": 0,
@@ -233,6 +233,105 @@
     },
     {
       "rank": 3,
+      "title": "신들의 깊은 욕망",
+      "posterUrl": "/assets/recommendation-posters/4a93c239c1085fe6.webp",
+      "localPosterUrl": "/assets/recommendation-posters/4a93c239c1085fe6.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.tinyticket.net/event/EVOmW3IhmVLb",
+      "score": 100.1,
+      "signal": 12,
+      "positiveSignal": 12,
+      "mentionCount": 5.2,
+      "rawPositiveSignal": 12,
+      "rawMentionCount": 5.160964047443681,
+      "scheduleBackfill": false,
+      "venueIds": [
+        "sac"
+      ],
+      "venueNames": [
+        "서울아트시네마"
+      ],
+      "nextDate": "2027-01-05",
+      "nextTime": "16:00",
+      "evidence": [
+        {
+          "title": "신깊욕 재밋누",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893909&page=1",
+          "date": "2026-12-27",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재밋",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "쇼헤이 신들의 깊은 욕망 시네마네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893905&page=1",
+          "date": "2026-12-27",
+          "positive": 4,
+          "rawPositive": 4,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "재밌",
+              "count": 1,
+              "weight": 4,
+              "score": 4,
+              "label": "clear"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        },
+        {
+          "title": "끝없는 욕망 순수 재미력이 높네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893830&page=3",
+          "date": "2026-12-27",
+          "positive": 2,
+          "rawPositive": 2,
+          "negative": 0,
+          "positiveHits": [
+            {
+              "term": "좋네",
+              "count": 1,
+              "weight": 2,
+              "score": 2,
+              "label": "soft"
+            }
+          ],
+          "negativeHits": [],
+          "questionLike": false,
+          "reviewQuestion": false,
+          "commentCount": 0,
+          "commentPositive": 0,
+          "commentNegative": 0,
+          "dayWeight": 1
+        }
+      ],
+      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/n5GTZHtCV0ThjUmDDItz30uVz9c.jpg"
+    },
+    {
+      "rank": 4,
       "title": "이다",
       "posterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
       "localPosterUrl": "/assets/recommendation-posters/ef63ac6502e52217.webp",
@@ -305,7 +404,7 @@
         },
         {
           "title": "파더랜드 보기 전에 콜드워 봐야됨?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893781&page=2",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893781&page=3",
           "date": "2026-12-27",
           "positive": 0,
           "rawPositive": 0,
@@ -321,81 +420,6 @@
         }
       ],
       "posterSourceUrl": "https://image.tmdb.org/t/p/w500/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg"
-    },
-    {
-      "rank": 4,
-      "title": "끝없는 욕망 (35mm)",
-      "posterUrl": "/assets/recommendation-posters/073eefa231d7b2bb.webp",
-      "localPosterUrl": "/assets/recommendation-posters/073eefa231d7b2bb.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.tinyticket.net/event/EVMk29mO8pCU",
-      "score": 58.5,
-      "signal": 6,
-      "positiveSignal": 6,
-      "mentionCount": 3.4,
-      "rawPositiveSignal": 6,
-      "rawMentionCount": 3.403677461028802,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "sac"
-      ],
-      "venueNames": [
-        "서울아트시네마"
-      ],
-      "nextDate": "2027-01-08",
-      "nextTime": "20:00",
-      "evidence": [
-        {
-          "title": "끝없는 욕망 걍 ㅈㄴ 재밌네ㅋㅋ",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893835&page=2",
-          "date": "2026-12-27",
-          "positive": 4,
-          "rawPositive": 4,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재밌",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 6,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        },
-        {
-          "title": "끝없는 욕망 순수 재미력이 높네",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893830&page=2",
-          "date": "2026-12-27",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "좋네",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 1
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/2jjtaMgtuwiYEBObStDtli1sayc.jpg"
     }
   ],
   "festivalPicks": [],
@@ -404,11 +428,11 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 118,
+    "fetchedPostCount": 164,
     "listedPostCount": 292,
-    "detailedPostCount": 14,
-    "commentFetchCount": 14,
-    "commentCount": 33,
+    "detailedPostCount": 20,
+    "commentFetchCount": 20,
+    "commentCount": 39,
     "commentFetchErrorCount": 0,
     "scannedPageCount": 6,
     "reachedLookbackStart": true,
@@ -417,7 +441,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-27",
     "candidateWindowEnd": "2027-01-10",
-    "candidateCount": 98,
+    "candidateCount": 97,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-25",
     "listLookbackDays": 1,
@@ -534,8 +558,8 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893872&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893858&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893939&page=1 403",
+      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893936&page=1 403"
     ]
   }
 }
