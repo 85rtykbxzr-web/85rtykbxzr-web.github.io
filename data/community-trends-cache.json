@@ -19,7 +19,7 @@
     "lastWindowEnd": "2026-12-28",
     "lastReachedLookbackStart": true
   },
-  "updatedAt": "2026-12-27T15:16:53.171Z",
+  "updatedAt": "2026-12-27T18:09:16.675Z",
   "days": {
     "2026-12-26": {
       "인류학입문": {
@@ -947,10 +947,98 @@
       }
     },
     "2026-12-28": {
+      "러브액츄얼리": {
+        "title": "러브 액츄얼리(2D)",
+        "positiveSignal": 0,
+        "mentionCount": 1.792481250360578,
+        "evidence": [
+          {
+            "title": "러브액츄얼리 어바웃타임 정말 좋아요 근데",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894015&page=1",
+            "date": "2026-12-28",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "어바웃타임": {
+        "title": "어바웃 타임(2D)",
+        "positiveSignal": 0,
+        "mentionCount": 1.792481250360578,
+        "evidence": [
+          {
+            "title": "러브액츄얼리 어바웃타임 정말 좋아요 근데",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894015&page=1",
+            "date": "2026-12-28",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "지우러가는길": {
+        "title": "지우러 가는 길",
+        "positiveSignal": 0,
+        "mentionCount": 1.792481250360578,
+        "evidence": [
+          {
+            "title": "지우러 가는 길 괜찮은데?",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894006&page=1",
+            "date": "2026-12-28",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": true,
+            "reviewQuestion": true,
+            "commentCount": 0,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
+      "마우스": {
+        "title": "마우스(2D)",
+        "positiveSignal": 0,
+        "mentionCount": 1.5,
+        "evidence": [
+          {
+            "title": "당분간 극장에서 볼게 마우스밖에 없는데 나가기가 겁난다",
+            "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894000&page=1",
+            "date": "2026-12-28",
+            "positive": 0,
+            "rawPositive": 0,
+            "negative": 0,
+            "positiveHits": [],
+            "negativeHits": [],
+            "questionLike": false,
+            "reviewQuestion": false,
+            "commentCount": 1,
+            "commentPositive": 0,
+            "commentNegative": 0
+          }
+        ]
+      },
       "파더랜드": {
         "title": "파더랜드",
         "positiveSignal": 0,
-        "mentionCount": 3.403677461028802,
+        "mentionCount": 3.5,
         "evidence": [
           {
             "title": "대부분 파랜을 이다, 콜드워보다 낮게 보는구나",
@@ -987,7 +1075,7 @@
       "콜드워": {
         "title": "콜드 워(기획전)",
         "positiveSignal": 0,
-        "mentionCount": 2.403677461028802,
+        "mentionCount": 2.5,
         "evidence": [
           {
             "title": "대부분 파랜을 이다, 콜드워보다 낮게 보는구나",
@@ -1000,7 +1088,7 @@
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 0,
+            "commentCount": 1,
             "commentPositive": 0,
             "commentNegative": 0
           }
@@ -1008,22 +1096,30 @@
       },
       "이다": {
         "title": "이다(기획전)",
-        "positiveSignal": 0,
-        "mentionCount": 2.403677461028802,
+        "positiveSignal": 2,
+        "mentionCount": 2.5,
         "evidence": [
           {
             "title": "대부분 파랜을 이다, 콜드워보다 낮게 보는구나",
             "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1893991&page=1",
             "date": "2026-12-28",
-            "positive": 0,
-            "rawPositive": 0,
+            "positive": 2,
+            "rawPositive": 2,
             "negative": 0,
-            "positiveHits": [],
+            "positiveHits": [
+              {
+                "term": "좋음",
+                "count": 1,
+                "weight": 2,
+                "score": 2,
+                "label": "soft"
+              }
+            ],
             "negativeHits": [],
             "questionLike": false,
             "reviewQuestion": false,
-            "commentCount": 0,
-            "commentPositive": 0,
+            "commentCount": 1,
+            "commentPositive": 2,
             "commentNegative": 0
           }
         ]
