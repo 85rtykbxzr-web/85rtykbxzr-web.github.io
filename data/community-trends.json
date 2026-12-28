@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-28T00:59:28.306Z",
+  "generatedAt": "2026-12-28T03:19:59.439Z",
   "weekStart": "2026-12-26",
   "weekEnd": "2026-12-28",
   "windowStart": "2026-12-26",
@@ -18,13 +18,13 @@
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030154&playSDT=2026-12-28&screenId=01&showSeq=2",
-      "score": 509.5,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2026-12-28&movieCd=030154&playSDT=2026-12-28&screenId=01&showSeq=4",
+      "score": 487.9,
       "signal": 24.3,
       "positiveSignal": 24.3,
-      "mentionCount": 40.8,
+      "mentionCount": 38.7,
       "rawPositiveSignal": 36,
-      "rawMentionCount": 64.0686686933805,
+      "rawMentionCount": 61.90770464593682,
       "scheduleBackfill": false,
       "venueIds": [
         "cinecube",
@@ -39,7 +39,7 @@
         "KU시네마테크"
       ],
       "nextDate": "2026-12-28",
-      "nextTime": "11:30",
+      "nextTime": "16:20",
       "evidence": [
         {
           "title": "파더랜드 못 느끼면 영알못이지?",
@@ -444,8 +444,8 @@
   "sourceInternal": {
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
-    "fetchedPostCount": 53,
-    "listedPostCount": 292,
+    "fetchedPostCount": 28,
+    "listedPostCount": 250,
     "detailedPostCount": 5,
     "commentFetchCount": 5,
     "commentCount": 16,
@@ -457,7 +457,7 @@
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-28",
     "candidateWindowEnd": "2027-01-11",
-    "candidateCount": 96,
+    "candidateCount": 95,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-26",
     "listLookbackDays": 1,
@@ -574,8 +574,8 @@
     "posterProvider": "verified-image-official-source+known-poster-url+wikipedia-pageimage-fallback",
     "festivalLineups": [],
     "errors": [
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894050&page=1 403",
-      "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894049&page=1 403"
+      "https://gall.dcinside.com/mgallery/board/lists/?id=nouvellevague&page=1 403",
+      "https://m.dcinside.com/board/nouvellevague?page=1 403"
     ]
   }
 }
