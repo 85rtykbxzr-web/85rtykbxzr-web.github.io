@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-29T23:31:10.250Z",
+  "generatedAt": "2026-12-30T00:18:25.344Z",
   "weekStart": "2026-12-28",
   "weekEnd": "2026-12-30",
   "windowStart": "2026-12-28",
@@ -387,15 +387,15 @@
     "kind": "public-community-positive-signal",
     "galleryId": "nouvellevague",
     "fetchedPostCount": 0,
-    "listedPostCount": 250,
+    "listedPostCount": 0,
     "detailedPostCount": 0,
     "commentFetchCount": 0,
     "commentCount": 0,
     "commentFetchErrorCount": 0,
-    "scannedPageCount": 6,
-    "reachedLookbackStart": true,
-    "oldestScannedDate": "2026-12-28",
-    "newestScannedDate": "2026-12-29",
+    "scannedPageCount": 0,
+    "reachedLookbackStart": false,
+    "oldestScannedDate": "",
+    "newestScannedDate": "",
     "scanMode": "daily",
     "candidateWindowStart": "2026-12-30",
     "candidateWindowEnd": "2027-01-13",
@@ -515,7 +515,13 @@
     "festivalLineups": [],
     "errors": [
       "https://gall.dcinside.com/mgallery/board/lists/?id=nouvellevague&page=1 403",
-      "https://m.dcinside.com/board/nouvellevague?page=1 403"
+      "https://m.dcinside.com/board/nouvellevague?page=1 403",
+      "https://gall.dcinside.com/mgallery/board/lists/?id=nouvellevague&page=2 403",
+      "https://m.dcinside.com/board/nouvellevague?page=2 403",
+      "https://gall.dcinside.com/mgallery/board/lists/?id=nouvellevague&page=3 403",
+      "https://m.dcinside.com/board/nouvellevague?page=3 403",
+      "https://gall.dcinside.com/mgallery/board/lists/?id=nouvellevague&page=4 403",
+      "https://m.dcinside.com/board/nouvellevague?page=4 403"
     ]
   }
 }
