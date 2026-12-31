@@ -1,10 +1,10 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2026-12-31T14:31:08.457Z",
-  "weekStart": "2026-12-29",
-  "weekEnd": "2026-12-31",
-  "windowStart": "2026-12-29",
-  "windowEnd": "2026-12-31",
+  "generatedAt": "2026-12-31T15:15:13.903Z",
+  "weekStart": "2026-12-30",
+  "weekEnd": "2027-01-01",
+  "windowStart": "2026-12-30",
+  "windowEnd": "2027-01-01",
   "rollingDays": 3,
   "scoreModel": {
     "windowDays": 3,
@@ -19,13 +19,13 @@
       "posterSource": "verified-official",
       "trailerUrl": "",
       "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=030154&playSDT=2027-01-01&screenId=01&showSeq=1",
-      "score": 99.6,
-      "signal": 5.2,
-      "positiveSignal": 5.2,
-      "mentionCount": 7.5,
-      "rawPositiveSignal": 10,
-      "rawMentionCount": 14.453445297804258,
-      "scheduleBackfill": false,
+      "score": 0,
+      "signal": 0,
+      "positiveSignal": 0,
+      "mentionCount": 0,
+      "rawPositiveSignal": 0,
+      "rawMentionCount": 0,
+      "scheduleBackfill": true,
       "venueIds": [
         "cinecube",
         "kucine",
@@ -40,217 +40,104 @@
       ],
       "nextDate": "2027-01-01",
       "nextTime": "10:00",
-      "evidence": [
-        {
-          "title": "파더랜드는 비슷한 영화가 너무 많음",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894301&page=2",
-          "date": "2026-12-29",
-          "positive": 8,
-          "rawPositive": 8,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "재밌",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            },
-            {
-              "term": "추천",
-              "count": 1,
-              "weight": 4,
-              "score": 4,
-              "label": "clear"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 27,
-          "commentPositive": 8,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 용산 여의도 다 매진이냐 왜",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894299&page=2",
-          "date": "2026-12-29",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        },
-        {
-          "title": "파더랜드 생각보다 히한데",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894297&page=2",
-          "date": "2026-12-29",
-          "positive": 2,
-          "rawPositive": 2,
-          "negative": 0,
-          "positiveHits": [
-            {
-              "term": "좋았음",
-              "count": 1,
-              "weight": 2,
-              "score": 2,
-              "label": "soft"
-            }
-          ],
-          "negativeHits": [],
-          "questionLike": false,
-          "reviewQuestion": false,
-          "commentCount": 1,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
+      "evidence": [],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
     },
     {
       "rank": 2,
-      "title": "유 캔 씨 에브리씽",
-      "posterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
-      "localPosterUrl": "/assets/recommendation-posters/e4bcc2274ca15a9f.webp",
+      "title": "쉘부르의 우산",
+      "posterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
+      "localPosterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://moviee.co.kr/Movie/Ticket?tid=130&mId=M000122128&playDt=20270101&tsId=TS0057&pno=3",
-      "score": 17,
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=019252&playSDT=2027-01-01&screenId=01&showSeq=2",
+      "score": 0,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 1.3,
+      "mentionCount": 0,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 2.5,
-      "scheduleBackfill": false,
-      "venueIds": [
-        "filmforum",
-        "cinecube"
-      ],
-      "venueNames": [
-        "필름포럼",
-        "씨네큐브 광화문"
-      ],
-      "nextDate": "2027-01-01",
-      "nextTime": "14:50",
-      "evidence": [
-        {
-          "title": "유캔씨 커플이 봐도 ㄱㅊ?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894279&page=3",
-          "date": "2026-12-29",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 8,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg"
-    },
-    {
-      "rank": 3,
-      "title": "지우러 가는 길",
-      "posterUrl": "/assets/recommendation-posters/592531363d04074c.webp",
-      "localPosterUrl": "/assets/recommendation-posters/592531363d04074c.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-02&movieCd=028448&playSDT=2027-01-02&screenId=02&showSeq=1",
-      "score": 14.4,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 1,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 2,
-      "scheduleBackfill": false,
+      "rawMentionCount": 0,
+      "scheduleBackfill": true,
       "venueIds": [
         "cinecube",
-        "indiespace",
-        "kucine",
-        "filmforum"
+        "filmforum",
+        "sangsangmadang",
+        "kucine"
       ],
       "venueNames": [
         "씨네큐브 광화문",
+        "필름포럼",
+        "KT&G 상상마당 시네마",
+        "KU시네마테크"
+      ],
+      "nextDate": "2027-01-01",
+      "nextTime": "11:35",
+      "evidence": [],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261209_b0212dec.jpg"
+    },
+    {
+      "rank": 3,
+      "title": "그래도, 사랑해.",
+      "posterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
+      "localPosterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://indiespace.kr/notice/5494",
+      "score": 0,
+      "signal": 0,
+      "positiveSignal": 0,
+      "mentionCount": 0,
+      "rawPositiveSignal": 0,
+      "rawMentionCount": 0,
+      "scheduleBackfill": true,
+      "venueIds": [
+        "indiespace",
+        "cinecube",
+        "sangsangmadang",
+        "filmforum"
+      ],
+      "venueNames": [
         "인디스페이스",
-        "KU시네마테크",
+        "씨네큐브 광화문",
+        "KT&G 상상마당 시네마",
         "필름포럼"
       ],
-      "nextDate": "2027-01-02",
-      "nextTime": "10:20",
-      "evidence": [
-        {
-          "title": "지우러 가는길 제목부터 극혐인데 실제론 ㄱㅊ나?",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894340&page=2",
-          "date": "2026-12-29",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": false,
-          "commentCount": 3,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261211_4fc6ceb2.jpg"
+      "nextDate": "2027-01-01",
+      "nextTime": "13:10",
+      "evidence": [],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261212_de53d6ee.jpg"
     },
     {
       "rank": 4,
-      "title": "에에쟈나이카 (35mm)",
-      "posterUrl": "/assets/recommendation-posters/846bdf0cf888eb6c.webp",
-      "localPosterUrl": "/assets/recommendation-posters/846bdf0cf888eb6c.webp",
+      "title": "겨울날들",
+      "posterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
+      "localPosterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.tinyticket.net/event/EVA5B7hTo17Q",
-      "score": 12.4,
+      "url": "https://indiespace.kr/notice/5494",
+      "score": 0,
       "signal": 0,
       "positiveSignal": 0,
-      "mentionCount": 1.2,
+      "mentionCount": 0,
       "rawPositiveSignal": 0,
-      "rawMentionCount": 2.292481250360578,
-      "scheduleBackfill": false,
+      "rawMentionCount": 0,
+      "scheduleBackfill": true,
       "venueIds": [
-        "sac"
+        "indiespace",
+        "cinecube",
+        "filmforum",
+        "kucine"
       ],
       "venueNames": [
-        "서울아트시네마"
+        "인디스페이스",
+        "씨네큐브 광화문",
+        "필름포럼",
+        "KU시네마테크"
       ],
-      "nextDate": "2027-01-03",
-      "nextTime": "13:00",
-      "evidence": [
-        {
-          "title": "쇼헤이 일본곤충기 볼까 작은오빠를 볼까",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=nouvellevague&no=1894268&page=3",
-          "date": "2026-12-29",
-          "positive": 0,
-          "rawPositive": 0,
-          "negative": 0,
-          "positiveHits": [],
-          "negativeHits": [],
-          "questionLike": true,
-          "reviewQuestion": true,
-          "commentCount": 0,
-          "commentPositive": 0,
-          "commentNegative": 0,
-          "dayWeight": 0.518
-        }
-      ],
-      "posterSourceUrl": "https://image.tmdb.org/t/p/w500/fOAMflEX0ZYfaWRWZhQXaWqFJW9.jpg"
+      "nextDate": "2027-01-01",
+      "nextTime": "15:10",
+      "evidence": [],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261216_87356c97.jpg"
     }
   ],
   "festivalPicks": [],
@@ -269,13 +156,13 @@
     "reachedLookbackStart": false,
     "oldestScannedDate": "",
     "newestScannedDate": "",
-    "scanMode": "daily",
-    "candidateWindowStart": "2026-12-31",
-    "candidateWindowEnd": "2027-01-14",
-    "candidateCount": 98,
+    "scanMode": "backfill",
+    "candidateWindowStart": "2027-01-01",
+    "candidateWindowEnd": "2027-01-15",
+    "candidateCount": 102,
     "seedLookbackDays": 3,
-    "seedStart": "2026-12-29",
-    "listLookbackDays": 1,
+    "seedStart": "2026-12-30",
+    "listLookbackDays": 2,
     "listWindowStart": "2026-12-31",
     "listPageCap": 180,
     "minimumListPages": 6,
