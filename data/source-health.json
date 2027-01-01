@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T03:12:47.386Z",
+  "checkedAt": "2027-01-01T06:18:42.224Z",
   "health": [
     {
       "sourceId": "momo-dtryx-showtimes",
@@ -8,7 +8,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -20,7 +20,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -32,7 +32,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -44,7 +44,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -56,7 +56,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -68,7 +68,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -80,7 +80,7 @@
       "status": null,
       "blocking": false,
       "deferredToBrowser": true,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "browser-api",
       "liveSessionCount": 0,
       "note": "Official timetable and seats are fetched in the visitor browser; no server verification is claimed."
@@ -91,9 +91,9 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:06.350Z",
+      "checkedAt": "2027-01-01T06:17:53.589Z",
       "warning": "",
-      "contentHash": "c5eb429dc0c671f0cd2c42a6b181341d23d7b042fc6cc7eef8a0fb428678144a",
+      "contentHash": "44150e043f6d7771853ac8040d6af5df63c2b3268c7d34307e72ee3e9bb0d422",
       "bytes": 101529
     },
     {
@@ -102,7 +102,7 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:08.979Z",
+      "checkedAt": "2027-01-01T06:17:57.001Z",
       "warning": "",
       "contentHash": "63103ac352383684b3e5af947ed05a6e78faf5f309a729edb8d418c82c7dfc00",
       "bytes": 54943
@@ -113,19 +113,21 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:10.641Z",
+      "checkedAt": "2027-01-01T06:17:58.988Z",
       "warning": "",
-      "contentHash": "4f8774db53ac6ff386f0307be5e9253dd0f09f7cad53bf537bd94442e196ac96",
+      "contentHash": "dfc1b054cb4a3bb3d007f4c362da3add1000dc16ac05a9e19ed5327df5a2370a",
       "bytes": 346013
     },
     {
       "sourceId": "indiespace-program",
       "url": "https://indiespace.kr/",
-      "ok": false,
+      "ok": true,
       "blocking": false,
-      "status": 0,
-      "checkedAt": "2027-01-01T03:11:11.567Z",
-      "warning": "source snapshot unavailable: fetch failed for https://indiespace.kr/: TypeError - fetch failed - UND_ERR_CONNECT_TIMEOUT - Connect Timeout Error (attempted address: indiespace.kr:443, timeout: 10000ms)"
+      "status": 200,
+      "checkedAt": "2027-01-01T06:18:00.159Z",
+      "warning": "",
+      "contentHash": "9466c774fa6fe106de2e6007bf1e335c25ba51ecd60b00b06a3024a4b0f51258",
+      "bytes": 40958
     },
     {
       "sourceId": "cinecube-event",
@@ -133,9 +135,9 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:43.935Z",
+      "checkedAt": "2027-01-01T06:18:02.208Z",
       "warning": "",
-      "contentHash": "90f6373cc2df6bf795af3a2ebb54a729af9a87a60d31fd511caff89a151b7de4",
+      "contentHash": "20fd01ff462f18169d5973fbd06b1f38af63e1f2b572483a534772b1d631a0a6",
       "bytes": 80387
     },
     {
@@ -144,7 +146,7 @@
       "ok": false,
       "blocking": false,
       "status": 0,
-      "checkedAt": "2027-01-01T03:11:45.221Z",
+      "checkedAt": "2027-01-01T06:18:03.445Z",
       "warning": "source snapshot unavailable: fetch failed for https://www.arthousemomo.co.kr/pages/board.php?bo_table=special_program: Error - fetch failed for https://www.arthousemomo.co.kr/pages/board.php?bo_table=special_program&ckattempt=1: Error - Source returned an unresolved browser challenge - Source returned an unresolved browser challenge"
     },
     {
@@ -153,9 +155,9 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:53.525Z",
+      "checkedAt": "2027-01-01T06:18:11.825Z",
       "warning": "",
-      "contentHash": "4d06ab0a2b5f15b40465c68f594712d9e0e05faf7ae0b251b3693a47e4bd87d3",
+      "contentHash": "e4f489026a03642edec5a73c174b96dfa39be6d28ebd3185a74aef9b99810d12",
       "bytes": 24869
     },
     {
@@ -164,9 +166,9 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:54.799Z",
+      "checkedAt": "2027-01-01T06:18:13.236Z",
       "warning": "",
-      "contentHash": "32fd9b61c9d0375a7e33acef104a63c62d78b4bb5b04cbcb816afffc73bfc801",
+      "contentHash": "9dceacf5e38de0b9a71d822f127aa9540d7043f2592b2cb2ee940073b7b42bbd",
       "bytes": 206948
     },
     {
@@ -175,7 +177,7 @@
       "ok": null,
       "blocking": false,
       "status": null,
-      "checkedAt": "2027-01-01T03:11:55.826Z",
+      "checkedAt": "2027-01-01T06:18:14.804Z",
       "skipped": true,
       "note": "아리랑 행사 페이지는 CI에서 8443 포트 연결 타임아웃이 간헐적으로 발생해 자동 갱신에서 제외하고, 상영시간표는 Dtryx API로 갱신합니다."
     },
@@ -185,9 +187,9 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:55.826Z",
+      "checkedAt": "2027-01-01T06:18:14.805Z",
       "warning": "",
-      "contentHash": "3b59c41265d00e4b8dbefb5f6044815b0cd48e86e92a98de1d626e8ffee17906",
+      "contentHash": "6afc0f358bb546bcc1d19454238896869a295b17b44dd66e4ef77380e3e75e8c",
       "bytes": 24536
     },
     {
@@ -195,11 +197,11 @@
       "url": "https://kucinema.net/make/",
       "ok": true,
       "blocking": false,
-      "status": 202,
-      "checkedAt": "2027-01-01T03:11:56.316Z",
+      "status": 200,
+      "checkedAt": "2027-01-01T06:18:15.211Z",
       "warning": "",
-      "contentHash": "fb06e2f5d94db262ba8f6ddfb77baeba61c9d6ca40888de4162eaabdff0913d2",
-      "bytes": 174
+      "contentHash": "0f330d157a1e267287c6f7e08dc84303e62e4417c8b17fdd7ad6217f60de97a1",
+      "bytes": 17985
     },
     {
       "sourceId": "artnine-program",
@@ -207,7 +209,7 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:56.905Z",
+      "checkedAt": "2027-01-01T06:18:15.881Z",
       "warning": "",
       "contentHash": "0b7870c321eba04544110e98ae671835e5d58c7ab92f89301404dddde01088b9",
       "bytes": 10707
@@ -218,7 +220,7 @@
       "ok": true,
       "blocking": false,
       "status": 200,
-      "checkedAt": "2027-01-01T03:11:57.392Z",
+      "checkedAt": "2027-01-01T06:18:16.465Z",
       "warning": "",
       "contentHash": "d63a25386c05c68e9d869c9db412b703952d65420ab5fc7b2de84f3346ea52bb",
       "bytes": 138691
@@ -229,9 +231,9 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-api",
-      "liveSessionCount": 111,
+      "liveSessionCount": 108,
       "liveDateCount": 10,
       "upstreamDateCount": 14,
       "upstreamActiveDateCount": 10,
@@ -245,10 +247,10 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-api",
-      "liveSessionCount": 24,
-      "liveDateCount": 6,
+      "liveSessionCount": 23,
+      "liveDateCount": 7,
       "upstreamDateCount": null,
       "upstreamActiveDateCount": null,
       "fallbackMerged": false,
@@ -261,9 +263,9 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-api",
-      "liveSessionCount": 59,
+      "liveSessionCount": 55,
       "liveDateCount": 6,
       "upstreamDateCount": null,
       "upstreamActiveDateCount": null,
@@ -277,7 +279,7 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-api",
       "liveSessionCount": 12,
       "liveDateCount": 3,
@@ -293,10 +295,26 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-html",
-      "liveSessionCount": 59,
+      "liveSessionCount": 58,
       "liveDateCount": 18,
+      "upstreamDateCount": null,
+      "upstreamActiveDateCount": null,
+      "fallbackMerged": false,
+      "fallbackReason": "",
+      "fallbackSessionCount": 0
+    },
+    {
+      "sourceId": "indiespace-official-posts",
+      "url": "https://indiespace.kr/",
+      "ok": true,
+      "blocking": true,
+      "status": 200,
+      "checkedAt": "2027-01-01T06:18:42.224Z",
+      "parserStatus": "live-html",
+      "liveSessionCount": 60,
+      "liveDateCount": 13,
       "upstreamDateCount": null,
       "upstreamActiveDateCount": null,
       "fallbackMerged": false,
@@ -309,7 +327,7 @@
       "ok": true,
       "blocking": true,
       "status": 200,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-html",
       "liveSessionCount": 45,
       "liveDateCount": 17,
@@ -320,23 +338,11 @@
       "fallbackSessionCount": 0
     },
     {
-      "sourceId": "indiespace-official-posts",
-      "ok": true,
-      "blocking": false,
-      "status": 206,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
-      "parserStatus": "live-html",
-      "warning": "fetch failed for https://indiespace.kr/: TypeError - fetch failed - UND_ERR_CONNECT_TIMEOUT - Connect Timeout Error (attempted address: indiespace.kr:443, timeout: 10000ms); no fallback configured; kept 62 existing sessions across 13 date(s)",
-      "preservedExisting": true,
-      "liveSessionCount": 62,
-      "liveDateCount": 13
-    },
-    {
       "sourceId": "kofa-schedule",
       "ok": true,
       "blocking": false,
       "status": 206,
-      "checkedAt": "2027-01-01T03:12:47.386Z",
+      "checkedAt": "2027-01-01T06:18:42.224Z",
       "parserStatus": "live-html",
       "warning": "returned 0 sessions; existing has 46; no fallback configured; kept 46 existing sessions across 19 date(s)",
       "preservedExisting": true,

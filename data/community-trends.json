@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2027-01-01T03:13:48.402Z",
+  "generatedAt": "2027-01-01T06:19:15.404Z",
   "weekStart": "2026-12-30",
   "weekEnd": "2027-01-01",
   "windowStart": "2026-12-30",
@@ -18,7 +18,7 @@
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=030154&playSDT=2027-01-01&screenId=01&showSeq=3",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=030154&playSDT=2027-01-01&screenId=02&showSeq=4",
       "score": 0,
       "signal": 0,
       "positiveSignal": 0,
@@ -39,44 +39,12 @@
         "KT&G 상상마당 시네마"
       ],
       "nextDate": "2027-01-01",
-      "nextTime": "13:20",
+      "nextTime": "16:45",
       "evidence": [],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
     },
     {
       "rank": 2,
-      "title": "그래도, 사랑해.",
-      "posterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
-      "localPosterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
-      "posterSource": "verified-official",
-      "trailerUrl": "",
-      "url": "https://indiespace.kr/notice/5494",
-      "score": 0,
-      "signal": 0,
-      "positiveSignal": 0,
-      "mentionCount": 0,
-      "rawPositiveSignal": 0,
-      "rawMentionCount": 0,
-      "scheduleBackfill": true,
-      "venueIds": [
-        "indiespace",
-        "cinecube",
-        "sangsangmadang",
-        "filmforum"
-      ],
-      "venueNames": [
-        "인디스페이스",
-        "씨네큐브 광화문",
-        "KT&G 상상마당 시네마",
-        "필름포럼"
-      ],
-      "nextDate": "2027-01-01",
-      "nextTime": "13:10",
-      "evidence": [],
-      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261212_de53d6ee.jpg"
-    },
-    {
-      "rank": 3,
       "title": "쉘부르의 우산",
       "posterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
       "localPosterUrl": "/assets/recommendation-posters/e5deb17f6971e70a.webp",
@@ -108,13 +76,13 @@
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261209_b0212dec.jpg"
     },
     {
-      "rank": 4,
-      "title": "겨울날들",
-      "posterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
-      "localPosterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
+      "rank": 3,
+      "title": "그래도, 사랑해.",
+      "posterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
+      "localPosterUrl": "/assets/recommendation-posters/ed7f884670a85504.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://indiespace.kr/notice/5494",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-02&movieCd=026860&playSDT=2027-01-02&screenId=02&showSeq=5",
       "score": 0,
       "signal": 0,
       "positiveSignal": 0,
@@ -123,19 +91,51 @@
       "rawMentionCount": 0,
       "scheduleBackfill": true,
       "venueIds": [
-        "indiespace",
         "cinecube",
+        "sangsangmadang",
+        "indiespace",
+        "filmforum"
+      ],
+      "venueNames": [
+        "씨네큐브 광화문",
+        "KT&G 상상마당 시네마",
+        "인디스페이스",
+        "필름포럼"
+      ],
+      "nextDate": "2027-01-02",
+      "nextTime": "18:40",
+      "evidence": [],
+      "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261212_de53d6ee.jpg"
+    },
+    {
+      "rank": 4,
+      "title": "겨울날들",
+      "posterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
+      "localPosterUrl": "/assets/recommendation-posters/9ba5671aa6b393a8.webp",
+      "posterSource": "verified-official",
+      "trailerUrl": "",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-01&movieCd=028445&playSDT=2027-01-01&screenId=02&showSeq=5",
+      "score": 0,
+      "signal": 0,
+      "positiveSignal": 0,
+      "mentionCount": 0,
+      "rawPositiveSignal": 0,
+      "rawMentionCount": 0,
+      "scheduleBackfill": true,
+      "venueIds": [
+        "cinecube",
+        "indiespace",
         "filmforum",
         "kucine"
       ],
       "venueNames": [
-        "인디스페이스",
         "씨네큐브 광화문",
+        "인디스페이스",
         "필름포럼",
         "KU시네마테크"
       ],
       "nextDate": "2027-01-01",
-      "nextTime": "15:10",
+      "nextTime": "18:20",
       "evidence": [],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261216_87356c97.jpg"
     }
@@ -159,7 +159,7 @@
     "scanMode": "backfill",
     "candidateWindowStart": "2027-01-01",
     "candidateWindowEnd": "2027-01-15",
-    "candidateCount": 102,
+    "candidateCount": 101,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-30",
     "listLookbackDays": 2,
