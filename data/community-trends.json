@@ -1,6 +1,6 @@
 {
   "label": "최근 3일 추천",
-  "generatedAt": "2027-01-02T03:19:31.941Z",
+  "generatedAt": "2027-01-02T05:58:16.175Z",
   "weekStart": "2026-12-31",
   "weekEnd": "2027-01-02",
   "windowStart": "2026-12-31",
@@ -18,7 +18,7 @@
       "localPosterUrl": "/assets/recommendation-posters/2f1012dcc8bff406.webp",
       "posterSource": "verified-official",
       "trailerUrl": "",
-      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-02&movieCd=030154&playSDT=2027-01-02&screenId=01&showSeq=3",
+      "url": "https://www.cinecube.co.kr/cinema/time-order-table?date=2027-01-02&movieCd=030154&playSDT=2027-01-02&screenId=01&showSeq=5",
       "score": 0,
       "signal": 0,
       "positiveSignal": 0,
@@ -28,18 +28,18 @@
       "scheduleBackfill": true,
       "venueIds": [
         "cinecube",
-        "sangsangmadang",
         "filmforum",
-        "kucine"
+        "kucine",
+        "sangsangmadang"
       ],
       "venueNames": [
         "씨네큐브 광화문",
-        "KT&G 상상마당 시네마",
         "필름포럼",
-        "KU시네마테크"
+        "KU시네마테크",
+        "KT&G 상상마당 시네마"
       ],
       "nextDate": "2027-01-02",
-      "nextTime": "13:30",
+      "nextTime": "18:20",
       "evidence": [],
       "posterSourceUrl": "https://www.cinecube.co.kr/static/uploads/MOVIE/20261202_6228bdc7.jpg"
     },
@@ -161,7 +161,7 @@
     "scanMode": "backfill",
     "candidateWindowStart": "2027-01-02",
     "candidateWindowEnd": "2027-01-16",
-    "candidateCount": 106,
+    "candidateCount": 107,
     "seedLookbackDays": 3,
     "seedStart": "2026-12-31",
     "listLookbackDays": 3,
